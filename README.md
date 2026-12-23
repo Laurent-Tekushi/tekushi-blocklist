@@ -1,0 +1,59 @@
+# Tekushi Blocklist
+
+**A free list of live, high-confidence dangerous domains and URLs: scam sites, phishing, malware and fake pharmacies.** Updated every day. Every entry is re-checked before each update, so dead entries drop off.
+
+By [Tekushi](https://www.tekushi.com), the online safety lab. More at **[tekushi.com/blocklist](https://www.tekushi.com/blocklist)**.
+
+## Files
+
+| File | Format | Use it in |
+|---|---|---|
+| [`domains.txt`](domains.txt) | one domain per line | DNS filters, firewalls, Pi-hole, AdGuard Home, NextDNS, scripts |
+| [`hosts.txt`](hosts.txt) | `0.0.0.0 domain` | a hosts file, Pi-hole |
+| [`adblock.txt`](adblock.txt) | `\|\|domain^` | uBlock Origin, AdGuard, Adblock Plus |
+| [`urls.txt`](urls.txt) | one URL per line | proxies, email gateways, URL filters |
+| [`blocklist.csv`](blocklist.csv) | entry, type, risk, exploit, first seen, last checked | analysis |
+
+Raw links to subscribe to (they always point to the latest version):
+
+```
+https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/domains.txt
+https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/hosts.txt
+https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/adblock.txt
+https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/urls.txt
+```
+
+### How to add it
+
+- **Pi-hole:** Adlists → add the `hosts.txt` or `domains.txt` raw link → update Gravity.
+- **AdGuard Home:** Filters → DNS blocklists → Add blocklist → Add a custom list → the `adblock.txt` raw link.
+- **uBlock Origin:** Dashboard → Filter lists → Import → the `adblock.txt` raw link.
+- **NextDNS / other DNS filters:** add `domains.txt` where the service accepts custom lists.
+
+## What gets in
+
+Only live threats that pass all of these:
+
+1. **Dangerous:** scams and fraud, phishing and malware, or illegal pharmacies and products with hidden drug ingredients.
+2. **Evidence anyone can check**, at least one of:
+   - flagged by a regulator or government (for example the US SEC, FDA, DOJ, OFAC, or France's AMF);
+   - listed as malware infrastructure by abuse.ch with strong confidence;
+   - detected by Tekushi as an imitation of a known brand (lookalike domains, fake login pages).
+3. **Still online** at the last check, from public DNS resolvers.
+4. **Never** a domain on Tekushi's allowlist of known legitimate sites, a domain in the global top 50,000, a whole website builder or free host (a scam on `example.vercel.app` is listed, never `vercel.app`), or security-research infrastructure.
+
+The list holds the highest-confidence entries, up to 2,000 for now. It is not complete: not being on it doesn't mean a site is safe. Check any link at [tekushi.com/check](https://www.tekushi.com/check).
+
+## Removal
+
+Think an entry is wrong, or the site has been cleaned up? **Open an issue with the [removal request](../../issues/new?template=removal.md) template**, or email support@tekushi.com. Removal is free and depends only on the evidence. We reply within 2 working days, and an entry that is no longer a threat leaves the list at the next daily update.
+
+## Licence and sources
+
+The list is released under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**: use it anywhere, including commercially, with credit to **Tekushi (https://www.tekushi.com)**.
+
+It is built from Tekushi's own detections and from sources that allow redistribution: abuse.ch ThreatFox and URLhaus (CC0), US government data (public domain: SEC, FDA, DOJ, OFAC) and the Autorité des marchés financiers (France, Licence Ouverte 2.0). These sources don't endorse Tekushi or this list.
+
+## Need more?
+
+This list is a free, high-confidence part of Tekushi's data. The full data (every live threat with its risk, exploit, platform and live status, filtered your way, by file or API, or in an AI assistant through MCP) is at [tekushi.com/how-it-works](https://www.tekushi.com/how-it-works): $0.10 per live threat, clean URLs and neutralized threats free.
