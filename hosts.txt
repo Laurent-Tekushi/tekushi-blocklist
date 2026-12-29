@@ -1,5 +1,5 @@
 # Tekushi Blocklist: hosts file
-# 1,981 entries. Updated 2026-12-29 10:09 UTC, daily.
+# 1,981 entries. Updated 2026-12-29 10:31 UTC, daily.
 # Live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, re-checked before each update.
 # Homepage and removal requests: https://www.tekushi.com/blocklist
 # Repository: https://github.com/Laurent-Tekushi/tekushi-blocklist
@@ -849,7 +849,6 @@
 0.0.0.0 hcapthca.com
 0.0.0.0 healthbridgescience.com
 0.0.0.0 heartstoneprojects.com
-0.0.0.0 hebspot.com
 0.0.0.0 hexforge.live
 0.0.0.0 heyuanchuang.com
 0.0.0.0 hgodaddy.com
@@ -997,6 +996,7 @@
 0.0.0.0 kobussiemens.com
 0.0.0.0 kodaimatsuda.com
 0.0.0.0 konoapp.fr
+0.0.0.0 kqai.net
 0.0.0.0 kraft-pechat.ru
 0.0.0.0 krungsriv1.com
 0.0.0.0 krv.cc
@@ -1031,6 +1031,7 @@
 0.0.0.0 line0.me
 0.0.0.0 linee.me
 0.0.0.0 linkbyme.net
+0.0.0.0 linkedin-verificatio-oknf.bolt.host
 0.0.0.0 linkedin.org.cn
 0.0.0.0 linkedinclaim.nl
 0.0.0.0 linktree.me.uk
@@ -1815,7 +1816,6 @@
 0.0.0.0 whatsapp-helpdesk.my.id
 0.0.0.0 whatsapp-sky.com
 0.0.0.0 whatsapp-zone.com
-0.0.0.0 whatsapp111.autos
 0.0.0.0 whatsapp2step.top
 0.0.0.0 whatsappbets.com
 0.0.0.0 whatsappbusiness.hk

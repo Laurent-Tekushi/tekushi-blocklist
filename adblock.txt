@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Tekushi Blocklist: adblock / uBlock Origin
-! 1,981 entries. Updated 2026-12-29 10:09 UTC, daily.
+! 1,981 entries. Updated 2026-12-29 10:31 UTC, daily.
 ! Live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, re-checked before each update.
 ! Homepage and removal requests: https://www.tekushi.com/blocklist
 ! Repository: https://github.com/Laurent-Tekushi/tekushi-blocklist
@@ -853,7 +853,6 @@
 ||hcapthca.com^
 ||healthbridgescience.com^
 ||heartstoneprojects.com^
-||hebspot.com^
 ||hexforge.live^
 ||heyuanchuang.com^
 ||hgodaddy.com^
@@ -1001,6 +1000,7 @@
 ||kobussiemens.com^
 ||kodaimatsuda.com^
 ||konoapp.fr^
+||kqai.net^
 ||kraft-pechat.ru^
 ||krungsriv1.com^
 ||krv.cc^
@@ -1035,6 +1035,7 @@
 ||line0.me^
 ||linee.me^
 ||linkbyme.net^
+||linkedin-verificatio-oknf.bolt.host^
 ||linkedin.org.cn^
 ||linkedinclaim.nl^
 ||linktree.me.uk^
@@ -1819,7 +1820,6 @@
 ||whatsapp-helpdesk.my.id^
 ||whatsapp-sky.com^
 ||whatsapp-zone.com^
-||whatsapp111.autos^
 ||whatsapp2step.top^
 ||whatsappbets.com^
 ||whatsappbusiness.hk^

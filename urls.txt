@@ -1,5 +1,5 @@
 # Tekushi Blocklist: URLs
-# 2,000 entries. Updated 2026-12-29 10:09 UTC, daily.
+# 2,000 entries. Updated 2026-12-29 10:31 UTC, daily.
 # Live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, re-checked before each update.
 # Homepage and removal requests: https://www.tekushi.com/blocklist
 # Repository: https://github.com/Laurent-Tekushi/tekushi-blocklist
@@ -849,7 +849,6 @@ http://hcaptcha.xyz/
 http://hcapthca.com/
 http://healthbridgescience.com/
 http://heartstoneprojects.com/
-http://hebspot.com/
 http://hexforge.live/
 http://heyuanchuang.com/
 http://hgodaddy.com/
@@ -997,6 +996,7 @@ http://kmartin500.com/
 http://kobussiemens.com/
 http://kodaimatsuda.com/
 http://konoapp.fr/
+http://kqai.net/
 http://kraft-pechat.ru/
 http://krungsriv1.com/
 http://krv.cc/
@@ -1031,6 +1031,7 @@ http://lilcosil.cc/
 http://line0.me/
 http://linee.me/
 http://linkbyme.net/
+http://linkedin-verificatio-oknf.bolt.host/
 http://linkedin.org.cn/
 http://linkedinclaim.nl/
 http://linktree.me.uk/
@@ -1815,7 +1816,6 @@ http://whats-appm.cn/
 http://whatsapp-helpdesk.my.id/
 http://whatsapp-sky.com/
 http://whatsapp-zone.com/
-http://whatsapp111.autos/
 http://whatsapp2step.top/
 http://whatsappbets.com/
 http://whatsappbusiness.hk/
