@@ -1,5 +1,5 @@
 # Tekushi Blocklist: hosts file
-# 1,981 entries. Updated 2026-12-29 09:34 UTC, daily.
+# 1,981 entries. Updated 2026-12-29 10:09 UTC, daily.
 # Live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, re-checked before each update.
 # Homepage and removal requests: https://www.tekushi.com/blocklist
 # Repository: https://github.com/Laurent-Tekushi/tekushi-blocklist
@@ -538,7 +538,6 @@
 0.0.0.0 csacquisition.com
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 curry-sohu.com
-0.0.0.0 cursor.site
 0.0.0.0 cxase.com
 0.0.0.0 czpost.com.cn
 0.0.0.0 danieldelivery.com
@@ -850,6 +849,7 @@
 0.0.0.0 hcapthca.com
 0.0.0.0 healthbridgescience.com
 0.0.0.0 heartstoneprojects.com
+0.0.0.0 hebspot.com
 0.0.0.0 hexforge.live
 0.0.0.0 heyuanchuang.com
 0.0.0.0 hgodaddy.com
@@ -997,7 +997,6 @@
 0.0.0.0 kobussiemens.com
 0.0.0.0 kodaimatsuda.com
 0.0.0.0 konoapp.fr
-0.0.0.0 kqai.net
 0.0.0.0 kraft-pechat.ru
 0.0.0.0 krungsriv1.com
 0.0.0.0 krv.cc
@@ -1545,6 +1544,7 @@
 0.0.0.0 sohu-tv-cba.com
 0.0.0.0 sohu-twtv.com
 0.0.0.0 sohu-zjtv.com
+0.0.0.0 solara-financelimited.com
 0.0.0.0 soundc1oud.com
 0.0.0.0 spankbnag.club
 0.0.0.0 sparkasse-informationen.ph
