@@ -1,0 +1,22 @@
+name: Report a dangerous site
+description: A scam, phishing, malware or fake-pharmacy site that should be on the list
+title: "Missing: "
+labels: ["missing threat"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please write the link defanged, so nobody clicks it by mistake: `example[.]com`, `hxxps://`.
+        Every report is checked before anything is added. You can also report at https://www.tekushi.com/report-a-link
+  - type: input
+    id: entry
+    attributes:
+      label: Domain or URL (defanged)
+      placeholder: scam-shop[.]example
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What it does
+      description: Where you saw it, what it pretends to be, what it asks for

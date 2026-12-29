@@ -1,0 +1,42 @@
+name: False positive / removal request
+description: An entry is wrong, or the site has been cleaned up
+title: "False positive: "
+labels: ["false positive"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Removal is free and depends only on the evidence. We reply within 2 working days, and an entry that is no
+        longer a threat leaves the list at the next daily update. Please don't include passwords or private data.
+        You can also ask for a review on our website: https://www.tekushi.com/review
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The domain or URL exactly as it appears in the list
+      placeholder: example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Why it should be removed
+      options:
+        - It's a legitimate site or business
+        - It was hacked and has been cleaned up
+        - It has a new owner
+        - Other (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What the site is, what breaks when it's blocked, and anything that helps us check (company registration, the date it was cleaned…)
+    validations:
+      required: true
+  - type: input
+    id: relation
+    attributes:
+      label: Your relationship to the site
+      placeholder: owner, host, user…

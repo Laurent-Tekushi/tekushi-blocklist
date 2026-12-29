@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask for a review on tekushi.com
+    url: https://www.tekushi.com/review
+    about: Think an entry is wrong? A person reviews every request and replies by email.
+  - name: How the list is made
+    url: https://www.tekushi.com/accuracy
+    about: How often we're wrong, what every entry rests on, how often we re-check.

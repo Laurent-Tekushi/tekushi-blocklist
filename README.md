@@ -46,14 +46,20 @@ The list holds the highest-confidence entries, up to 2,000 for now. It is not co
 
 ## Removal
 
-Think an entry is wrong, or the site has been cleaned up? **Open an issue with the [removal request](../../issues/new?template=removal.md) template**, or email support@tekushi.com. Removal is free and depends only on the evidence. We reply within 2 working days, and an entry that is no longer a threat leaves the list at the next daily update.
+Think an entry is wrong, or the site has been cleaned up? **Open a [false positive request](../../issues/new?template=false_positive.yml)**, or **[ask for a review](https://www.tekushi.com/review)** on our website. Removal is free and depends only on the evidence. We reply within 2 working days, and an entry that is no longer a threat leaves the list at the next daily update; each day's commit message counts what was added and removed.
+
+How often we're wrong, what every entry rests on and how often we re-check: **[tekushi.com/accuracy](https://www.tekushi.com/accuracy)**. Found a site that should be on the list? [Report it](../../issues/new?template=missing_threat.yml) (defanged, please). More in [CONTRIBUTING](CONTRIBUTING.md).
+
+## By the numbers
+
+On 29 December 2026: 1,981 domains. By evidence: 1,646 brand imitations detected by Tekushi, 250 named by a regulator or government, 104 malware hosts listed by abuse.ch. About 82% of the entries are in no other major threat list we compared with (HaGeZi Threat Intelligence Feeds), so the list adds to the ones you already use rather than repeating them.
 
 ## Licence and sources
 
 The list is released under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**: use it anywhere, including commercially, with credit to **Tekushi (https://www.tekushi.com)**.
 
-It is built from Tekushi's own detections and from sources that allow redistribution: abuse.ch ThreatFox and URLhaus (CC0), US government data (public domain: SEC, FDA, DOJ, OFAC) and the Autorité des marchés financiers (France, Licence Ouverte 2.0). These sources don't endorse Tekushi or this list.
+It is built from Tekushi's own detections and from sources that allow redistribution: abuse.ch ThreatFox and URLhaus (CC0), US government data (public domain: SEC, FDA, DOJ, OFAC) and the Autorité des marchés financiers (France, Licence Ouverte 2.0). These sources don't endorse Tekushi or this list. The full notice is in [NOTICE](NOTICE), the licence in [LICENSE](LICENSE).
 
 ## Need more?
 
-This list is a free, high-confidence part of Tekushi's data. The full data (every live threat with its risk, exploit, platform and live status, filtered your way, by file or API, or in an AI assistant through MCP) is at [tekushi.com/how-it-works](https://www.tekushi.com/how-it-works): $0.10 per live threat, clean URLs and neutralized threats free.
+This list is a free, high-confidence part of Tekushi's data. The full data (every live threat with its risk, exploit, platform and live status, filtered your way, by file or API, or in an AI assistant through MCP) is at [tekushi.com/how-it-works](https://www.tekushi.com/how-it-works): $0.10 per live threat, clean URLs and taken-down threats free.
