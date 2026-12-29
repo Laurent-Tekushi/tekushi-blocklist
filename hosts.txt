@@ -1,9 +1,13 @@
-# Tekushi Blocklist: hosts file
-# 1,981 entries. Updated 2026-12-29 10:31 UTC, daily.
-# Live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, re-checked before each update.
-# Homepage and removal requests: https://www.tekushi.com/blocklist
-# Repository: https://github.com/Laurent-Tekushi/tekushi-blocklist
-# Licence: CC BY 4.0 (credit: Tekushi, https://www.tekushi.com)
+# Title: Tekushi Blocklist (hosts file)
+# Description: Live, high-confidence scam, phishing, malware and fake-pharmacy domains, each confirmed by Tekushi's own checks or an authority, re-checked before every daily update.
+# Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
+# License: https://creativecommons.org/licenses/by/4.0/
+# Expires: 1 day
+# Last modified: 2026-12-29T16:28:24Z
+# Version: 202612291628
+# Entries: 1981
+# False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
+# Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
 0.0.0.0 0.guoguo.one
 0.0.0.0 0086hn.com
@@ -31,7 +35,6 @@
 0.0.0.0 515-tv-sohu.com
 0.0.0.0 5157444.com
 0.0.0.0 5ma40t.cyou
-0.0.0.0 5yr4my.cyou
 0.0.0.0 6x-rolex.com
 0.0.0.0 7gamesacesso.com
 0.0.0.0 81mmmm.com
@@ -271,13 +274,13 @@
 0.0.0.0 atlssian.com
 0.0.0.0 atolassian.com
 0.0.0.0 atrightprice.com
+0.0.0.0 att-mail-107819.weeblysite.com
 0.0.0.0 atualizacaoempresapj.digital
 0.0.0.0 atualizacaopjcliente.digital
 0.0.0.0 atualizacaopjclientes.digital
 0.0.0.0 atualizaclienteempresa.click
 0.0.0.0 atualizaclienteempresa.digital
 0.0.0.0 atualizaclienteempresa.live
-0.0.0.0 atualizacoes-digitais.lat
 0.0.0.0 atualizarclienteempresas.app
 0.0.0.0 atualizarnetempresa.app
 0.0.0.0 aurum.foundation
@@ -393,7 +396,6 @@
 0.0.0.0 calendarmeetings.de
 0.0.0.0 calenddy.com
 0.0.0.0 canadian-overnite.com
-0.0.0.0 canalhavan-central.is
 0.0.0.0 canaljuridiconetempresas.com
 0.0.0.0 canvalab.ru
 0.0.0.0 canvau.com
@@ -422,7 +424,6 @@
 0.0.0.0 cc-limited.com
 0.0.0.0 ccbymarriott.com.ar
 0.0.0.0 cchatgpt.site
-0.0.0.0 ccpanel.net
 0.0.0.0 ccsax.xyz
 0.0.0.0 ccwealthltd.com
 0.0.0.0 cecicecream.co.uk
@@ -802,6 +803,7 @@
 0.0.0.0 goldmarketbull.online
 0.0.0.0 golocalaruba.com
 0.0.0.0 goo-gle.de
+0.0.0.0 good-pills.com
 0.0.0.0 goodwinwilliam.com
 0.0.0.0 goofle.cn
 0.0.0.0 googlc.cn
@@ -844,7 +846,6 @@
 0.0.0.0 harkinslawfirm.com
 0.0.0.0 hb-sohu-live.com
 0.0.0.0 hbrtjc.cn
-0.0.0.0 hbuspot.com
 0.0.0.0 hcaptcha.xyz
 0.0.0.0 hcapthca.com
 0.0.0.0 healthbridgescience.com
@@ -883,7 +884,6 @@
 0.0.0.0 huaweil.com
 0.0.0.0 huaweiyx.com.cn
 0.0.0.0 hubspotclaude.com
-0.0.0.0 hubsppt.com
 0.0.0.0 huewei.com
 0.0.0.0 hugeoil.ca
 0.0.0.0 huzz-client.com
@@ -914,6 +914,8 @@
 0.0.0.0 incolmotosyamahapereira.com.co
 0.0.0.0 incyworld.link
 0.0.0.0 indexcapitalmarket.com
+0.0.0.0 inforos.ru
+0.0.0.0 inhousepharmacy.vu
 0.0.0.0 inisis.dev
 0.0.0.0 inity3d.com
 0.0.0.0 inmobi.top
@@ -1031,7 +1033,6 @@
 0.0.0.0 line0.me
 0.0.0.0 linee.me
 0.0.0.0 linkbyme.net
-0.0.0.0 linkedin-verificatio-oknf.bolt.host
 0.0.0.0 linkedin.org.cn
 0.0.0.0 linkedinclaim.nl
 0.0.0.0 linktree.me.uk
@@ -1137,6 +1138,7 @@
 0.0.0.0 modalinference.com
 0.0.0.0 momentosplus.com
 0.0.0.0 mondialdrelay.info
+0.0.0.0 monsterking.eu
 0.0.0.0 moonshotvote.cfd
 0.0.0.0 mordernatx.com
 0.0.0.0 mozills.com
@@ -1247,6 +1249,7 @@
 0.0.0.0 ondo.web.id
 0.0.0.0 onedrive-microsoft.1lets3.com
 0.0.0.0 onestlemonde.com
+0.0.0.0 online-ph.com
 0.0.0.0 onlinepills.ca
 0.0.0.0 opalooman.com
 0.0.0.0 openai-chatgpt.app
@@ -1699,6 +1702,7 @@
 0.0.0.0 trusfpilot.com
 0.0.0.0 trusstpilot.com
 0.0.0.0 trust-pilot.com
+0.0.0.0 trustedmedstore24.com
 0.0.0.0 trustinvestprotrade.com
 0.0.0.0 trustpilot.top
 0.0.0.0 trustpilot1.com
@@ -1816,6 +1820,7 @@
 0.0.0.0 whatsapp-helpdesk.my.id
 0.0.0.0 whatsapp-sky.com
 0.0.0.0 whatsapp-zone.com
+0.0.0.0 whatsapp111.autos
 0.0.0.0 whatsapp2step.top
 0.0.0.0 whatsappbets.com
 0.0.0.0 whatsappbusiness.hk
@@ -1952,7 +1957,6 @@
 0.0.0.0 yn-sohu-hd.com
 0.0.0.0 yn-sohu8.com
 0.0.0.0 yonggangsteel.com
-0.0.0.0 yonlendiriliyorsunuzbekleyiniz.cam
 0.0.0.0 you-4k-sohu.com
 0.0.0.0 youkuwiq.com.cn
 0.0.0.0 youtube-nocookie.info

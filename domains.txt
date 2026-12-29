@@ -1,9 +1,13 @@
-# Tekushi Blocklist: domains
-# 1,981 entries. Updated 2026-12-29 10:31 UTC, daily.
-# Live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, re-checked before each update.
-# Homepage and removal requests: https://www.tekushi.com/blocklist
-# Repository: https://github.com/Laurent-Tekushi/tekushi-blocklist
-# Licence: CC BY 4.0 (credit: Tekushi, https://www.tekushi.com)
+# Title: Tekushi Blocklist (domains)
+# Description: Live, high-confidence scam, phishing, malware and fake-pharmacy domains, each confirmed by Tekushi's own checks or an authority, re-checked before every daily update.
+# Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
+# License: https://creativecommons.org/licenses/by/4.0/
+# Expires: 1 day
+# Last modified: 2026-12-29T16:28:24Z
+# Version: 202612291628
+# Entries: 1981
+# False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
+# Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
 0.guoguo.one
 0086hn.com
@@ -31,7 +35,6 @@
 515-tv-sohu.com
 5157444.com
 5ma40t.cyou
-5yr4my.cyou
 6x-rolex.com
 7gamesacesso.com
 81mmmm.com
@@ -271,13 +274,13 @@ atlantiscp.com
 atlssian.com
 atolassian.com
 atrightprice.com
+att-mail-107819.weeblysite.com
 atualizacaoempresapj.digital
 atualizacaopjcliente.digital
 atualizacaopjclientes.digital
 atualizaclienteempresa.click
 atualizaclienteempresa.digital
 atualizaclienteempresa.live
-atualizacoes-digitais.lat
 atualizarclienteempresas.app
 atualizarnetempresa.app
 aurum.foundation
@@ -393,7 +396,6 @@ caiomonteiro.tech
 calendarmeetings.de
 calenddy.com
 canadian-overnite.com
-canalhavan-central.is
 canaljuridiconetempresas.com
 canvalab.ru
 canvau.com
@@ -422,7 +424,6 @@ cbsnews7.com
 cc-limited.com
 ccbymarriott.com.ar
 cchatgpt.site
-ccpanel.net
 ccsax.xyz
 ccwealthltd.com
 cecicecream.co.uk
@@ -802,6 +803,7 @@ goldmancapitalmanagement.com
 goldmarketbull.online
 golocalaruba.com
 goo-gle.de
+good-pills.com
 goodwinwilliam.com
 goofle.cn
 googlc.cn
@@ -844,7 +846,6 @@ happily-reloved.com
 harkinslawfirm.com
 hb-sohu-live.com
 hbrtjc.cn
-hbuspot.com
 hcaptcha.xyz
 hcapthca.com
 healthbridgescience.com
@@ -883,7 +884,6 @@ huaewei.com
 huaweil.com
 huaweiyx.com.cn
 hubspotclaude.com
-hubsppt.com
 huewei.com
 hugeoil.ca
 huzz-client.com
@@ -914,6 +914,8 @@ incolmotosyamahaitagui.com
 incolmotosyamahapereira.com.co
 incyworld.link
 indexcapitalmarket.com
+inforos.ru
+inhousepharmacy.vu
 inisis.dev
 inity3d.com
 inmobi.top
@@ -1031,7 +1033,6 @@ lilcosil.cc
 line0.me
 linee.me
 linkbyme.net
-linkedin-verificatio-oknf.bolt.host
 linkedin.org.cn
 linkedinclaim.nl
 linktree.me.uk
@@ -1137,6 +1138,7 @@ mnedium.com
 modalinference.com
 momentosplus.com
 mondialdrelay.info
+monsterking.eu
 moonshotvote.cfd
 mordernatx.com
 mozills.com
@@ -1247,6 +1249,7 @@ onaexplora.com
 ondo.web.id
 onedrive-microsoft.1lets3.com
 onestlemonde.com
+online-ph.com
 onlinepills.ca
 opalooman.com
 openai-chatgpt.app
@@ -1699,6 +1702,7 @@ trungtamkdpt.vn
 trusfpilot.com
 trusstpilot.com
 trust-pilot.com
+trustedmedstore24.com
 trustinvestprotrade.com
 trustpilot.top
 trustpilot1.com
@@ -1816,6 +1820,7 @@ whats-appm.cn
 whatsapp-helpdesk.my.id
 whatsapp-sky.com
 whatsapp-zone.com
+whatsapp111.autos
 whatsapp2step.top
 whatsappbets.com
 whatsappbusiness.hk
@@ -1952,7 +1957,6 @@ yetelegram.com
 yn-sohu-hd.com
 yn-sohu8.com
 yonggangsteel.com
-yonlendiriliyorsunuzbekleyiniz.cam
 you-4k-sohu.com
 youkuwiq.com.cn
 youtube-nocookie.info

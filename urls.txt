@@ -1,9 +1,13 @@
-# Tekushi Blocklist: URLs
-# 2,000 entries. Updated 2026-12-29 10:31 UTC, daily.
-# Live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, re-checked before each update.
-# Homepage and removal requests: https://www.tekushi.com/blocklist
-# Repository: https://github.com/Laurent-Tekushi/tekushi-blocklist
-# Licence: CC BY 4.0 (credit: Tekushi, https://www.tekushi.com)
+# Title: Tekushi Blocklist (URLs)
+# Description: Live, high-confidence scam, phishing, malware and fake-pharmacy domains, each confirmed by Tekushi's own checks or an authority, re-checked before every daily update.
+# Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
+# License: https://creativecommons.org/licenses/by/4.0/
+# Expires: 1 day
+# Last modified: 2026-12-29T16:28:24Z
+# Version: 202612291628
+# Entries: 2000
+# False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
+# Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
 http://0.guoguo.one/
 http://0086hn.com/
@@ -31,7 +35,6 @@ http://50den.com/
 http://515-tv-sohu.com/
 http://5157444.com/
 http://5ma40t.cyou/
-http://5yr4my.cyou/
 http://6x-rolex.com/
 http://7gamesacesso.com/
 http://81mmmm.com/
@@ -271,13 +274,13 @@ http://atlantiscp.com/
 http://atlssian.com/
 http://atolassian.com/
 http://atrightprice.com/
+http://att-mail-107819.weeblysite.com/
 http://atualizacaoempresapj.digital/
 http://atualizacaopjcliente.digital/
 http://atualizacaopjclientes.digital/
 http://atualizaclienteempresa.click/
 http://atualizaclienteempresa.digital/
 http://atualizaclienteempresa.live/
-http://atualizacoes-digitais.lat/
 http://atualizarclienteempresas.app/
 http://atualizarnetempresa.app/
 http://aurum.foundation/
@@ -393,7 +396,6 @@ http://caiomonteiro.tech/
 http://calendarmeetings.de/
 http://calenddy.com/
 http://canadian-overnite.com/
-http://canalhavan-central.is/
 http://canaljuridiconetempresas.com/
 http://canvalab.ru/
 http://canvau.com/
@@ -422,7 +424,6 @@ http://cbsnews7.com/
 http://cc-limited.com/
 http://ccbymarriott.com.ar/
 http://cchatgpt.site/
-http://ccpanel.net/
 http://ccsax.xyz/
 http://ccwealthltd.com/
 http://cecicecream.co.uk/
@@ -802,6 +803,7 @@ http://goldmancapitalmanagement.com/
 http://goldmarketbull.online/
 http://golocalaruba.com/
 http://goo-gle.de/
+http://good-pills.com/
 http://goodwinwilliam.com/
 http://goofle.cn/
 http://googlc.cn/
@@ -844,7 +846,6 @@ http://happily-reloved.com/
 http://harkinslawfirm.com/
 http://hb-sohu-live.com/
 http://hbrtjc.cn/
-http://hbuspot.com/
 http://hcaptcha.xyz/
 http://hcapthca.com/
 http://healthbridgescience.com/
@@ -883,7 +884,6 @@ http://huaewei.com/
 http://huaweil.com/
 http://huaweiyx.com.cn/
 http://hubspotclaude.com/
-http://hubsppt.com/
 http://huewei.com/
 http://hugeoil.ca/
 http://huzz-client.com/
@@ -914,6 +914,8 @@ http://incolmotosyamahaitagui.com/
 http://incolmotosyamahapereira.com.co/
 http://incyworld.link/
 http://indexcapitalmarket.com/
+http://inforos.ru/
+http://inhousepharmacy.vu/
 http://inisis.dev/
 http://inity3d.com/
 http://inmobi.top/
@@ -1031,7 +1033,6 @@ http://lilcosil.cc/
 http://line0.me/
 http://linee.me/
 http://linkbyme.net/
-http://linkedin-verificatio-oknf.bolt.host/
 http://linkedin.org.cn/
 http://linkedinclaim.nl/
 http://linktree.me.uk/
@@ -1137,6 +1138,7 @@ http://mnedium.com/
 http://modalinference.com/
 http://momentosplus.com/
 http://mondialdrelay.info/
+http://monsterking.eu/
 http://moonshotvote.cfd/
 http://mordernatx.com/
 http://mozills.com/
@@ -1247,6 +1249,7 @@ http://onaexplora.com/
 http://ondo.web.id/
 http://onedrive-microsoft.1lets3.com/
 http://onestlemonde.com/
+http://online-ph.com/
 http://onlinepills.ca/
 http://opalooman.com/
 http://openai-chatgpt.app/
@@ -1699,6 +1702,7 @@ http://trungtamkdpt.vn/
 http://trusfpilot.com/
 http://trusstpilot.com/
 http://trust-pilot.com/
+http://trustedmedstore24.com/
 http://trustinvestprotrade.com/
 http://trustpilot.top/
 http://trustpilot1.com/
@@ -1816,6 +1820,7 @@ http://whats-appm.cn/
 http://whatsapp-helpdesk.my.id/
 http://whatsapp-sky.com/
 http://whatsapp-zone.com/
+http://whatsapp111.autos/
 http://whatsapp2step.top/
 http://whatsappbets.com/
 http://whatsappbusiness.hk/
@@ -1952,7 +1957,6 @@ http://yetelegram.com/
 http://yn-sohu-hd.com/
 http://yn-sohu8.com/
 http://yonggangsteel.com/
-http://yonlendiriliyorsunuzbekleyiniz.cam/
 http://you-4k-sohu.com/
 http://youkuwiq.com.cn/
 http://youtube-nocookie.info/
