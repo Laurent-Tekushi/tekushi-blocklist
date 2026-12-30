@@ -1,0 +1,13 @@
+{
+  "title": "Tekushi Blocklist",
+  "upload_type": "dataset",
+  "description": "<p>Live, high-confidence scam, phishing, malware and fake-pharmacy domains, each confirmed by Tekushi's own checks or an authority (a regulator or government agency, or abuse.ch), re-checked before every daily update. Formats: domains, hosts, adblock, URLs and a CSV with the evidence for each entry.</p><p>Each Zenodo version is a monthly snapshot of the list. The latest list is always at https://github.com/Laurent-Tekushi/tekushi-blocklist and https://www.tekushi.com/blocklist.</p><p>Parts of the data come from abuse.ch ThreatFox and URLhaus (CC0 1.0), US government works (public domain) and the Autorité des marchés financiers, France (Licence Ouverte 2.0, source: AMF). These sources don't endorse Tekushi or this list.</p>",
+  "creators": [{"name": "Tekushi"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["blocklist", "DNS blocklist", "phishing", "scam", "malware", "malicious domains", "threat intelligence", "online safety"],
+  "related_identifiers": [
+    {"identifier": "https://www.tekushi.com/blocklist", "relation": "isDocumentedBy", "resource_type": "other"},
+    {"identifier": "https://www.tekushi.com/accuracy", "relation": "isDocumentedBy", "resource_type": "other"}
+  ]
+}

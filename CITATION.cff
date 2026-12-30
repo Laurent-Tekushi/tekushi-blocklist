@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this list in research, please cite it as below."
+title: "Tekushi Blocklist"
+type: dataset
+authors:
+  - name: "Tekushi"
+    website: "https://www.tekushi.com"
+license: CC-BY-4.0
+url: "https://www.tekushi.com/blocklist"
+repository-code: "https://github.com/Laurent-Tekushi/tekushi-blocklist"
+keywords:
+  - blocklist
+  - phishing
+  - scam
+  - malware
+  - threat intelligence
