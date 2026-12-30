@@ -3,14 +3,13 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-30T09:19:02Z
-# Version: 202612300919
-# Entries: 1534
+# Last modified: 2026-12-30T09:20:13Z
+# Version: 202612300920
+# Entries: 1411
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
 0.guoguo.one
-0086hn.com
 0755c.com
 0office.com
 120129812-1f0.courses
@@ -21,7 +20,6 @@
 1vpns.net
 2027naver.com
 2139.ltd
-24freedom.ru
 24hreup.biz
 24hreup.com
 264108.xyz
@@ -29,14 +27,12 @@
 4eclient.com
 4nrx.md
 4rx-pharmacy.org
-50den.com
 5157444.com
 5yr4my.cyou
 77canada.com
 77canadapharmacy.com
 77canadapharmacy.net
 8078794.cc
-81mmmm.com
 8xbetpro.me
 911healthshop.com
 92lotterygame.net
@@ -44,8 +40,6 @@
 95okx.com
 a2zapk.dev
 a6c.binance-web.com
-aapl.online
-aauaraomex.top
 abonnesclients-renouvellable.info
 abortionpillrx.com
 abortionpillsrx.com
@@ -67,9 +61,7 @@ addwbss.top
 adeobe.com
 adobe-sec.top
 adobegivesthanks.com
-adultxadult.com
 advancedsupps.com
-adventure-time.online
 aesthetic-essentials.com
 aeza.net
 aeza.ru
@@ -77,9 +69,6 @@ affinity-group.com
 afrivaultai.net
 agcslt.com
 agebox.com
-agentlinkedin.ai
-agyayou-group.cn
-ahmudulhasan.com
 ai-couponeau.com
 aibull.men
 airtel-ng.org
@@ -103,7 +92,6 @@ allegrolokalnie.9825x212v1.top
 allegrolokalnie.pl-oferta-zakupteraz56125.shop
 allegrovip.net
 allketaminehcl.com
-allsonic.shop
 allstateline.com
 alpha-consulting.net
 alphainvestmentllc.com
@@ -134,13 +122,11 @@ api.zc3dw.xyz
 apk.penpalapp.me
 apka1.mewin.cc
 apkquora.com
-apnarhosting.com
 app.webtrader-ai.com
 appbisabanco.com
 appchatempresarial.com
 appempresarial.com
 appleid-icloudmac.com
-applevalleyheightscountywaterdistrict.com
 apps-hele8-sohu.com.cn
 appyessoptusnet.com
 aprovado.men
@@ -187,7 +173,6 @@ aurum.foundation
 autoatendimentogrb.pro
 autoconfig.icloud-find.us
 autoconfig.icloud-findmy.dev
-autoforrent.com
 avoirgence.app
 avolut-google.sso-auth-login.net
 axeovix.digital
@@ -195,9 +180,7 @@ azulonboardsorteador.com.br
 bachmanninc.ca
 bafilerinix-pro.com
 baiduk.com
-bangobros.com
 bankofamericatreasury.info
-barcelonaschiringuito.com
 baysideequitygroup.com
 bbdbw.shop
 bbprospect.com
@@ -211,17 +194,10 @@ berliner-sparkasse.com.ph
 berrscottelliott.com
 bestachange.click
 bestcanadiantabs.com
-bestseller2027.click
-bestseller2027.info
-bestseller2027.my
-bestseller2027.sbs
-bestseller2027.site
-bestseller2027.top
 betasus-girin.icu
 betasus2657.com
 betasus472.com
 betby.io
-better-company.co
 beyondstandard.org
 bhaginidevelopers.com
 binanceii.com
@@ -239,13 +215,11 @@ bloodymaryshow.com
 blpgspot.com
 bluebirdschildcare.uk
 bluefusions.com
-bluekarmaresort.com
 bluepearlformen.com
 blueridgefinancialgroup.com
 blxparty.com
 bnlitalia.app
 bnyfflike.xyz
-bobswatches.shop
 bolsadevaloresai.com
 bonerbros.wtf
 boneri-3m.cn
@@ -283,13 +257,11 @@ buydrugsorderonline24.com
 buyingantibioticsonline.ru
 buymetronidazolenorx.com
 buynetmeds.com
-buyusauto.com
 buyzopicloneonline.com
 bv.binance-web.com
 byttedomme-ai.org
 c-telegram.com
 c3q3.com
-caidanmgmt.com
 caiomonteiro.tech
 calendarmeetings.de
 canadameds24h.com
@@ -351,12 +323,7 @@ cheapillsonline.com
 cheapmedicineshop.com
 cheaptrustedpharmacy.com
 choleslo.com
-chrustianbook.com
-chyeseng.com
-cicentre.net
-cityservepdx.org
 cityunion-bank.com
-claimbid.lol
 clarorecargue.com
 clearfield4011mail.com
 clickhack.com
@@ -372,12 +339,10 @@ clubpresenteprime.pro
 cmasc.us
 coatforsun.com
 cohenandpartners.com
-com-signin.ws
 communityboard13.org
 computadorasbuenas.com.mx
 consultasclaro.com
 contarizia-ai.net
-convertertools.online
 copiersnw.com
 cordex-gpt.org
 coredexfix.xyz
@@ -404,9 +369,7 @@ cs2-gift.com
 csacquisition.com
 curiumreborn.phantomstealer.st
 cvimeo.com
-cxase.com
 d-pharmacy.com
-danieldelivery.com
 daniwindsor.com
 darwinacg.com
 dashpct.com
@@ -420,7 +383,6 @@ de-gesundheitsdienlstt.com
 deborabastosplastica.com.br
 deepseekfb.com.cn
 deepseeklc.com.cn
-deepseeklin.com.cn
 deepseekoi.com.cn
 deepseektf.com.cn
 deepseekwo.com.cn
@@ -428,7 +390,6 @@ deepseekym.com.cn
 deer.ee
 deer.is
 deer.st
-deeus.com
 derma-solution.com
 dervixline.com
 deshbanglabd.tv
@@ -449,10 +410,8 @@ doft.us
 dokumenten-zustellung.com
 domaine-creditane.org
 dookinq.com
-dot11radio.com
 doulia-boutique.store
 doutorcolombo.com
-douyinmanhua.hk.cn
 doxycyclinecheap.com
 dpcapitalgroup.com
 dr.binance-web.com
@@ -472,11 +431,9 @@ eclawflorida.com
 eclipsesearch.org
 edencradlecare.org
 edisontransfer.com
-edwardkones.com
 effectivehealthyproducts.com
 ehegisnightmare.icu
 eirmed360.com
-ekgaqy.com
 elazigescortbak.xyz
 elazigescortsever.xyz
 elegantfigure.com
@@ -497,7 +454,6 @@ eublackdeals.org
 europa-capital.com
 eva-nutrition.com
 everesztcleanup.com
-everydayconsumers.org
 everymarket.com
 evriarrangedeliveryuk.com
 evridealong.com
@@ -527,7 +483,6 @@ fdsus.org
 fed-us.org
 fedexpressshipping.com
 feiraolimpahoje.com
-femerrc.com
 fenixsecurities.site
 ffargentina.com
 ffbetaserveri.com
@@ -554,7 +509,6 @@ firmamentclient.com
 firstamericangroup.net
 firstavenue.com
 firstcreditmerchant.online
-fishingspb.ru
 fitfirmandfabulous.com
 fitoterapiausa.com
 flagylbuying.com
@@ -565,11 +519,9 @@ fnamazon.com
 fnwecom.shop
 fofi8h3419299.study
 forexprotrades.com
-forhonorheroseries.com
 fortisimtrade.com
 fortressig.com
 forwarderz.com
-free-webcam.site
 freechatgpt.work
 freefire-max.com
 freefirelikes.com
@@ -595,7 +547,6 @@ garenamenu.com.br
 garretthopkins.com
 gartcorp.com
 gateio-china.com
-gatewaythaodien.com.vn
 gcmworldwide.com
 gdfytuyi.io
 gearisle.com
@@ -609,18 +560,15 @@ genobioscience.com
 geralisensao.digital
 geralpt.com
 getarize.com
-getaudiofromvideo.com
 getgreenlumber.com
 gey99.cc
 gfcworldwide.com
-gg0.io
 ggm-wealth.com
 ghasset.com
 ghostgroup.org
 ginsengkianpipil.com
 giradreseguncel.com
 girisbetasus.world
-glavdomain.top
 glendalemgt.com
 global-fx.com
 global-pandemic-vaccines.com
@@ -629,11 +577,9 @@ globalmergersacquisitions.com
 globalpharmacyplus.com
 globalpharmacyrx.com
 globaltradexplus.com
-globo.forum
 glowface.store
 glownestbeauty.com
 gnmart.com
-go88b.pro
 goaexplocation.com
 goglecn.com
 goldlaminates.com
@@ -658,13 +604,10 @@ googleeptay.com
 googleepway.com
 googleplaydown.com
 goople.pl
-gooqlle.com
 gordontait.com
-goreal.at
 gorillahealing.com
 gr8api.io
 graceclover.com
-grand-tour.org
 granddex.io
 gratc.org
 greatmedz.com
@@ -694,13 +637,11 @@ hautemondreve.digital
 hbrtjc.cn
 hcapthca.com
 healthbridgescience.com
-heartstoneprojects.com
 hexameds.com
 hexforge.live
 heyuanchuang.com
 hh-homebase.de
 hhbank.com.kh
-highlandi.net
 hilfemyhermes.com
 hirehacker.net
 hitmaker.work
@@ -717,7 +658,6 @@ honeypack.com
 honeyworldusa.com
 hotdetoxllc.com
 hotpharmacy.net
-hpjav.online
 https-bclub.tk
 hugeoil.ca
 huzz-client.com
@@ -728,7 +668,6 @@ icc-us.org
 id28822.beer
 id2893422.shop
 id4782531.shop
-idasmin.com
 ie-us.org
 iegerardoariasramirez.edu.co
 iko-login.com
@@ -763,7 +702,6 @@ itaucotascontempladas.com.br
 itaxation.com
 itm.ebay.co.uk.6e960cfc01e049.de
 itrustgreenearth.com
-itsyncsolutions.com
 iustlive.com
 ivermectin24h.com
 ivsupplyclinic.com
@@ -775,14 +713,11 @@ jdlinvest.com
 jdtrading.us
 jerseyshoresupplements.com
 jimushiguang.com
-jjjvzv.com
-jnbftd.com
 jobs4.co.uk
 jofeirao.com
 jorgehurtadogrueso.es
 jpmorganasset.in
 jszjissd.ph-whatsapp.com
-jugijuku.com
 juridicahabilitacao.click
 kaboomformen.com
 kaixolit.com
@@ -793,20 +728,16 @@ kedlc.ca
 kenilworthma.com
 keowell.com
 kesslingkraftki.net
-kienthucso.online
-kimhg.com
 kinajkalaoze.forum
 kiprime.org
 kiras.site
 kirnetlog.com
-kkbabys.com
 kodaimatsuda.com
 koreafillerexperts.com
 koreanfillers.com
 kraken-onion.cc
 kronentradergptapp.org
 krungsriv1.com
-krv.cc
 kryptonclient-cracked.com
 ksyjzb.com
 kuaishoujsb.cn
@@ -817,7 +748,6 @@ kzxmp.com
 l.guoguo.one
 lamilagrosalab.com
 latinfoodsmarket.com
-laymedan.co
 leaderformulas.com
 leap-bronze.com
 legacycapitalmgmt.com
@@ -825,14 +755,12 @@ legaltrustcoin.com
 leighpaynecreative.com
 lesrouleaux.com
 lesstrx.com
-letsdancevacations.com
 lexigap.com
 liberacaoempresa.digital
 liberacaoempresa.pro
 libidoshops.com
 lido-fi.one
 lilcosil.cc
-linkbyme.net
 lintcapitals.com
 lionmeds.com
 lipoblueadvance.com
@@ -875,7 +803,6 @@ mail.amazon-publishers.co
 mail.outlookmails.de
 majestictab.com
 makingitalifestyle.com
-marc21.com
 marlowclient.com
 marlowclient.net
 masecgroup.com
@@ -911,7 +838,6 @@ meltriona.org
 mengxinbag.com
 mercermonin.com
 meritking-casino.top
-meritphone.com
 meromachodrink.com
 mfacebock.com.vn
 mfacebooks.com.vn
@@ -924,7 +850,6 @@ mivuelo.app
 ml.cloud
 modalinference.com
 mofanue.com
-mohassaba.com
 mokgoogle.com
 momentosplus.com
 monrenouvellement-assurances.com
@@ -942,12 +867,9 @@ mparivahannxtgen-mm.net
 mphouserome.com
 msf.global
 muakimcuongfreefire.com
-multigest.fr
 multtradeinvestmentlimited.ltd
 my-investment.com
 my-paramountedgeai.org
-mycouturier.com
-myfavlist.com
 mykaiserhandelaiapp.net
 mymooneyit.it
 mynorthernshop.com
@@ -978,7 +900,6 @@ nextgenmparivahan.qpon
 nextlevelagency.com
 nezertronixpro-ar.live
 nft-uni.com
-nhcps.site
 nic.mparivahan.infoapp.live
 nilopalopexilivovaro.digital
 njsolicitors.com
@@ -1009,7 +930,6 @@ oferta89375.click
 officenetgear.com
 official-drugstore.com
 ofifice36authsecuon.icu
-oke89.org
 okta.vip
 okxapp35yfud4.org.cn
 okxappm452.org.cn
@@ -1027,9 +947,7 @@ onlinepharmacynorx.com
 onlinepharmacywithoutaprescription.ru
 onlinepills.ca
 opalooman.com
-openairspace.store
 openlinktoyou.com
-operation-mer-propre.com
 opsecmod.st
 opticsfast.com
 opzero.ru
@@ -1040,7 +958,6 @@ oringo-client.com
 oringo-client.net
 ottopocket.com
 outlookmails.de
-overchip.ru
 pacificventuresinc.com
 pagossegurosqualitas.com
 painaz.com
@@ -1077,7 +994,6 @@ pills-24h.com
 pillsfromcanada.com
 pinecrestcorp.com
 pioneerfund.org
-pizzaplanetturda.com
 pjatualizacaoempresa.digital
 pjnetempresarial.com
 pl-oferta-zakupteraz56125.shop
@@ -1122,14 +1038,12 @@ princeholdinggroup.com
 private-trading.com
 prod24.top
 productosnaturalesca.com
-propertyvaluereports.com.au
 proxyserverff.io.in
 prywanm8549j.casa
 pudppkqcs.icu
 pulsenova.cc
 pulsocastellano365.com
 pureedgenutrition.com
-pushperformancegym.com
 qalwa.com
 qandi.net
 qatalystpartnerslp.com
@@ -1139,7 +1053,6 @@ qrgonline.com
 qualitydrugstorenow24.com
 quantenki.net
 quartz-opal.com
-quixotic-high.com
 qwebex.com
 qyqiuyouhui-xiaomi.com.cn
 radioszhahrvand.com
@@ -1147,7 +1060,6 @@ radium-client.net
 rakpaolaiker.forum
 ralquenor.org
 rawchocolata.com
-rawkuma.me
 raysvitamins.com
 realfastdrugstore.net
 realpharmacyrx.net
@@ -1166,9 +1078,7 @@ remdesivirmx.com
 remyassoc.com
 representantehomeoffice.com.br
 revenue.com
-reviewfaro.com
 rewards-xrp.app
-rexd.ru
 rexdaddybusiness.com
 rfdrugstore.com
 riderome.com
@@ -1188,7 +1098,6 @@ royalstresser.com
 rsbta.com
 rsc-global.com
 rsvproperileslecmuvailprp.com
-ru-mail-1.ru
 rx2go.com
 rxcarrier.com
 rxdownunder.com
@@ -1203,13 +1112,10 @@ salvageworldauctions.com
 sandra-pharma.is
 sasdasss.top
 sassadss.top
-sat.lat
-saveatautppay.com
 sazivann.at
 sbcapitalmanagementinc.com
 sbregistry.com
 sbssdbb.top
-scaling.site
 scan-ki.com
 scdy999.com
 scesi.com
@@ -1250,15 +1156,12 @@ shslpskl.top
 shumaoai.com
 signdocs.icu
 signin.google-k12-alert.com
-siliconera.xyz
 silverbergassociates.com
 simplyviagra.com
 simpole.nl
 sinbad.io
 singularitydotcom.online
 sitegiris10.pro
-situsslotonline.live
-skfif.com
 sklsklpss.top
 skyblock-extras.org
 skyblockextras.org
@@ -1287,7 +1190,6 @@ solovital.com
 sorcerz.com
 sparkasse-informationen.ph
 spcx11g.com
-spiritsinwilloughby.com
 spo3878792.casa
 sportspromotion.mx
 spotifypremiummodapk.pro.in
@@ -1298,10 +1200,8 @@ ssciencedirect.com
 ssnn.work
 stake-06-maxalt.co
 stakefjordki.net
-standardintelligence.net
 stc-spb.ru
 steamcommunityq.com
-steamid.se
 stellantisfince.com
 sterkkapiteld.shop
 stiffdays.com
@@ -1319,7 +1219,6 @@ supremesecurityteam.com
 suprimoimports.com
 sureapi.ng
 sustainformula.com
-svenweb.cc
 swasass.top
 swispass.me
 swissdexprofits.com
@@ -1328,7 +1227,6 @@ swoopventures.com
 swswss.shop
 sync.microsoftupdateonline.com
 synergycap.net
-systechlab.org
 szmagnate.com
 taecox.com
 tapeetea.com
@@ -1339,7 +1237,6 @@ teams-google.com
 teaqwa.homes
 teaqwf.homes
 teaqwg.homes
-teeosophy.com
 teiegrarn.org
 tejocotemexican.com
 telegram-desktop.com
@@ -1353,7 +1250,6 @@ themexicanpharmacyonline.com
 thesafepills.org
 thirstyrun.com
 tiktokn.com
-tjro.net
 tlc-law.com
 tokotaf.online
 topdrugstore24.com
@@ -1409,7 +1305,6 @@ use-resolva.com
 uslcb.org
 usroyalhoney.com
 usuariomaster.live
-usur.ru
 uswus.top
 uwidata.com
 v8fvmxa.shop
@@ -1427,13 +1322,11 @@ ventio.vu
 verificationdat.com
 vertex-42.top
 vertexltd.cc
-vetartproject.com
 viabcpweb.com
 vietnamus.store
 villasuae.ae
 vinted-order453.com
 vipproxyserverff.com.in
-virginaltantic.com
 vloudflare.com
 voahax.com
 voltcandy.com
@@ -1442,12 +1335,10 @@ vroxusa.com
 vtmarkets-fr.com
 wachstutzung.com
 wagerhub888.com
-watch-youtube.com
 wcfinancialgroup.com
 wcsti.com
 web3.outlook1.cc
 web5.outlook1.cc
-webauftritte.com
 webgenericpharmacyonline24.com
 webmail.glovonetwork.com
 webmail.icloud-find.us
@@ -1463,7 +1354,6 @@ wexfordadvisory-ltd.com
 whatsappbusiness.hk
 whatsappgroup.cc
 whettonlaw.com
-whzapp.co
 wibadoo.com
 winnersvoyagetours.com
 winseterra.com
@@ -1481,17 +1371,7 @@ www-google-app.com
 www-telegram-cnzh.com.cn
 www.bmsmigration.com
 www.velkacenamohelnice.cz
-wwwgg239.com
 wywgcy.com
-xbox360gaoqingshipinxian0.cn
-xbox360gaoqingshipinxian1.cn
-xbox360gaoqingshipinxian2.cn
-xbox360gaoqingshipinxian3.cn
-xbox360gaoqingshipinxian5.cn
-xbox360gaoqingshipinxian6.cn
-xbox360gaoqingshipinxian7.cn
-xbox360gaoqingshipinxian8.cn
-xbox360gaoqingshipinxian9.cn
 xceleratedweightloss.com
 xclaude.ai
 xloudflare.com
@@ -1508,7 +1388,6 @@ xrpdesks.com
 xshifen.com
 xsvrs.com
 xx.guoguo.one
-xy8877.com
 yad2kfd.cn
 yamahamonteria.co
 yamahamotocreditosguaviare.com
@@ -1524,9 +1403,7 @@ you8tube.com
 your-meds-store.com
 yourcanadianmeds.com
 yourtramadol.com
-youtubest.top
 yvipharmacy.com
-zamba55.net
 zeee.buzz
 zen-herbs.com
 zeniteri.one
