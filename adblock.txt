@@ -4,29 +4,33 @@
 ! Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 ! License: https://creativecommons.org/licenses/by/4.0/
 ! Expires: 1 day
-! Last modified: 2026-12-30T10:30:45Z
-! Version: 202612301030
-! Entries: 1293
+! Last modified: 2026-12-30T12:43:23Z
+! Version: 202612301243
+! Entries: 1411
 ! False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 ! Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 !
 ||0.guoguo.one^
 ||0755c.com^
+||0office.com^
 ||120129812-1f0.courses^
 ||137658.com^
 ||137688.com^
 ||1canadianxpills.com^
 ||1trues.com^
 ||1vpns.net^
+||2027naver.com^
 ||2139.ltd^
 ||24hreup.biz^
 ||24hreup.com^
 ||264108.xyz^
+||2adobe.com^
 ||4eclient.com^
 ||4nrx.md^
 ||4rx-pharmacy.org^
 ||5157444.com^
 ||5yr4my.cyou^
+||6x-rolex.com^
 ||77canada.com^
 ||77canadapharmacy.com^
 ||77canadapharmacy.net^
@@ -35,8 +39,10 @@
 ||911healthshop.com^
 ||92lotterygame.net^
 ||9358394j3121.shop^
+||95okx.com^
 ||a2zapk.dev^
 ||a6c.binance-web.com^
+||abcyoutube.com^
 ||abonnesclients-renouvellable.info^
 ||abortionpillrx.com^
 ||abortionpillsrx.com^
@@ -55,6 +61,7 @@
 ||adamssecret.com^
 ||add-tx2-kraken.com^
 ||addwbss.top^
+||adeobe.com^
 ||adobe-sec.top^
 ||adobegivesthanks.com^
 ||advancedsupps.com^
@@ -71,9 +78,12 @@
 ||airtelgasl.com^
 ||airtelplay.space^
 ||akdemos.net^
+||akibaba.com^
+||albiaba.com^
 ||alegro.top^
 ||alfia.com^
 ||algoblaze.co^
+||aliexpressv.com^
 ||alipotecus.com^
 ||allcaregestora.com^
 ||alledstar.com^
@@ -106,6 +116,9 @@
 ||antibioticsonlineovernightdelivery.ru^
 ||antiinfectivedrugs.com^
 ||anualpasevolaris.com.mx^
+||anydesk-fjz.cn^
+||anydesk-jxq.cn^
+||anydesk-zfv.cn^
 ||apex-options.com^
 ||apex376partners.com^
 ||apexglobalx.com^
@@ -113,22 +126,28 @@
 ||api.zc3dw.xyz^
 ||apk.penpalapp.me^
 ||apka1.mewin.cc^
+||apkpure3q.com.cn^
+||apkquora.com^
 ||app.webtrader-ai.com^
 ||appbisabanco.com^
 ||appchatempresarial.com^
 ||appempresarial.com^
 ||appleid-icloudmac.com^
+||apps-hele8-sohu.com.cn^
 ||appyessoptusnet.com^
 ||aprovado.men^
 ||arcadiagroup.vg^
+||arcxiv.org^
 ||ardentadvisers.com^
 ||arktrix.app^
 ||armazembakery.com.br^
 ||army.com^
 ||armyenlist.com^
+||arsiv.org^
 ||arsu.eu^
 ||artriking.us^
 ||asaas.com.mx^
+||asdobe.com^
 ||asiapacificgroup.com^
 ||assetcapsules4u.com^
 ||assistance-ui.info^
@@ -142,6 +161,7 @@
 ||athenscapitalmanagement.com^
 ||atherenergyofficial.com^
 ||athexio.org^
+||atiassian.com^
 ||atlanticdrugsonline.com^
 ||atlantiscp.com^
 ||atrightprice.com^
@@ -164,6 +184,7 @@
 ||azulonboardsorteador.com.br^
 ||bachmanninc.ca^
 ||bafilerinix-pro.com^
+||baiduk.com^
 ||bankofamericatreasury.info^
 ||baysideequitygroup.com^
 ||bbdbw.shop^
@@ -185,6 +206,7 @@
 ||betby.io^
 ||beyondstandard.org^
 ||bhaginidevelopers.com^
+||binance-cc.org.cn^
 ||binanceii.com^
 ||binaryinvestexpert.com^
 ||binatrex.com^
@@ -194,9 +216,9 @@
 ||bitcoinsinvestmentexperttrade.websites.co.in^
 ||bitgi.com^
 ||blackjob.biz^
-||blamedame.com^
 ||blankterrmall.com^
 ||bloodymaryshow.com^
+||blpgspot.com^
 ||bluebirdschildcare.uk^
 ||bluefusions.com^
 ||bluepearlformen.com^
@@ -217,6 +239,7 @@
 ||bottlepill.com^
 ||bproductline.com^
 ||brad-artificial.com^
+||brand-168-douyin.com.cn^
 ||breezeclient.org^
 ||brendaviumai.com^
 ||brinvestmentpro.digital^
@@ -275,6 +298,8 @@
 ||cautelivure-ai.org^
 ||cc-binance.hl.cn^
 ||cc-limited.com^
+||ccheckpoint.com^
+||ccpanel.net^
 ||ccsax.xyz^
 ||ccwealthltd.com^
 ||celestapro.com^
@@ -303,6 +328,7 @@
 ||cheaptrustedpharmacy.com^
 ||choleslo.com^
 ||cityunion-bank.com^
+||ckoudflare.net^
 ||clarorecargue.com^
 ||clearfield4011mail.com^
 ||clickhack.com^
@@ -311,16 +337,24 @@
 ||clienteatualizaempresa.info^
 ||clienteatualizaempresa.pro^
 ||clientesclara-pe.click^
+||cliudflare.net^
+||clloudflare.net^
 ||cloud-client.org^
+||cloudf1are.net^
+||cloudfkare.com^
+||cloudflaer.com^
+||cloudflarre.net^
+||clousflare.net^
+||clouudflare.net^
 ||clube.baby^
 ||clubpresenteprime.pro^
 ||cmasc.us^
 ||coatforsun.com^
 ||cohenandpartners.com^
 ||communityboard13.org^
-||computadorasbuenas.com.mx^
 ||consultasclaro.com^
 ||contarizia-ai.net^
+||cooudflare.net^
 ||copiersnw.com^
 ||cordex-gpt.org^
 ||coredexfix.xyz^
@@ -332,9 +366,12 @@
 ||cosmenic.net^
 ||cosmo-korea.com^
 ||cosyvoiceai.com^
+||coupanghot.app^
 ||coveredbridgegroup.us^
 ||cpa-advisory.com^
 ||cpanel.glovonetwork.com^
+||cpoudflare.net^
+||crazygames-zh.com.cn^
 ||credsystemportaldolimite.com.br^
 ||crypto-tradinghub.com^
 ||cryptobravos.com^
@@ -344,10 +381,13 @@
 ||crystalpvpclient.com^
 ||cs2-gift.com^
 ||curiumreborn.phantomstealer.st^
+||cvimeo.com^
 ||d-pharmacy.com^
+||dairyqueenusa.com^
 ||daniwindsor.com^
 ||darwinacg.com^
 ||dashpct.com^
+||datadoghq.org^
 ||daviscompanyllc.com^
 ||daynighthealthcare.com^
 ||daynighthealthcare247.com^
@@ -356,11 +396,18 @@
 ||dc-markets.com^
 ||de-gesundheitsdienlstt.com^
 ||deborabastosplastica.com.br^
+||deepseekfb.com.cn^
+||deepseeklc.com.cn^
+||deepseekoi.com.cn^
+||deepseektf.com.cn^
+||deepseekwo.com.cn^
+||deepseekym.com.cn^
 ||deer.is^
 ||derma-solution.com^
 ||dervixline.com^
 ||deshbanglabd.tv^
 ||detoxtheweightaway.com^
+||devex-roblox.com^
 ||dgructf.net^
 ||dhyeyparekh.in^
 ||diafana-valianzura.com^
@@ -369,11 +416,13 @@
 ||digitalportalonline.com^
 ||dinersclub-vip.com^
 ||dis-us.org^
+||discorcl.com^
 ||discountmeds.su^
 ||dmrconsultingllc.com^
 ||doft.us^
 ||dokumenten-zustellung.com^
 ||domaine-creditane.org^
+||dookinq.com^
 ||doulia-boutique.store^
 ||doutorcolombo.com^
 ||doxycyclinecheap.com^
@@ -393,7 +442,6 @@
 ||eastlinklondon.com^
 ||eclawflorida.com^
 ||eclipsesearch.org^
-||edencradlecare.org^
 ||edisontransfer.com^
 ||effectivehealthyproducts.com^
 ||ehegisnightmare.icu^
@@ -410,7 +458,7 @@
 ||ene.binance-web.com^
 ||enexchanger.com^
 ||equinoxresidencesadgm.com^
-||equinoxtrade.digital^
+||escala-fneto.com.br^
 ||eshoponlineusa.com^
 ||estaderma.com^
 ||esteticapaolapineda.com^
@@ -425,6 +473,7 @@
 ||extrapharma.com^
 ||extrapharmacy.ru^
 ||eyeglassesdepot.com^
+||ezshopify.com^
 ||eztradefx.com^
 ||facebook-qiqi.com^
 ||facebookshops.best^
@@ -441,6 +490,7 @@
 ||fastlineassetplc.com^
 ||fastweightlossgarcinia.com^
 ||faturaonline.app^
+||fclaude.ai^
 ||fdsus.org^
 ||fed-us.org^
 ||fedexpressshipping.com^
@@ -483,6 +533,7 @@
 ||fortisimtrade.com^
 ||fortressig.com^
 ||forwarderz.com^
+||france-registre.com^
 ||freechatgpt.work^
 ||freefire-max.com^
 ||freefirelikes.com^
@@ -490,6 +541,7 @@
 ||freepage.cc^
 ||freevaccinecovax.org^
 ||frenchyassociate.fr^
+||friskposten.se^
 ||frostaltd.ru^
 ||frostcp.com^
 ||frutaplanta.com^
@@ -501,6 +553,7 @@
 ||ga2fcapital.com^
 ||galabau-heidmuehlen.de^
 ||game2366.com^
+||gamepas.com^
 ||gardnerfinancialmn.com^
 ||garenamenu.com.br^
 ||garretthopkins.com^
@@ -511,6 +564,7 @@
 ||gearisle.com^
 ||gemfxpro.com^
 ||geminima.com^
+||geminis-os.com^
 ||genericwellness.com^
 ||genesis.market^
 ||geniptv.com^
@@ -557,6 +611,7 @@
 ||googleeptay.com^
 ||googleepway.com^
 ||googleplaydown.com^
+||goople.pl^
 ||gordontait.com^
 ||gorillahealing.com^
 ||gr8api.io^
@@ -571,11 +626,13 @@
 ||growthnovavida.shop^
 ||growthpointlaw.com^
 ||guiadainformacao.blog^
+||gulicloud.com^
 ||gutschein-heute.com^
 ||gxthienthan.vn^
 ||habilitachat.click^
 ||habilitachat.live^
 ||halessecurities.com^
+||halsoposten.se^
 ||hammondglobal.com^
 ||handnatural.com^
 ||hanhai.work^
@@ -584,6 +641,7 @@
 ||harkinslawfirm.com^
 ||harvis.page^
 ||hbrtjc.cn^
+||hcapthca.com^
 ||healthbridgescience.com^
 ||hexameds.com^
 ||hexforge.live^
@@ -593,6 +651,12 @@
 ||hilfemyhermes.com^
 ||hirehacker.net^
 ||hitmaker.work^
+||hklivewhatsapp.com^
+||hkwhatsapplab.com^
+||hkwhatsappmac.com^
+||hkwhatsappscan.com^
+||hkwhatsappshop.com^
+||hkwhatsappvip.com^
 ||hmherbs.com^
 ||homeabortionrx.com^
 ||homepath.work^
@@ -601,7 +665,6 @@
 ||hotdetoxllc.com^
 ||hotpharmacy.net^
 ||https-bclub.tk^
-||hugeoil.ca^
 ||huzz-client.com^
 ||hypixelrewardclaim.com^
 ||ibeautistore.com^
@@ -622,6 +685,7 @@
 ||inforos.ru^
 ||inhousepharmacy.vu^
 ||innovacionnatural.com^
+||inpobi.com^
 ||instagram-services.com^
 ||instanthardrod.com^
 ||integratalent.pl^
@@ -671,6 +735,7 @@
 ||kinajkalaoze.forum^
 ||kiprime.org^
 ||kiras.site^
+||kirnetlog.com^
 ||kodaimatsuda.com^
 ||koreafillerexperts.com^
 ||koreanfillers.com^
@@ -679,6 +744,7 @@
 ||krungsriv1.com^
 ||kryptonclient-cracked.com^
 ||ksyjzb.com^
+||kuaishoujsb.cn^
 ||kubapharm.com^
 ||kulminaxer-ai.com^
 ||kuwkdd.com^
@@ -693,7 +759,6 @@
 ||leighpaynecreative.com^
 ||lesrouleaux.com^
 ||lesstrx.com^
-||lexigap.com^
 ||liberacaoempresa.digital^
 ||liberacaoempresa.pro^
 ||libidoshops.com^
@@ -718,6 +783,7 @@
 ||logowanie-epuap-gov-com.com^
 ||lokalneprzetwpooll.sbs^
 ||lokey.gr^
+||longba-kuaishou.com.cn^
 ||longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id^
 ||longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id^
 ||lookandtook.com^
@@ -779,13 +845,17 @@
 ||meromachodrink.com^
 ||mfacebock.com.vn^
 ||mfacebooks.com.vn^
+||microsoftn.com^
 ||microsoftupdateonline.com^
+||midpointmeetup.com^
 ||min-tm.com^
 ||mivantrexa.com^
 ||mivuelo.app^
 ||ml.cloud^
+||mlinktr.ee^
 ||modalinference.com^
 ||mofanue.com^
+||mokgoogle.com^
 ||momentosplus.com^
 ||monrenouvellement-assurances.com^
 ||monsterking.eu^
@@ -799,6 +869,7 @@
 ||mparivahannextgenm.org^
 ||mparivahannxtgen-m.org^
 ||mparivahannxtgen-mm.net^
+||mphouserome.com^
 ||msf.global^
 ||muakimcuongfreefire.com^
 ||multtradeinvestmentlimited.ltd^
@@ -849,6 +920,7 @@
 ||nuesk3s.cn^
 ||nutra650.com^
 ||nutraherbusa.com^
+||nwture.com^
 ||nycrb.us^
 ||oauth-accounts-google.arbisoft.pk^
 ||oceanos.ru^
@@ -857,8 +929,14 @@
 ||ofe.lol^
 ||oferta3932.shop^
 ||oferta89375.click^
+||officenetgear.com^
 ||official-drugstore.com^
 ||ofifice36authsecuon.icu^
+||okta.vip^
+||okxapp35yfud4.org.cn^
+||okxapp6ghsf.org.cn^
+||okxappm452.org.cn^
+||okxappv7fs.org.cn^
 ||onaexplora.com^
 ||ondo.web.id^
 ||onedrive-microsoft.1lets3.com^
@@ -930,8 +1008,11 @@
 ||playhitclub.art^
 ||pleasureproductsusa.com^
 ||pledgesexplorationsanalyses.info^
+||plinkedin.com^
 ||plutuspe.com^
 ||portal-arcelor.com^
+||portal-mgsoft-sohu.com.cn^
+||portal-wanmei-sohu.cn^
 ||portaldebrindes.com^
 ||portaldesenrola.org^
 ||porterandrose.com^
@@ -940,6 +1021,7 @@
 ||powellfinancials.com^
 ||powerherb.top^
 ||powerkhanusa.com^
+||prada188rtp.yachts^
 ||premiosonline.click^
 ||premiumlightsupplier.com^
 ||presenteprime.info^
@@ -958,6 +1040,7 @@
 ||private-trading.com^
 ||prod24.top^
 ||productosnaturalesca.com^
+||proximusiptv.com^
 ||proxyserverff.io.in^
 ||prywanm8549j.casa^
 ||pudppkqcs.icu^
@@ -965,12 +1048,16 @@
 ||pulsocastellano365.com^
 ||pureedgenutrition.com^
 ||qalwa.com^
+||qandi.net^
 ||qatalystpartnerslp.com^
 ||qdhqsd.com^
+||qiangzhuangniuniu-sohu.com.cn^
 ||qrgonline.com^
 ||qualitydrugstorenow24.com^
 ||quantenki.net^
 ||quartz-opal.com^
+||qwebex.com^
+||qyqiuyouhui-xiaomi.com.cn^
 ||radioszhahrvand.com^
 ||radium-client.net^
 ||rakpaolaiker.forum^
@@ -997,10 +1084,10 @@
 ||rewards-xrp.app^
 ||rexdaddybusiness.com^
 ||rfdrugstore.com^
+||riderome.com^
 ||rizzmonkey.xyz^
 ||robinsoncapitalpartners.com^
 ||roblox.com.gr^
-||roblox.com.ss^
 ||robrunexp.pro^
 ||roidsmall.net^
 ||rokned.xyz^
@@ -1016,6 +1103,7 @@
 ||rxcarrier.com^
 ||rxdownunder.com^
 ||rxgolden.com^
+||rxiv.org^
 ||rxmedscanada.com^
 ||safasdws.top^
 ||safeabortionpillrx.com^
@@ -1032,6 +1120,7 @@
 ||scdy999.com^
 ||scesi.com^
 ||schwinnng.com^
+||sciencedirrect.com^
 ||scilabsnutrition.com^
 ||score-hd.com^
 ||sdjianrong.com^
@@ -1059,6 +1148,8 @@
 ||shibao999.com^
 ||shopaax.com^
 ||shopaeryon.com^
+||shopifw.shop^
+||shopivy.com^
 ||shoppers-plaza.com^
 ||shopsexology.com^
 ||shslpskl.top^
@@ -1067,7 +1158,6 @@
 ||signin.google-k12-alert.com^
 ||silverbergassociates.com^
 ||simplyviagra.com^
-||simpole.nl^
 ||sinbad.io^
 ||singularitydotcom.online^
 ||sitegiris10.pro^
@@ -1105,9 +1195,12 @@
 ||spotifypremiumz.net^
 ||sprucewillow17.com^
 ||spuhler-capital.org^
+||ssciencedirect.com^
 ||ssnn.work^
 ||stake-06-maxalt.co^
 ||stc-spb.ru^
+||steamcommunityq.com^
+||stearncornmunity.com^
 ||stellantisfince.com^
 ||sterkkapiteld.shop^
 ||stiffdays.com^
@@ -1115,6 +1208,8 @@
 ||stockharbour.com^
 ||store-rx.com^
 ||strikecommodities.com^
+||substack.community^
+||substack.site^
 ||sugarmds.com^
 ||suporte-online.click^
 ||supplementstation.in^
@@ -1142,6 +1237,7 @@
 ||teaqwa.homes^
 ||teaqwf.homes^
 ||teaqwg.homes^
+||teiegrarn.org^
 ||tejocotemexican.com^
 ||telegram-desktop.com^
 ||telegramm1.com^
@@ -1153,6 +1249,7 @@
 ||themexicanpharmacyonline.com^
 ||thesafepills.org^
 ||thirstyrun.com^
+||tiktokn.com^
 ||tlc-law.com^
 ||tokotaf.online^
 ||topdrugstore24.com^
@@ -1177,7 +1274,6 @@
 ||trillery-doramaland.ru^
 ||trilliumadvisory.com^
 ||trinitygoldnutrition.com^
-||trivenistays.com^
 ||triviameshora.info^
 ||trungtamkdpt.vn^
 ||trustedmedstore24.com^
@@ -1229,6 +1325,8 @@
 ||villasuae.ae^
 ||vinted-order453.com^
 ||vipproxyserverff.com.in^
+||vloudflare.com^
+||vloudflare.net^
 ||voahax.com^
 ||voltcandy.com^
 ||voltcandyonline.com^
@@ -1243,6 +1341,7 @@
 ||webgenericpharmacyonline24.com^
 ||webmail.glovonetwork.com^
 ||webmail.icloud-find.us^
+||webs-laba360-sohu.com.cn^
 ||webtrader-ai.com^
 ||weightcrunchshop.com^
 ||wellerectile.com^
@@ -1254,6 +1353,7 @@
 ||whatsappbusiness.hk^
 ||whatsappgroup.cc^
 ||whettonlaw.com^
+||wibadoo.com^
 ||winnersvoyagetours.com^
 ||winseterra.com^
 ||wirtunorlso.de^
@@ -1262,28 +1362,44 @@
 ||worldspace.icu^
 ||worldwidedrugplan.com^
 ||wsshi.com^
+||wstripe.com^
 ||wt1shop.net^
+||wthebodyshop.com^
 ||wvvvinternacional.online^
 ||www-google-app.com^
 ||www-telegram-cnzh.com.cn^
 ||www.bmsmigration.com^
 ||www.velkacenamohelnice.cz^
-||wywgcy.com^
 ||xceleratedweightloss.com^
+||xclaude.ai^
+||xloudflare.com^
+||xn--clodflare-26b.com^
 ||xn--disord-51a.com^
+||xn--goog-31a2736b.com^
+||xn--gool-dxa1756b.com^
+||xn--nan-dma.com^
+||xn--ooge-i1a21h.com^
+||xn--oogl-yva9c.com^
+||xn--oogle-v1a.com^
+||xn--weaher-5kb.com^
 ||xr-amazon.com^
 ||xrpallocates.com^
 ||xrpdesks.com^
+||xshifen.com^
 ||xsvrs.com^
 ||xx.guoguo.one^
 ||yad2kfd.cn^
 ||yamahamonteria.co^
 ||yamahamotocreditosguaviare.com^
+||yandex1.ru^
+||yandexw.com^
 ||yangyubiji.com^
 ||yaponskie-doramaland.ru^
+||yaxin-sohu.com.cn^
 ||yesmyoptuslnettt.com^
 ||yetelegram.com^
-||yonggangsteel.com^
+||ygithub.com^
+||you8tube.com^
 ||your-meds-store.com^
 ||yourcanadianmeds.com^
 ||yourtramadol.com^
@@ -1299,6 +1415,8 @@
 ||zithromax.me^
 ||zixiutangforyourfigure.com^
 ||zservers.ru^
+||ztiktok.com^
+||zubuntu.com^
 ||zxtbeepollen.com^
 ||zxtbeepollenpills.com^
 ||zyxorvanix.de^

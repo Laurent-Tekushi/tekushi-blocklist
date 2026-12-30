@@ -3,29 +3,33 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-30T10:30:45Z
-# Version: 202612301030
-# Entries: 1293
+# Last modified: 2026-12-30T12:43:23Z
+# Version: 202612301243
+# Entries: 1411
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
 0.0.0.0 0.guoguo.one
 0.0.0.0 0755c.com
+0.0.0.0 0office.com
 0.0.0.0 120129812-1f0.courses
 0.0.0.0 137658.com
 0.0.0.0 137688.com
 0.0.0.0 1canadianxpills.com
 0.0.0.0 1trues.com
 0.0.0.0 1vpns.net
+0.0.0.0 2027naver.com
 0.0.0.0 2139.ltd
 0.0.0.0 24hreup.biz
 0.0.0.0 24hreup.com
 0.0.0.0 264108.xyz
+0.0.0.0 2adobe.com
 0.0.0.0 4eclient.com
 0.0.0.0 4nrx.md
 0.0.0.0 4rx-pharmacy.org
 0.0.0.0 5157444.com
 0.0.0.0 5yr4my.cyou
+0.0.0.0 6x-rolex.com
 0.0.0.0 77canada.com
 0.0.0.0 77canadapharmacy.com
 0.0.0.0 77canadapharmacy.net
@@ -34,8 +38,10 @@
 0.0.0.0 911healthshop.com
 0.0.0.0 92lotterygame.net
 0.0.0.0 9358394j3121.shop
+0.0.0.0 95okx.com
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
+0.0.0.0 abcyoutube.com
 0.0.0.0 abonnesclients-renouvellable.info
 0.0.0.0 abortionpillrx.com
 0.0.0.0 abortionpillsrx.com
@@ -54,6 +60,7 @@
 0.0.0.0 adamssecret.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 addwbss.top
+0.0.0.0 adeobe.com
 0.0.0.0 adobe-sec.top
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 advancedsupps.com
@@ -70,9 +77,12 @@
 0.0.0.0 airtelgasl.com
 0.0.0.0 airtelplay.space
 0.0.0.0 akdemos.net
+0.0.0.0 akibaba.com
+0.0.0.0 albiaba.com
 0.0.0.0 alegro.top
 0.0.0.0 alfia.com
 0.0.0.0 algoblaze.co
+0.0.0.0 aliexpressv.com
 0.0.0.0 alipotecus.com
 0.0.0.0 allcaregestora.com
 0.0.0.0 alledstar.com
@@ -105,6 +115,9 @@
 0.0.0.0 antibioticsonlineovernightdelivery.ru
 0.0.0.0 antiinfectivedrugs.com
 0.0.0.0 anualpasevolaris.com.mx
+0.0.0.0 anydesk-fjz.cn
+0.0.0.0 anydesk-jxq.cn
+0.0.0.0 anydesk-zfv.cn
 0.0.0.0 apex-options.com
 0.0.0.0 apex376partners.com
 0.0.0.0 apexglobalx.com
@@ -112,22 +125,28 @@
 0.0.0.0 api.zc3dw.xyz
 0.0.0.0 apk.penpalapp.me
 0.0.0.0 apka1.mewin.cc
+0.0.0.0 apkpure3q.com.cn
+0.0.0.0 apkquora.com
 0.0.0.0 app.webtrader-ai.com
 0.0.0.0 appbisabanco.com
 0.0.0.0 appchatempresarial.com
 0.0.0.0 appempresarial.com
 0.0.0.0 appleid-icloudmac.com
+0.0.0.0 apps-hele8-sohu.com.cn
 0.0.0.0 appyessoptusnet.com
 0.0.0.0 aprovado.men
 0.0.0.0 arcadiagroup.vg
+0.0.0.0 arcxiv.org
 0.0.0.0 ardentadvisers.com
 0.0.0.0 arktrix.app
 0.0.0.0 armazembakery.com.br
 0.0.0.0 army.com
 0.0.0.0 armyenlist.com
+0.0.0.0 arsiv.org
 0.0.0.0 arsu.eu
 0.0.0.0 artriking.us
 0.0.0.0 asaas.com.mx
+0.0.0.0 asdobe.com
 0.0.0.0 asiapacificgroup.com
 0.0.0.0 assetcapsules4u.com
 0.0.0.0 assistance-ui.info
@@ -141,6 +160,7 @@
 0.0.0.0 athenscapitalmanagement.com
 0.0.0.0 atherenergyofficial.com
 0.0.0.0 athexio.org
+0.0.0.0 atiassian.com
 0.0.0.0 atlanticdrugsonline.com
 0.0.0.0 atlantiscp.com
 0.0.0.0 atrightprice.com
@@ -163,6 +183,7 @@
 0.0.0.0 azulonboardsorteador.com.br
 0.0.0.0 bachmanninc.ca
 0.0.0.0 bafilerinix-pro.com
+0.0.0.0 baiduk.com
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 baysideequitygroup.com
 0.0.0.0 bbdbw.shop
@@ -184,6 +205,7 @@
 0.0.0.0 betby.io
 0.0.0.0 beyondstandard.org
 0.0.0.0 bhaginidevelopers.com
+0.0.0.0 binance-cc.org.cn
 0.0.0.0 binanceii.com
 0.0.0.0 binaryinvestexpert.com
 0.0.0.0 binatrex.com
@@ -193,9 +215,9 @@
 0.0.0.0 bitcoinsinvestmentexperttrade.websites.co.in
 0.0.0.0 bitgi.com
 0.0.0.0 blackjob.biz
-0.0.0.0 blamedame.com
 0.0.0.0 blankterrmall.com
 0.0.0.0 bloodymaryshow.com
+0.0.0.0 blpgspot.com
 0.0.0.0 bluebirdschildcare.uk
 0.0.0.0 bluefusions.com
 0.0.0.0 bluepearlformen.com
@@ -216,6 +238,7 @@
 0.0.0.0 bottlepill.com
 0.0.0.0 bproductline.com
 0.0.0.0 brad-artificial.com
+0.0.0.0 brand-168-douyin.com.cn
 0.0.0.0 breezeclient.org
 0.0.0.0 brendaviumai.com
 0.0.0.0 brinvestmentpro.digital
@@ -274,6 +297,8 @@
 0.0.0.0 cautelivure-ai.org
 0.0.0.0 cc-binance.hl.cn
 0.0.0.0 cc-limited.com
+0.0.0.0 ccheckpoint.com
+0.0.0.0 ccpanel.net
 0.0.0.0 ccsax.xyz
 0.0.0.0 ccwealthltd.com
 0.0.0.0 celestapro.com
@@ -302,6 +327,7 @@
 0.0.0.0 cheaptrustedpharmacy.com
 0.0.0.0 choleslo.com
 0.0.0.0 cityunion-bank.com
+0.0.0.0 ckoudflare.net
 0.0.0.0 clarorecargue.com
 0.0.0.0 clearfield4011mail.com
 0.0.0.0 clickhack.com
@@ -310,16 +336,24 @@
 0.0.0.0 clienteatualizaempresa.info
 0.0.0.0 clienteatualizaempresa.pro
 0.0.0.0 clientesclara-pe.click
+0.0.0.0 cliudflare.net
+0.0.0.0 clloudflare.net
 0.0.0.0 cloud-client.org
+0.0.0.0 cloudf1are.net
+0.0.0.0 cloudfkare.com
+0.0.0.0 cloudflaer.com
+0.0.0.0 cloudflarre.net
+0.0.0.0 clousflare.net
+0.0.0.0 clouudflare.net
 0.0.0.0 clube.baby
 0.0.0.0 clubpresenteprime.pro
 0.0.0.0 cmasc.us
 0.0.0.0 coatforsun.com
 0.0.0.0 cohenandpartners.com
 0.0.0.0 communityboard13.org
-0.0.0.0 computadorasbuenas.com.mx
 0.0.0.0 consultasclaro.com
 0.0.0.0 contarizia-ai.net
+0.0.0.0 cooudflare.net
 0.0.0.0 copiersnw.com
 0.0.0.0 cordex-gpt.org
 0.0.0.0 coredexfix.xyz
@@ -331,9 +365,12 @@
 0.0.0.0 cosmenic.net
 0.0.0.0 cosmo-korea.com
 0.0.0.0 cosyvoiceai.com
+0.0.0.0 coupanghot.app
 0.0.0.0 coveredbridgegroup.us
 0.0.0.0 cpa-advisory.com
 0.0.0.0 cpanel.glovonetwork.com
+0.0.0.0 cpoudflare.net
+0.0.0.0 crazygames-zh.com.cn
 0.0.0.0 credsystemportaldolimite.com.br
 0.0.0.0 crypto-tradinghub.com
 0.0.0.0 cryptobravos.com
@@ -343,10 +380,13 @@
 0.0.0.0 crystalpvpclient.com
 0.0.0.0 cs2-gift.com
 0.0.0.0 curiumreborn.phantomstealer.st
+0.0.0.0 cvimeo.com
 0.0.0.0 d-pharmacy.com
+0.0.0.0 dairyqueenusa.com
 0.0.0.0 daniwindsor.com
 0.0.0.0 darwinacg.com
 0.0.0.0 dashpct.com
+0.0.0.0 datadoghq.org
 0.0.0.0 daviscompanyllc.com
 0.0.0.0 daynighthealthcare.com
 0.0.0.0 daynighthealthcare247.com
@@ -355,11 +395,18 @@
 0.0.0.0 dc-markets.com
 0.0.0.0 de-gesundheitsdienlstt.com
 0.0.0.0 deborabastosplastica.com.br
+0.0.0.0 deepseekfb.com.cn
+0.0.0.0 deepseeklc.com.cn
+0.0.0.0 deepseekoi.com.cn
+0.0.0.0 deepseektf.com.cn
+0.0.0.0 deepseekwo.com.cn
+0.0.0.0 deepseekym.com.cn
 0.0.0.0 deer.is
 0.0.0.0 derma-solution.com
 0.0.0.0 dervixline.com
 0.0.0.0 deshbanglabd.tv
 0.0.0.0 detoxtheweightaway.com
+0.0.0.0 devex-roblox.com
 0.0.0.0 dgructf.net
 0.0.0.0 dhyeyparekh.in
 0.0.0.0 diafana-valianzura.com
@@ -368,11 +415,13 @@
 0.0.0.0 digitalportalonline.com
 0.0.0.0 dinersclub-vip.com
 0.0.0.0 dis-us.org
+0.0.0.0 discorcl.com
 0.0.0.0 discountmeds.su
 0.0.0.0 dmrconsultingllc.com
 0.0.0.0 doft.us
 0.0.0.0 dokumenten-zustellung.com
 0.0.0.0 domaine-creditane.org
+0.0.0.0 dookinq.com
 0.0.0.0 doulia-boutique.store
 0.0.0.0 doutorcolombo.com
 0.0.0.0 doxycyclinecheap.com
@@ -392,7 +441,6 @@
 0.0.0.0 eastlinklondon.com
 0.0.0.0 eclawflorida.com
 0.0.0.0 eclipsesearch.org
-0.0.0.0 edencradlecare.org
 0.0.0.0 edisontransfer.com
 0.0.0.0 effectivehealthyproducts.com
 0.0.0.0 ehegisnightmare.icu
@@ -409,7 +457,7 @@
 0.0.0.0 ene.binance-web.com
 0.0.0.0 enexchanger.com
 0.0.0.0 equinoxresidencesadgm.com
-0.0.0.0 equinoxtrade.digital
+0.0.0.0 escala-fneto.com.br
 0.0.0.0 eshoponlineusa.com
 0.0.0.0 estaderma.com
 0.0.0.0 esteticapaolapineda.com
@@ -424,6 +472,7 @@
 0.0.0.0 extrapharma.com
 0.0.0.0 extrapharmacy.ru
 0.0.0.0 eyeglassesdepot.com
+0.0.0.0 ezshopify.com
 0.0.0.0 eztradefx.com
 0.0.0.0 facebook-qiqi.com
 0.0.0.0 facebookshops.best
@@ -440,6 +489,7 @@
 0.0.0.0 fastlineassetplc.com
 0.0.0.0 fastweightlossgarcinia.com
 0.0.0.0 faturaonline.app
+0.0.0.0 fclaude.ai
 0.0.0.0 fdsus.org
 0.0.0.0 fed-us.org
 0.0.0.0 fedexpressshipping.com
@@ -482,6 +532,7 @@
 0.0.0.0 fortisimtrade.com
 0.0.0.0 fortressig.com
 0.0.0.0 forwarderz.com
+0.0.0.0 france-registre.com
 0.0.0.0 freechatgpt.work
 0.0.0.0 freefire-max.com
 0.0.0.0 freefirelikes.com
@@ -489,6 +540,7 @@
 0.0.0.0 freepage.cc
 0.0.0.0 freevaccinecovax.org
 0.0.0.0 frenchyassociate.fr
+0.0.0.0 friskposten.se
 0.0.0.0 frostaltd.ru
 0.0.0.0 frostcp.com
 0.0.0.0 frutaplanta.com
@@ -500,6 +552,7 @@
 0.0.0.0 ga2fcapital.com
 0.0.0.0 galabau-heidmuehlen.de
 0.0.0.0 game2366.com
+0.0.0.0 gamepas.com
 0.0.0.0 gardnerfinancialmn.com
 0.0.0.0 garenamenu.com.br
 0.0.0.0 garretthopkins.com
@@ -510,6 +563,7 @@
 0.0.0.0 gearisle.com
 0.0.0.0 gemfxpro.com
 0.0.0.0 geminima.com
+0.0.0.0 geminis-os.com
 0.0.0.0 genericwellness.com
 0.0.0.0 genesis.market
 0.0.0.0 geniptv.com
@@ -556,6 +610,7 @@
 0.0.0.0 googleeptay.com
 0.0.0.0 googleepway.com
 0.0.0.0 googleplaydown.com
+0.0.0.0 goople.pl
 0.0.0.0 gordontait.com
 0.0.0.0 gorillahealing.com
 0.0.0.0 gr8api.io
@@ -570,11 +625,13 @@
 0.0.0.0 growthnovavida.shop
 0.0.0.0 growthpointlaw.com
 0.0.0.0 guiadainformacao.blog
+0.0.0.0 gulicloud.com
 0.0.0.0 gutschein-heute.com
 0.0.0.0 gxthienthan.vn
 0.0.0.0 habilitachat.click
 0.0.0.0 habilitachat.live
 0.0.0.0 halessecurities.com
+0.0.0.0 halsoposten.se
 0.0.0.0 hammondglobal.com
 0.0.0.0 handnatural.com
 0.0.0.0 hanhai.work
@@ -583,6 +640,7 @@
 0.0.0.0 harkinslawfirm.com
 0.0.0.0 harvis.page
 0.0.0.0 hbrtjc.cn
+0.0.0.0 hcapthca.com
 0.0.0.0 healthbridgescience.com
 0.0.0.0 hexameds.com
 0.0.0.0 hexforge.live
@@ -592,6 +650,12 @@
 0.0.0.0 hilfemyhermes.com
 0.0.0.0 hirehacker.net
 0.0.0.0 hitmaker.work
+0.0.0.0 hklivewhatsapp.com
+0.0.0.0 hkwhatsapplab.com
+0.0.0.0 hkwhatsappmac.com
+0.0.0.0 hkwhatsappscan.com
+0.0.0.0 hkwhatsappshop.com
+0.0.0.0 hkwhatsappvip.com
 0.0.0.0 hmherbs.com
 0.0.0.0 homeabortionrx.com
 0.0.0.0 homepath.work
@@ -600,7 +664,6 @@
 0.0.0.0 hotdetoxllc.com
 0.0.0.0 hotpharmacy.net
 0.0.0.0 https-bclub.tk
-0.0.0.0 hugeoil.ca
 0.0.0.0 huzz-client.com
 0.0.0.0 hypixelrewardclaim.com
 0.0.0.0 ibeautistore.com
@@ -621,6 +684,7 @@
 0.0.0.0 inforos.ru
 0.0.0.0 inhousepharmacy.vu
 0.0.0.0 innovacionnatural.com
+0.0.0.0 inpobi.com
 0.0.0.0 instagram-services.com
 0.0.0.0 instanthardrod.com
 0.0.0.0 integratalent.pl
@@ -670,6 +734,7 @@
 0.0.0.0 kinajkalaoze.forum
 0.0.0.0 kiprime.org
 0.0.0.0 kiras.site
+0.0.0.0 kirnetlog.com
 0.0.0.0 kodaimatsuda.com
 0.0.0.0 koreafillerexperts.com
 0.0.0.0 koreanfillers.com
@@ -678,6 +743,7 @@
 0.0.0.0 krungsriv1.com
 0.0.0.0 kryptonclient-cracked.com
 0.0.0.0 ksyjzb.com
+0.0.0.0 kuaishoujsb.cn
 0.0.0.0 kubapharm.com
 0.0.0.0 kulminaxer-ai.com
 0.0.0.0 kuwkdd.com
@@ -692,7 +758,6 @@
 0.0.0.0 leighpaynecreative.com
 0.0.0.0 lesrouleaux.com
 0.0.0.0 lesstrx.com
-0.0.0.0 lexigap.com
 0.0.0.0 liberacaoempresa.digital
 0.0.0.0 liberacaoempresa.pro
 0.0.0.0 libidoshops.com
@@ -717,6 +782,7 @@
 0.0.0.0 logowanie-epuap-gov-com.com
 0.0.0.0 lokalneprzetwpooll.sbs
 0.0.0.0 lokey.gr
+0.0.0.0 longba-kuaishou.com.cn
 0.0.0.0 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 0.0.0.0 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
 0.0.0.0 lookandtook.com
@@ -778,13 +844,17 @@
 0.0.0.0 meromachodrink.com
 0.0.0.0 mfacebock.com.vn
 0.0.0.0 mfacebooks.com.vn
+0.0.0.0 microsoftn.com
 0.0.0.0 microsoftupdateonline.com
+0.0.0.0 midpointmeetup.com
 0.0.0.0 min-tm.com
 0.0.0.0 mivantrexa.com
 0.0.0.0 mivuelo.app
 0.0.0.0 ml.cloud
+0.0.0.0 mlinktr.ee
 0.0.0.0 modalinference.com
 0.0.0.0 mofanue.com
+0.0.0.0 mokgoogle.com
 0.0.0.0 momentosplus.com
 0.0.0.0 monrenouvellement-assurances.com
 0.0.0.0 monsterking.eu
@@ -798,6 +868,7 @@
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
+0.0.0.0 mphouserome.com
 0.0.0.0 msf.global
 0.0.0.0 muakimcuongfreefire.com
 0.0.0.0 multtradeinvestmentlimited.ltd
@@ -848,6 +919,7 @@
 0.0.0.0 nuesk3s.cn
 0.0.0.0 nutra650.com
 0.0.0.0 nutraherbusa.com
+0.0.0.0 nwture.com
 0.0.0.0 nycrb.us
 0.0.0.0 oauth-accounts-google.arbisoft.pk
 0.0.0.0 oceanos.ru
@@ -856,8 +928,14 @@
 0.0.0.0 ofe.lol
 0.0.0.0 oferta3932.shop
 0.0.0.0 oferta89375.click
+0.0.0.0 officenetgear.com
 0.0.0.0 official-drugstore.com
 0.0.0.0 ofifice36authsecuon.icu
+0.0.0.0 okta.vip
+0.0.0.0 okxapp35yfud4.org.cn
+0.0.0.0 okxapp6ghsf.org.cn
+0.0.0.0 okxappm452.org.cn
+0.0.0.0 okxappv7fs.org.cn
 0.0.0.0 onaexplora.com
 0.0.0.0 ondo.web.id
 0.0.0.0 onedrive-microsoft.1lets3.com
@@ -929,8 +1007,11 @@
 0.0.0.0 playhitclub.art
 0.0.0.0 pleasureproductsusa.com
 0.0.0.0 pledgesexplorationsanalyses.info
+0.0.0.0 plinkedin.com
 0.0.0.0 plutuspe.com
 0.0.0.0 portal-arcelor.com
+0.0.0.0 portal-mgsoft-sohu.com.cn
+0.0.0.0 portal-wanmei-sohu.cn
 0.0.0.0 portaldebrindes.com
 0.0.0.0 portaldesenrola.org
 0.0.0.0 porterandrose.com
@@ -939,6 +1020,7 @@
 0.0.0.0 powellfinancials.com
 0.0.0.0 powerherb.top
 0.0.0.0 powerkhanusa.com
+0.0.0.0 prada188rtp.yachts
 0.0.0.0 premiosonline.click
 0.0.0.0 premiumlightsupplier.com
 0.0.0.0 presenteprime.info
@@ -957,6 +1039,7 @@
 0.0.0.0 private-trading.com
 0.0.0.0 prod24.top
 0.0.0.0 productosnaturalesca.com
+0.0.0.0 proximusiptv.com
 0.0.0.0 proxyserverff.io.in
 0.0.0.0 prywanm8549j.casa
 0.0.0.0 pudppkqcs.icu
@@ -964,12 +1047,16 @@
 0.0.0.0 pulsocastellano365.com
 0.0.0.0 pureedgenutrition.com
 0.0.0.0 qalwa.com
+0.0.0.0 qandi.net
 0.0.0.0 qatalystpartnerslp.com
 0.0.0.0 qdhqsd.com
+0.0.0.0 qiangzhuangniuniu-sohu.com.cn
 0.0.0.0 qrgonline.com
 0.0.0.0 qualitydrugstorenow24.com
 0.0.0.0 quantenki.net
 0.0.0.0 quartz-opal.com
+0.0.0.0 qwebex.com
+0.0.0.0 qyqiuyouhui-xiaomi.com.cn
 0.0.0.0 radioszhahrvand.com
 0.0.0.0 radium-client.net
 0.0.0.0 rakpaolaiker.forum
@@ -996,10 +1083,10 @@
 0.0.0.0 rewards-xrp.app
 0.0.0.0 rexdaddybusiness.com
 0.0.0.0 rfdrugstore.com
+0.0.0.0 riderome.com
 0.0.0.0 rizzmonkey.xyz
 0.0.0.0 robinsoncapitalpartners.com
 0.0.0.0 roblox.com.gr
-0.0.0.0 roblox.com.ss
 0.0.0.0 robrunexp.pro
 0.0.0.0 roidsmall.net
 0.0.0.0 rokned.xyz
@@ -1015,6 +1102,7 @@
 0.0.0.0 rxcarrier.com
 0.0.0.0 rxdownunder.com
 0.0.0.0 rxgolden.com
+0.0.0.0 rxiv.org
 0.0.0.0 rxmedscanada.com
 0.0.0.0 safasdws.top
 0.0.0.0 safeabortionpillrx.com
@@ -1031,6 +1119,7 @@
 0.0.0.0 scdy999.com
 0.0.0.0 scesi.com
 0.0.0.0 schwinnng.com
+0.0.0.0 sciencedirrect.com
 0.0.0.0 scilabsnutrition.com
 0.0.0.0 score-hd.com
 0.0.0.0 sdjianrong.com
@@ -1058,6 +1147,8 @@
 0.0.0.0 shibao999.com
 0.0.0.0 shopaax.com
 0.0.0.0 shopaeryon.com
+0.0.0.0 shopifw.shop
+0.0.0.0 shopivy.com
 0.0.0.0 shoppers-plaza.com
 0.0.0.0 shopsexology.com
 0.0.0.0 shslpskl.top
@@ -1066,7 +1157,6 @@
 0.0.0.0 signin.google-k12-alert.com
 0.0.0.0 silverbergassociates.com
 0.0.0.0 simplyviagra.com
-0.0.0.0 simpole.nl
 0.0.0.0 sinbad.io
 0.0.0.0 singularitydotcom.online
 0.0.0.0 sitegiris10.pro
@@ -1104,9 +1194,12 @@
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 sprucewillow17.com
 0.0.0.0 spuhler-capital.org
+0.0.0.0 ssciencedirect.com
 0.0.0.0 ssnn.work
 0.0.0.0 stake-06-maxalt.co
 0.0.0.0 stc-spb.ru
+0.0.0.0 steamcommunityq.com
+0.0.0.0 stearncornmunity.com
 0.0.0.0 stellantisfince.com
 0.0.0.0 sterkkapiteld.shop
 0.0.0.0 stiffdays.com
@@ -1114,6 +1207,8 @@
 0.0.0.0 stockharbour.com
 0.0.0.0 store-rx.com
 0.0.0.0 strikecommodities.com
+0.0.0.0 substack.community
+0.0.0.0 substack.site
 0.0.0.0 sugarmds.com
 0.0.0.0 suporte-online.click
 0.0.0.0 supplementstation.in
@@ -1141,6 +1236,7 @@
 0.0.0.0 teaqwa.homes
 0.0.0.0 teaqwf.homes
 0.0.0.0 teaqwg.homes
+0.0.0.0 teiegrarn.org
 0.0.0.0 tejocotemexican.com
 0.0.0.0 telegram-desktop.com
 0.0.0.0 telegramm1.com
@@ -1152,6 +1248,7 @@
 0.0.0.0 themexicanpharmacyonline.com
 0.0.0.0 thesafepills.org
 0.0.0.0 thirstyrun.com
+0.0.0.0 tiktokn.com
 0.0.0.0 tlc-law.com
 0.0.0.0 tokotaf.online
 0.0.0.0 topdrugstore24.com
@@ -1176,7 +1273,6 @@
 0.0.0.0 trillery-doramaland.ru
 0.0.0.0 trilliumadvisory.com
 0.0.0.0 trinitygoldnutrition.com
-0.0.0.0 trivenistays.com
 0.0.0.0 triviameshora.info
 0.0.0.0 trungtamkdpt.vn
 0.0.0.0 trustedmedstore24.com
@@ -1228,6 +1324,8 @@
 0.0.0.0 villasuae.ae
 0.0.0.0 vinted-order453.com
 0.0.0.0 vipproxyserverff.com.in
+0.0.0.0 vloudflare.com
+0.0.0.0 vloudflare.net
 0.0.0.0 voahax.com
 0.0.0.0 voltcandy.com
 0.0.0.0 voltcandyonline.com
@@ -1242,6 +1340,7 @@
 0.0.0.0 webgenericpharmacyonline24.com
 0.0.0.0 webmail.glovonetwork.com
 0.0.0.0 webmail.icloud-find.us
+0.0.0.0 webs-laba360-sohu.com.cn
 0.0.0.0 webtrader-ai.com
 0.0.0.0 weightcrunchshop.com
 0.0.0.0 wellerectile.com
@@ -1253,6 +1352,7 @@
 0.0.0.0 whatsappbusiness.hk
 0.0.0.0 whatsappgroup.cc
 0.0.0.0 whettonlaw.com
+0.0.0.0 wibadoo.com
 0.0.0.0 winnersvoyagetours.com
 0.0.0.0 winseterra.com
 0.0.0.0 wirtunorlso.de
@@ -1261,28 +1361,44 @@
 0.0.0.0 worldspace.icu
 0.0.0.0 worldwidedrugplan.com
 0.0.0.0 wsshi.com
+0.0.0.0 wstripe.com
 0.0.0.0 wt1shop.net
+0.0.0.0 wthebodyshop.com
 0.0.0.0 wvvvinternacional.online
 0.0.0.0 www-google-app.com
 0.0.0.0 www-telegram-cnzh.com.cn
 0.0.0.0 www.bmsmigration.com
 0.0.0.0 www.velkacenamohelnice.cz
-0.0.0.0 wywgcy.com
 0.0.0.0 xceleratedweightloss.com
+0.0.0.0 xclaude.ai
+0.0.0.0 xloudflare.com
+0.0.0.0 xn--clodflare-26b.com
 0.0.0.0 xn--disord-51a.com
+0.0.0.0 xn--goog-31a2736b.com
+0.0.0.0 xn--gool-dxa1756b.com
+0.0.0.0 xn--nan-dma.com
+0.0.0.0 xn--ooge-i1a21h.com
+0.0.0.0 xn--oogl-yva9c.com
+0.0.0.0 xn--oogle-v1a.com
+0.0.0.0 xn--weaher-5kb.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 xrpallocates.com
 0.0.0.0 xrpdesks.com
+0.0.0.0 xshifen.com
 0.0.0.0 xsvrs.com
 0.0.0.0 xx.guoguo.one
 0.0.0.0 yad2kfd.cn
 0.0.0.0 yamahamonteria.co
 0.0.0.0 yamahamotocreditosguaviare.com
+0.0.0.0 yandex1.ru
+0.0.0.0 yandexw.com
 0.0.0.0 yangyubiji.com
 0.0.0.0 yaponskie-doramaland.ru
+0.0.0.0 yaxin-sohu.com.cn
 0.0.0.0 yesmyoptuslnettt.com
 0.0.0.0 yetelegram.com
-0.0.0.0 yonggangsteel.com
+0.0.0.0 ygithub.com
+0.0.0.0 you8tube.com
 0.0.0.0 your-meds-store.com
 0.0.0.0 yourcanadianmeds.com
 0.0.0.0 yourtramadol.com
@@ -1298,6 +1414,8 @@
 0.0.0.0 zithromax.me
 0.0.0.0 zixiutangforyourfigure.com
 0.0.0.0 zservers.ru
+0.0.0.0 ztiktok.com
+0.0.0.0 zubuntu.com
 0.0.0.0 zxtbeepollen.com
 0.0.0.0 zxtbeepollenpills.com
 0.0.0.0 zyxorvanix.de
