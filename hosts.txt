@@ -3,8 +3,8 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-29T16:28:24Z
-# Version: 202612291628
+# Last modified: 2026-12-30T08:24:58Z
+# Version: 202612300824
 # Entries: 1981
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
@@ -35,6 +35,7 @@
 0.0.0.0 515-tv-sohu.com
 0.0.0.0 5157444.com
 0.0.0.0 5ma40t.cyou
+0.0.0.0 5yr4my.cyou
 0.0.0.0 6x-rolex.com
 0.0.0.0 7gamesacesso.com
 0.0.0.0 81mmmm.com
@@ -176,7 +177,6 @@
 0.0.0.0 apptesla.app
 0.0.0.0 appyessoptusnet.com
 0.0.0.0 aprovado.men
-0.0.0.0 aq-monespcecn.cfd
 0.0.0.0 aramexpark.com
 0.0.0.0 arbhive.ph
 0.0.0.0 arcadiagroup.vg
@@ -310,7 +310,6 @@
 0.0.0.0 be1l.com
 0.0.0.0 benefit-solicit-hoy.click
 0.0.0.0 berichte8260-carvertical.com
-0.0.0.0 berkeleymaps.app
 0.0.0.0 berliner-sparkasse.com.ph
 0.0.0.0 berrscottelliott.com
 0.0.0.0 bestachange.click
@@ -386,6 +385,7 @@
 0.0.0.0 bronze58.com
 0.0.0.0 bsku.app
 0.0.0.0 bsky.online
+0.0.0.0 btpcfa-centre.fr
 0.0.0.0 bulkreplace.com
 0.0.0.0 burnlaunchpad.com
 0.0.0.0 bv.binance-web.com
@@ -424,6 +424,7 @@
 0.0.0.0 cc-limited.com
 0.0.0.0 ccbymarriott.com.ar
 0.0.0.0 cchatgpt.site
+0.0.0.0 ccpanel.net
 0.0.0.0 ccsax.xyz
 0.0.0.0 ccwealthltd.com
 0.0.0.0 cecicecream.co.uk
@@ -445,7 +446,6 @@
 0.0.0.0 chatpj-juridico.digital
 0.0.0.0 chavedocliente.digital
 0.0.0.0 checkpoint2.com
-0.0.0.0 checkpointbulletin.com
 0.0.0.0 chinnamobile.com
 0.0.0.0 choosewalmart.com
 0.0.0.0 chromaacademia.com
@@ -453,7 +453,6 @@
 0.0.0.0 chrustianbook.com
 0.0.0.0 chsrter.net
 0.0.0.0 cicentre.net
-0.0.0.0 ciddiroblox.com
 0.0.0.0 cisco1.com
 0.0.0.0 ciscor.com
 0.0.0.0 citizenzbank.com
@@ -533,6 +532,7 @@
 0.0.0.0 crypto-tradinghub.com
 0.0.0.0 cryptobravos.com
 0.0.0.0 cryptocurrencyexchangellc.com
+0.0.0.0 cryptosimple.app
 0.0.0.0 crystalclient.org
 0.0.0.0 crystalpvpclient.com
 0.0.0.0 cs2-gift.com
@@ -563,6 +563,7 @@
 0.0.0.0 deer.st
 0.0.0.0 deltas-binance.com
 0.0.0.0 derian.io
+0.0.0.0 dervixline.com
 0.0.0.0 deshbanglabd.tv
 0.0.0.0 devex-roblox.com
 0.0.0.0 dgructf.net
@@ -596,7 +597,6 @@
 0.0.0.0 douyinfensi.beer
 0.0.0.0 douyinmanhua.hk.cn
 0.0.0.0 douyintop.cn
-0.0.0.0 douyinzan888.cn
 0.0.0.0 dpcapitalgroup.com
 0.0.0.0 dr.binance-web.com
 0.0.0.0 dr0n.ru
@@ -718,8 +718,7 @@
 0.0.0.0 freepk.com.cn
 0.0.0.0 freevaccinecovax.org
 0.0.0.0 freexvideos.work
-0.0.0.0 freilassing.net
-0.0.0.0 freilassing.org
+0.0.0.0 frenchyassociate.fr
 0.0.0.0 frostaltd.ru
 0.0.0.0 frostcp.com
 0.0.0.0 fsdingxi.com
@@ -846,10 +845,12 @@
 0.0.0.0 harkinslawfirm.com
 0.0.0.0 hb-sohu-live.com
 0.0.0.0 hbrtjc.cn
+0.0.0.0 hbuspot.com
 0.0.0.0 hcaptcha.xyz
 0.0.0.0 hcapthca.com
 0.0.0.0 healthbridgescience.com
 0.0.0.0 heartstoneprojects.com
+0.0.0.0 hebspot.com
 0.0.0.0 hexforge.live
 0.0.0.0 heyuanchuang.com
 0.0.0.0 hgodaddy.com
@@ -870,7 +871,6 @@
 0.0.0.0 hltv3h.cyou
 0.0.0.0 hn-sohu-hd.com
 0.0.0.0 homepath.work
-0.0.0.0 horizoncapitalstrust.org
 0.0.0.0 hostgatot.com
 0.0.0.0 hostgatr.com
 0.0.0.0 hostgtor.com
@@ -883,9 +883,13 @@
 0.0.0.0 huaewei.com
 0.0.0.0 huaweil.com
 0.0.0.0 huaweiyx.com.cn
+0.0.0.0 hubdpot.com
 0.0.0.0 hubspotclaude.com
+0.0.0.0 hubsppt.com
+0.0.0.0 hubspsot.com
 0.0.0.0 huewei.com
 0.0.0.0 hugeoil.ca
+0.0.0.0 huvspot.com
 0.0.0.0 huzz-client.com
 0.0.0.0 hyperliquid-crypto.xyz
 0.0.0.0 hyperliquidflip.xyz
@@ -900,7 +904,6 @@
 0.0.0.0 id4782531.shop
 0.0.0.0 idasmin.com
 0.0.0.0 identixi.com
-0.0.0.0 idigov-kargo.com
 0.0.0.0 idnxs.com
 0.0.0.0 ie-us.org
 0.0.0.0 iegerardoariasramirez.edu.co
@@ -995,7 +998,6 @@
 0.0.0.0 klaviyostatic.com
 0.0.0.0 kleinanzeigen89891762.info
 0.0.0.0 kmartin500.com
-0.0.0.0 kobussiemens.com
 0.0.0.0 kodaimatsuda.com
 0.0.0.0 konoapp.fr
 0.0.0.0 kqai.net
@@ -1139,6 +1141,7 @@
 0.0.0.0 momentosplus.com
 0.0.0.0 mondialdrelay.info
 0.0.0.0 monsterking.eu
+0.0.0.0 moon-x.io
 0.0.0.0 moonshotvote.cfd
 0.0.0.0 mordernatx.com
 0.0.0.0 mozills.com
@@ -1212,6 +1215,7 @@
 0.0.0.0 nova-client.st
 0.0.0.0 nprnop.com
 0.0.0.0 ns1.az
+0.0.0.0 nuesk3s.cn
 0.0.0.0 nuidla.com
 0.0.0.0 nvidia1.com
 0.0.0.0 nvidia2.com
@@ -1561,7 +1565,6 @@
 0.0.0.0 spmicloud.id
 0.0.0.0 sport-renren-163.com
 0.0.0.0 sportspromotion.mx
-0.0.0.0 spotifypremium.sh
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 sprucewillow17.com
 0.0.0.0 sringer.com
@@ -1579,7 +1582,6 @@
 0.0.0.0 stockharbour.com
 0.0.0.0 strikecommodities.com
 0.0.0.0 substack.world
-0.0.0.0 sunwin-polo.com
 0.0.0.0 supertis.com
 0.0.0.0 supertrs.com
 0.0.0.0 suporte-online.click
@@ -1710,8 +1712,6 @@
 0.0.0.0 trustypilot.com
 0.0.0.0 tsc-law.com
 0.0.0.0 tudorcapitalgroup.com
-0.0.0.0 turn14driversfoundation.com
-0.0.0.0 turn14driversfund.com
 0.0.0.0 tusonrisaia.com
 0.0.0.0 tv-hot-renren.com
 0.0.0.0 twitxch.tv
@@ -1762,7 +1762,6 @@
 0.0.0.0 verizon.cv
 0.0.0.0 vertex-42.top
 0.0.0.0 vertexltd.cc
-0.0.0.0 vestannov.ru
 0.0.0.0 vetartproject.com
 0.0.0.0 viabcpweb.com
 0.0.0.0 vibernathi.com
@@ -1913,6 +1912,7 @@
 0.0.0.0 xn--disord-51a.com
 0.0.0.0 xn--eay-qxy.com
 0.0.0.0 xn--frbes-jua.com
+0.0.0.0 xn--hubspt-0xa.com
 0.0.0.0 xn--istagrm-uwa62g.com
 0.0.0.0 xn--nan-dma.com
 0.0.0.0 xn--nture-3qa.com

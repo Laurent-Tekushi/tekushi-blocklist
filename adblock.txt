@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 ! License: https://creativecommons.org/licenses/by/4.0/
 ! Expires: 1 day
-! Last modified: 2026-12-29T16:28:24Z
-! Version: 202612291628
+! Last modified: 2026-12-30T08:24:58Z
+! Version: 202612300824
 ! Entries: 1981
 ! False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 ! Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
@@ -36,6 +36,7 @@
 ||515-tv-sohu.com^
 ||5157444.com^
 ||5ma40t.cyou^
+||5yr4my.cyou^
 ||6x-rolex.com^
 ||7gamesacesso.com^
 ||81mmmm.com^
@@ -177,7 +178,6 @@
 ||apptesla.app^
 ||appyessoptusnet.com^
 ||aprovado.men^
-||aq-monespcecn.cfd^
 ||aramexpark.com^
 ||arbhive.ph^
 ||arcadiagroup.vg^
@@ -311,7 +311,6 @@
 ||be1l.com^
 ||benefit-solicit-hoy.click^
 ||berichte8260-carvertical.com^
-||berkeleymaps.app^
 ||berliner-sparkasse.com.ph^
 ||berrscottelliott.com^
 ||bestachange.click^
@@ -387,6 +386,7 @@
 ||bronze58.com^
 ||bsku.app^
 ||bsky.online^
+||btpcfa-centre.fr^
 ||bulkreplace.com^
 ||burnlaunchpad.com^
 ||bv.binance-web.com^
@@ -425,6 +425,7 @@
 ||cc-limited.com^
 ||ccbymarriott.com.ar^
 ||cchatgpt.site^
+||ccpanel.net^
 ||ccsax.xyz^
 ||ccwealthltd.com^
 ||cecicecream.co.uk^
@@ -446,7 +447,6 @@
 ||chatpj-juridico.digital^
 ||chavedocliente.digital^
 ||checkpoint2.com^
-||checkpointbulletin.com^
 ||chinnamobile.com^
 ||choosewalmart.com^
 ||chromaacademia.com^
@@ -454,7 +454,6 @@
 ||chrustianbook.com^
 ||chsrter.net^
 ||cicentre.net^
-||ciddiroblox.com^
 ||cisco1.com^
 ||ciscor.com^
 ||citizenzbank.com^
@@ -534,6 +533,7 @@
 ||crypto-tradinghub.com^
 ||cryptobravos.com^
 ||cryptocurrencyexchangellc.com^
+||cryptosimple.app^
 ||crystalclient.org^
 ||crystalpvpclient.com^
 ||cs2-gift.com^
@@ -564,6 +564,7 @@
 ||deer.st^
 ||deltas-binance.com^
 ||derian.io^
+||dervixline.com^
 ||deshbanglabd.tv^
 ||devex-roblox.com^
 ||dgructf.net^
@@ -597,7 +598,6 @@
 ||douyinfensi.beer^
 ||douyinmanhua.hk.cn^
 ||douyintop.cn^
-||douyinzan888.cn^
 ||dpcapitalgroup.com^
 ||dr.binance-web.com^
 ||dr0n.ru^
@@ -719,8 +719,7 @@
 ||freepk.com.cn^
 ||freevaccinecovax.org^
 ||freexvideos.work^
-||freilassing.net^
-||freilassing.org^
+||frenchyassociate.fr^
 ||frostaltd.ru^
 ||frostcp.com^
 ||fsdingxi.com^
@@ -847,10 +846,12 @@
 ||harkinslawfirm.com^
 ||hb-sohu-live.com^
 ||hbrtjc.cn^
+||hbuspot.com^
 ||hcaptcha.xyz^
 ||hcapthca.com^
 ||healthbridgescience.com^
 ||heartstoneprojects.com^
+||hebspot.com^
 ||hexforge.live^
 ||heyuanchuang.com^
 ||hgodaddy.com^
@@ -871,7 +872,6 @@
 ||hltv3h.cyou^
 ||hn-sohu-hd.com^
 ||homepath.work^
-||horizoncapitalstrust.org^
 ||hostgatot.com^
 ||hostgatr.com^
 ||hostgtor.com^
@@ -884,9 +884,13 @@
 ||huaewei.com^
 ||huaweil.com^
 ||huaweiyx.com.cn^
+||hubdpot.com^
 ||hubspotclaude.com^
+||hubsppt.com^
+||hubspsot.com^
 ||huewei.com^
 ||hugeoil.ca^
+||huvspot.com^
 ||huzz-client.com^
 ||hyperliquid-crypto.xyz^
 ||hyperliquidflip.xyz^
@@ -901,7 +905,6 @@
 ||id4782531.shop^
 ||idasmin.com^
 ||identixi.com^
-||idigov-kargo.com^
 ||idnxs.com^
 ||ie-us.org^
 ||iegerardoariasramirez.edu.co^
@@ -996,7 +999,6 @@
 ||klaviyostatic.com^
 ||kleinanzeigen89891762.info^
 ||kmartin500.com^
-||kobussiemens.com^
 ||kodaimatsuda.com^
 ||konoapp.fr^
 ||kqai.net^
@@ -1140,6 +1142,7 @@
 ||momentosplus.com^
 ||mondialdrelay.info^
 ||monsterking.eu^
+||moon-x.io^
 ||moonshotvote.cfd^
 ||mordernatx.com^
 ||mozills.com^
@@ -1213,6 +1216,7 @@
 ||nova-client.st^
 ||nprnop.com^
 ||ns1.az^
+||nuesk3s.cn^
 ||nuidla.com^
 ||nvidia1.com^
 ||nvidia2.com^
@@ -1562,7 +1566,6 @@
 ||spmicloud.id^
 ||sport-renren-163.com^
 ||sportspromotion.mx^
-||spotifypremium.sh^
 ||spotifypremiumz.net^
 ||sprucewillow17.com^
 ||sringer.com^
@@ -1580,7 +1583,6 @@
 ||stockharbour.com^
 ||strikecommodities.com^
 ||substack.world^
-||sunwin-polo.com^
 ||supertis.com^
 ||supertrs.com^
 ||suporte-online.click^
@@ -1711,8 +1713,6 @@
 ||trustypilot.com^
 ||tsc-law.com^
 ||tudorcapitalgroup.com^
-||turn14driversfoundation.com^
-||turn14driversfund.com^
 ||tusonrisaia.com^
 ||tv-hot-renren.com^
 ||twitxch.tv^
@@ -1763,7 +1763,6 @@
 ||verizon.cv^
 ||vertex-42.top^
 ||vertexltd.cc^
-||vestannov.ru^
 ||vetartproject.com^
 ||viabcpweb.com^
 ||vibernathi.com^
@@ -1914,6 +1913,7 @@
 ||xn--disord-51a.com^
 ||xn--eay-qxy.com^
 ||xn--frbes-jua.com^
+||xn--hubspt-0xa.com^
 ||xn--istagrm-uwa62g.com^
 ||xn--nan-dma.com^
 ||xn--nture-3qa.com^

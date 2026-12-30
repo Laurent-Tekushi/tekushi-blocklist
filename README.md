@@ -12,7 +12,7 @@ By [Tekushi](https://www.tekushi.com), the online safety lab. More at **[tekushi
 | [`hosts.txt`](hosts.txt) | `0.0.0.0 domain` | a hosts file, Pi-hole |
 | [`adblock.txt`](adblock.txt) | `\|\|domain^` | uBlock Origin, AdGuard, Adblock Plus |
 | [`urls.txt`](urls.txt) | one URL per line | proxies, email gateways, URL filters |
-| [`blocklist.csv`](blocklist.csv) | entry, type, risk, exploit, first seen, last checked | analysis |
+| [`blocklist.csv`](blocklist.csv) | entry, type, risk, exploit, evidence (who named it, or the brand it imitates), first seen, last checked | analysis, checking a report |
 
 Raw links to subscribe to (they always point to the latest version):
 

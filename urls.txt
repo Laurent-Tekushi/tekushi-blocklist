@@ -3,8 +3,8 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-29T16:28:24Z
-# Version: 202612291628
+# Last modified: 2026-12-30T08:24:58Z
+# Version: 202612300824
 # Entries: 2000
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
@@ -35,6 +35,7 @@ http://50den.com/
 http://515-tv-sohu.com/
 http://5157444.com/
 http://5ma40t.cyou/
+http://5yr4my.cyou/
 http://6x-rolex.com/
 http://7gamesacesso.com/
 http://81mmmm.com/
@@ -176,7 +177,6 @@ http://apps-shayu-bilibili.com/
 http://apptesla.app/
 http://appyessoptusnet.com/
 http://aprovado.men/
-http://aq-monespcecn.cfd/
 http://aramexpark.com/
 http://arbhive.ph/
 http://arcadiagroup.vg/
@@ -310,7 +310,6 @@ http://bbprospect.com/
 http://be1l.com/
 http://benefit-solicit-hoy.click/
 http://berichte8260-carvertical.com/
-http://berkeleymaps.app/
 http://berliner-sparkasse.com.ph/
 http://berrscottelliott.com/
 http://bestachange.click/
@@ -386,6 +385,7 @@ http://britmedicare.co.uk/
 http://bronze58.com/
 http://bsku.app/
 http://bsky.online/
+http://btpcfa-centre.fr/
 http://bulkreplace.com/
 http://burnlaunchpad.com/
 http://bv.binance-web.com/
@@ -424,6 +424,7 @@ http://cbsnews7.com/
 http://cc-limited.com/
 http://ccbymarriott.com.ar/
 http://cchatgpt.site/
+http://ccpanel.net/
 http://ccsax.xyz/
 http://ccwealthltd.com/
 http://cecicecream.co.uk/
@@ -445,7 +446,6 @@ http://chatgpti.site/
 http://chatpj-juridico.digital/
 http://chavedocliente.digital/
 http://checkpoint2.com/
-http://checkpointbulletin.com/
 http://chinnamobile.com/
 http://choosewalmart.com/
 http://chromaacademia.com/
@@ -453,7 +453,6 @@ http://chrome-whatsapp.com/
 http://chrustianbook.com/
 http://chsrter.net/
 http://cicentre.net/
-http://ciddiroblox.com/
 http://cisco1.com/
 http://ciscor.com/
 http://citizenzbank.com/
@@ -533,6 +532,7 @@ http://crydouyin.com.cn/
 http://crypto-tradinghub.com/
 http://cryptobravos.com/
 http://cryptocurrencyexchangellc.com/
+http://cryptosimple.app/
 http://crystalclient.org/
 http://crystalpvpclient.com/
 http://cs2-gift.com/
@@ -563,6 +563,7 @@ http://deer.is/
 http://deer.st/
 http://deltas-binance.com/
 http://derian.io/
+http://dervixline.com/
 http://deshbanglabd.tv/
 http://devex-roblox.com/
 http://dgructf.net/
@@ -596,7 +597,6 @@ http://douyinduanju2027.lol/
 http://douyinfensi.beer/
 http://douyinmanhua.hk.cn/
 http://douyintop.cn/
-http://douyinzan888.cn/
 http://dpcapitalgroup.com/
 http://dr.binance-web.com/
 http://dr0n.ru/
@@ -718,8 +718,7 @@ http://freepage.cc/
 http://freepk.com.cn/
 http://freevaccinecovax.org/
 http://freexvideos.work/
-http://freilassing.net/
-http://freilassing.org/
+http://frenchyassociate.fr/
 http://frostaltd.ru/
 http://frostcp.com/
 http://fsdingxi.com/
@@ -846,10 +845,12 @@ http://happily-reloved.com/
 http://harkinslawfirm.com/
 http://hb-sohu-live.com/
 http://hbrtjc.cn/
+http://hbuspot.com/
 http://hcaptcha.xyz/
 http://hcapthca.com/
 http://healthbridgescience.com/
 http://heartstoneprojects.com/
+http://hebspot.com/
 http://hexforge.live/
 http://heyuanchuang.com/
 http://hgodaddy.com/
@@ -870,7 +871,6 @@ http://hlostgator.com/
 http://hltv3h.cyou/
 http://hn-sohu-hd.com/
 http://homepath.work/
-http://horizoncapitalstrust.org/
 http://hostgatot.com/
 http://hostgatr.com/
 http://hostgtor.com/
@@ -883,9 +883,13 @@ http://https-bclub.tk/
 http://huaewei.com/
 http://huaweil.com/
 http://huaweiyx.com.cn/
+http://hubdpot.com/
 http://hubspotclaude.com/
+http://hubsppt.com/
+http://hubspsot.com/
 http://huewei.com/
 http://hugeoil.ca/
+http://huvspot.com/
 http://huzz-client.com/
 http://hyperliquid-crypto.xyz/
 http://hyperliquidflip.xyz/
@@ -900,7 +904,6 @@ http://id2893422.shop/
 http://id4782531.shop/
 http://idasmin.com/
 http://identixi.com/
-http://idigov-kargo.com/
 http://idnxs.com/
 http://ie-us.org/
 http://iegerardoariasramirez.edu.co/
@@ -995,7 +998,6 @@ http://klaaviyo.com/
 http://klaviyostatic.com/
 http://kleinanzeigen89891762.info/
 http://kmartin500.com/
-http://kobussiemens.com/
 http://kodaimatsuda.com/
 http://konoapp.fr/
 http://kqai.net/
@@ -1139,6 +1141,7 @@ http://modalinference.com/
 http://momentosplus.com/
 http://mondialdrelay.info/
 http://monsterking.eu/
+http://moon-x.io/
 http://moonshotvote.cfd/
 http://mordernatx.com/
 http://mozills.com/
@@ -1212,6 +1215,7 @@ http://notenoughupdate.net/
 http://nova-client.st/
 http://nprnop.com/
 http://ns1.az/
+http://nuesk3s.cn/
 http://nuidla.com/
 http://nvidia1.com/
 http://nvidia2.com/
@@ -1561,7 +1565,6 @@ http://spiritsinwilloughby.com/
 http://spmicloud.id/
 http://sport-renren-163.com/
 http://sportspromotion.mx/
-http://spotifypremium.sh/
 http://spotifypremiumz.net/
 http://sprucewillow17.com/
 http://sringer.com/
@@ -1579,7 +1582,6 @@ http://stockates.com/
 http://stockharbour.com/
 http://strikecommodities.com/
 http://substack.world/
-http://sunwin-polo.com/
 http://supertis.com/
 http://supertrs.com/
 http://suporte-online.click/
@@ -1710,8 +1712,6 @@ http://trustpiot.com/
 http://trustypilot.com/
 http://tsc-law.com/
 http://tudorcapitalgroup.com/
-http://turn14driversfoundation.com/
-http://turn14driversfund.com/
 http://tusonrisaia.com/
 http://tv-hot-renren.com/
 http://twitxch.tv/
@@ -1762,7 +1762,6 @@ http://verificationdat.com/
 http://verizon.cv/
 http://vertex-42.top/
 http://vertexltd.cc/
-http://vestannov.ru/
 http://vetartproject.com/
 http://viabcpweb.com/
 http://vibernathi.com/
@@ -1913,6 +1912,7 @@ http://xn--arlhive-vxa.ph/
 http://xn--disord-51a.com/
 http://xn--eay-qxy.com/
 http://xn--frbes-jua.com/
+http://xn--hubspt-0xa.com/
 http://xn--istagrm-uwa62g.com/
 http://xn--nan-dma.com/
 http://xn--nture-3qa.com/
