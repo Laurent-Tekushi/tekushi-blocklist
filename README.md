@@ -52,7 +52,7 @@ How often we're wrong, what every entry rests on and how often we re-check: **[t
 
 ## By the numbers
 
-On 30 December 2026: 1,534 domains. By evidence: 856 phishing pages and brand imitations detected by Tekushi (every brand imitation shows the brand or a login form on its own page), 596 named by a regulator or government (US SEC, FDA, DOJ, OFAC, France's AMF), 103 malware hosts listed by abuse.ch. The `evidence` column of `blocklist.csv` says which, for every entry.
+On 30 December 2026: 1,411 domains. By evidence: 733 phishing pages and brand imitations detected by Tekushi (every brand imitation names the brand and shows it, or a login form, on its own page), 596 named by a regulator or government (US SEC, FDA, DOJ, OFAC, France's AMF), 103 malware hosts listed by abuse.ch. The `evidence` column of `blocklist.csv` says which, for every entry.
 
 On 30 December 2026 we also removed about 1,000 brand imitations that rested on a lookalike name alone, after the HaGeZi maintainer found genuine sites among them ([#13094](https://github.com/hagezi/dns-blocklists/issues/13094)). Found a wrong entry? Open an issue: we look at every one the same day.
 
