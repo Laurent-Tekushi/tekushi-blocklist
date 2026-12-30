@@ -1,5 +1,7 @@
 # Tekushi Blocklist
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25786019.svg)](https://doi.org/10.5281/zenodo.25786019)
+
 **A free list of live, high-confidence dangerous domains and URLs: scam sites, phishing, malware and fake pharmacies.** Updated every day. Every entry is re-checked before each update, so dead entries drop off.
 
 By [Tekushi](https://www.tekushi.com), the online safety lab. More at **[tekushi.com/blocklist](https://www.tekushi.com/blocklist)**.
@@ -55,6 +57,10 @@ How often we're wrong, what every entry rests on and how often we re-check: **[t
 On 30 December 2026: 1,411 domains. By evidence: 733 phishing pages and brand imitations detected by Tekushi (every brand imitation names the brand and shows it, or a login form, on its own page), 596 named by a regulator or government (US SEC, FDA, DOJ, OFAC, France's AMF), 103 malware hosts listed by abuse.ch. The `evidence` column of `blocklist.csv` says which, for every entry.
 
 On 30 December 2026 we also removed about 1,000 brand imitations that rested on a lookalike name alone, after the HaGeZi maintainer found genuine sites among them ([#13094](https://github.com/hagezi/dns-blocklists/issues/13094)). Found a wrong entry? Open an issue: we look at every one the same day.
+
+## Cite
+
+Each month's version is archived on Zenodo. To cite the list (this DOI always points to the latest version): Tekushi (2026). *Tekushi Blocklist*. Zenodo. https://doi.org/10.5281/zenodo.25786019
 
 ## Licence and sources
 

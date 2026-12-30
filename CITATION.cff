@@ -6,6 +6,7 @@ authors:
   - name: "Tekushi"
     website: "https://www.tekushi.com"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25786019
 url: "https://www.tekushi.com/blocklist"
 repository-code: "https://github.com/Laurent-Tekushi/tekushi-blocklist"
 keywords:
