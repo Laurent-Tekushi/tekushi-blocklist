@@ -1,19 +1,16 @@
 entry,type,risk,exploit,evidence,first_seen,last_checked
 0.guoguo.one,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-22,2026-12-30
 0755c.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-0office.com,domain,fraud,impersonation,imitates office.com (Tekushi check),2026-12-05,2026-12-30
 120129812-1f0.courses,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-30,2026-12-30
 137658.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 137688.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 1canadianxpills.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 1trues.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-16,2026-12-30
 1vpns.net,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
-2027naver.com,domain,fraud,impersonation,imitates naver.com (Tekushi check),2026-12-09,2026-12-30
 2139.ltd,domain,fraud,,US SEC investor alert,2025-12-02,2026-12-30
 24hreup.biz,domain,health hazard,,US FDA warning,2025-04-23,2026-12-30
 24hreup.com,domain,health hazard,,US FDA warning,2025-04-23,2026-12-30
 264108.xyz,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-14,2026-12-30
-2adobe.com,domain,fraud,impersonation,imitates adobe.com (Tekushi check),2026-12-06,2026-12-30
 4eclient.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
 4nrx.md,domain,health hazard,,US FDA warning,2020-05-13,2026-12-30
 4rx-pharmacy.org,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
@@ -27,7 +24,6 @@ entry,type,risk,exploit,evidence,first_seen,last_checked
 911healthshop.com,domain,health hazard,,US FDA health-fraud warning,2009-09-23,2026-12-30
 92lotterygame.net,domain,hack,trojan,abuse.ch ThreatFox,2026-12-17,2026-12-30
 9358394j3121.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-25,2026-12-30
-95okx.com,domain,fraud,impersonation,imitates okx.com (Tekushi check),2026-12-23,2026-12-30
 a2zapk.dev,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 a6c.binance-web.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 abonnesclients-renouvellable.info,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -48,7 +44,6 @@ ackermanfoster.com,domain,fraud,,US SEC investor alert,2025-12-02,2026-12-30
 adamssecret.com,domain,health hazard,,US FDA health-fraud warning,2022-07-15,2026-12-30
 add-tx2-kraken.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-23,2026-12-30
 addwbss.top,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-20,2026-12-30
-adeobe.com,domain,fraud,impersonation,imitates adobe.com (Tekushi check),2026-12-06,2026-12-30
 adobe-sec.top,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 adobegivesthanks.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 advancedsupps.com,domain,health hazard,,US FDA health-fraud warning,2026-06-24,2026-12-30
@@ -65,8 +60,6 @@ airtel-ng.org,domain,hack,credential harvesting,phishing page (Tekushi check),20
 airtelgasl.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 airtelplay.space,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
 akdemos.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-akibaba.com,domain,fraud,impersonation,imitates alibaba.com (Tekushi check),2026-12-16,2026-12-30
-albiaba.com,domain,fraud,impersonation,imitates alibaba.com (Tekushi check),2026-12-16,2026-12-30
 alegro.top,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 alfia.com,domain,health hazard,,US FDA health-fraud warning,2023-02-08,2026-12-30
 algoblaze.co,domain,hack,credential harvesting,phishing page (Tekushi check),2026-10-19,2026-12-30
@@ -86,9 +79,7 @@ allstateline.com,domain,fraud,,US SEC investor alert,2023-02-06,2026-12-30
 alpha-consulting.net,domain,fraud,,US SEC investor alert,2019-07-25,2026-12-30
 alphainvestmentllc.com,domain,fraud,,US SEC investor alert,2019-07-19,2026-12-30
 alpivesta.company,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
-alquervino.digital,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
 alternative-health-supplements.com,domain,health hazard,,US FDA health-fraud warning,2014-01-28,2026-12-30
-amazon-order-service.us,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 amazon-slots-au.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 amazon-v2.isha-dev.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 amazon-vipslots.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
@@ -111,28 +102,22 @@ apexrecoveryconsulting.com.glovonetwork.com,domain,hack,credential harvesting,ph
 api.zc3dw.xyz,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
 apk.penpalapp.me,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-13,2026-12-30
 apka1.mewin.cc,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-15,2026-12-30
-apkquora.com,domain,fraud,impersonation,imitates quora.com (Tekushi check),2026-12-17,2026-12-30
 app.webtrader-ai.com,domain,fraud,,AMF (France) warning,2026-12-01,2026-12-30
 appbisabanco.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 appchatempresarial.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 appempresarial.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 appleid-icloudmac.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
-apps-hele8-sohu.com.cn,domain,fraud,impersonation,imitates sohu.com (Tekushi check),2026-12-10,2026-12-30
 appyessoptusnet.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 aprovado.men,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 arcadiagroup.vg,domain,fraud,,US SEC investor alert,2019-07-25,2026-12-30
-arcxiv.org,domain,fraud,impersonation,imitates arxiv.org (Tekushi check),2026-12-16,2026-12-30
 ardentadvisers.com,domain,fraud,,US SEC investor alert,2019-07-19,2026-12-30
-areadocliente-acesso.app,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 arktrix.app,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 armazembakery.com.br,domain,hack,trojan,abuse.ch ThreatFox,2026-11-11,2026-12-30
 army.com,domain,fraud,,US DOJ seizure or case,2018-09-06,2026-12-30
 armyenlist.com,domain,fraud,,US DOJ seizure or case,2018-09-06,2026-12-30
-arsiv.org,domain,fraud,impersonation,imitates arxiv.org (Tekushi check),2026-12-16,2026-12-30
 arsu.eu,domain,fraud,,US SEC investor alert,2019-07-25,2026-12-30
 artriking.us,domain,health hazard,,US FDA health-fraud warning,2025-04-25,2026-12-30
 asaas.com.mx,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-asdobe.com,domain,fraud,impersonation,imitates adobe.com (Tekushi check),2026-12-06,2026-12-30
 asiapacificgroup.com,domain,fraud,,US SEC investor alert,2019-07-19,2026-12-30
 assetcapsules4u.com,domain,health hazard,,US FDA health-fraud warning,2013-12-19,2026-12-30
 assistance-ui.info,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
@@ -146,7 +131,6 @@ atendimentoonline.casa,domain,hack,credential harvesting,phishing page (Tekushi 
 athenscapitalmanagement.com,domain,fraud,,US SEC investor alert,2021-11-10,2026-12-30
 atherenergyofficial.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 athexio.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
-atiassian.com,domain,fraud,impersonation,imitates atlassian.com (Tekushi check),2026-12-26,2026-12-30
 atlanticdrugsonline.com,domain,health hazard,,US FDA warning,2018-10-09,2026-12-30
 atlantiscp.com,domain,fraud,,US SEC investor alert,2019-07-25,2026-12-30
 atrightprice.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -169,7 +153,6 @@ axeovix.digital,domain,hack,credential harvesting,phishing page (Tekushi check),
 azulonboardsorteador.com.br,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 bachmanninc.ca,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 bafilerinix-pro.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
-baiduk.com,domain,fraud,impersonation,imitates baidu.com (Tekushi check),2026-12-06,2026-12-30
 bankofamericatreasury.info,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 baysideequitygroup.com,domain,fraud,,US SEC investor alert,2019-07-25,2026-12-30
 bbdbw.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-28,2026-12-30
@@ -187,6 +170,7 @@ bestcanadiantabs.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 betasus-girin.icu,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 betasus2657.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 betasus472.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
+betasus599.com,domain,hack,credential harvesting,phishing page (Tekushi check),2023-06-22,2026-12-30
 betby.io,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 beyondstandard.org,domain,fraud,,US SEC investor alert,2025-12-02,2026-12-30
 bhaginidevelopers.com,domain,hack,trojan,abuse.ch ThreatFox,2026-12-07,2026-12-30
@@ -202,7 +186,6 @@ blackjob.biz,domain,fraud,,US DOJ seizure or case,2022-06-07,2026-12-30
 blamedame.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 blankterrmall.com,domain,health hazard,,US FDA health-fraud warning,2017-11-09,2026-12-30
 bloodymaryshow.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-blpgspot.com,domain,fraud,impersonation,imitates blogspot.com (Tekushi check),2026-12-06,2026-12-30
 bluebirdschildcare.uk,domain,hack,trojan,abuse.ch ThreatFox,2026-12-17,2026-12-30
 bluefusions.com,domain,health hazard,,US FDA health-fraud warning,2017-11-20,2026-12-30
 bluepearlformen.com,domain,health hazard,,US FDA health-fraud warning,2017-11-20,2026-12-30
@@ -219,12 +202,10 @@ bonerk.bond,domain,hack,credential harvesting,phishing page (Tekushi check),2026
 bonerw.bond,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 boost-iplex-fin.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-02,2026-12-30
 booter.sx,domain,hack,,US DOJ seizure or case,2023-05-08,2026-12-30
-borziron-ai.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
 botanical-be.com,domain,health hazard,,US FDA health-fraud warning,2023-09-29,2026-12-30
 bottlepill.com,domain,health hazard,,US FDA warning,2018-10-09,2026-12-30
 bproductline.com,domain,health hazard,,US FDA health-fraud warning,2023-02-16,2026-12-30
 brad-artificial.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-brand-168-douyin.com.cn,domain,fraud,impersonation,imitates douyin.com (Tekushi check),2026-12-05,2026-12-30
 breezeclient.org,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-12,2026-12-30
 brendaviumai.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-05,2026-12-30
 brinvestmentpro.digital,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
@@ -270,7 +251,6 @@ canamericaglobal.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 capital-trade.eu,domain,fraud,,US SEC investor alert,2023-02-07,2026-12-30
 capitalacq.com,domain,fraud,,US SEC investor alert,2019-12-19,2026-12-30
 cartaoprimecred.com.br,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-cashmoney.pro,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 casino-revolut-sverige.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 casser.cfd,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 casser.fun,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -284,8 +264,6 @@ catiaspataralegrandsemijoias.store,domain,hack,credential harvesting,phishing pa
 cautelivure-ai.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
 cc-binance.hl.cn,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-25,2026-12-30
 cc-limited.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
-ccheckpoint.com,domain,fraud,impersonation,imitates checkpoint.com (Tekushi check),2026-12-16,2026-12-30
-ccpanel.net,domain,fraud,impersonation,imitates cpanel.net (Tekushi check),2026-12-09,2026-12-30
 ccsax.xyz,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 ccwealthltd.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 celestapro.com,domain,health hazard,,US FDA warning,2025-11-03,2026-12-30
@@ -323,7 +301,6 @@ clienteatualizaempresa.info,domain,hack,credential harvesting,phishing page (Tek
 clienteatualizaempresa.pro,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 clientesclara-pe.click,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 cloud-client.org,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
-cloudflaer.com,domain,fraud,impersonation,imitates cloudflare.com (Tekushi check),2026-12-05,2026-12-30
 clube.baby,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 clubpresenteprime.pro,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 cmasc.us,domain,fraud,,US SEC investor alert,2024-06-06,2026-12-30
@@ -344,7 +321,6 @@ corz-client.net,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-
 cosmenic.net,domain,health hazard,,US FDA warning,2025-11-03,2026-12-30
 cosmo-korea.com,domain,health hazard,,US FDA warning,2025-11-03,2026-12-30
 cosyvoiceai.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-coupanghot.app,domain,fraud,impersonation,imitates coupang.com (Tekushi check),2026-12-17,2026-12-30
 coveredbridgegroup.us,domain,fraud,,US SEC investor alert,2025-12-03,2026-12-30
 cpa-advisory.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 cpanel.glovonetwork.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
@@ -356,9 +332,7 @@ cryptosimple.app,domain,fraud,,AMF (France) warning,2026-12-01,2026-12-30
 crystalclient.org,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
 crystalpvpclient.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
 cs2-gift.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
-csacquisition.com,domain,fraud,,US SEC investor alert,2019-07-19,2026-12-30
 curiumreborn.phantomstealer.st,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-07,2026-12-30
-cvimeo.com,domain,fraud,impersonation,imitates vimeo.com (Tekushi check),2026-12-06,2026-12-30
 d-pharmacy.com,domain,health hazard,,US FDA warning,2025-07-16,2026-12-30
 daniwindsor.com,domain,hack,trojan,abuse.ch ThreatFox,2026-11-11,2026-12-30
 darwinacg.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
@@ -371,20 +345,11 @@ dc-3766bb4e1616.vitolbusiness.com,domain,hack,trojan,abuse.ch ThreatFox,2026-12-
 dc-markets.com,domain,fraud,,US SEC investor alert,2022-04-25,2026-12-30
 de-gesundheitsdienlstt.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 deborabastosplastica.com.br,domain,hack,trojan,abuse.ch ThreatFox,2026-11-11,2026-12-30
-deepseekfb.com.cn,domain,fraud,impersonation,imitates deepseek.com (Tekushi check),2026-12-05,2026-12-30
-deepseeklc.com.cn,domain,fraud,impersonation,imitates deepseek.com (Tekushi check),2026-12-09,2026-12-30
-deepseekoi.com.cn,domain,fraud,impersonation,imitates deepseek.com (Tekushi check),2026-12-05,2026-12-30
-deepseektf.com.cn,domain,fraud,impersonation,imitates deepseek.com (Tekushi check),2026-12-09,2026-12-30
-deepseekwo.com.cn,domain,fraud,impersonation,imitates deepseek.com (Tekushi check),2026-12-05,2026-12-30
-deepseekym.com.cn,domain,fraud,impersonation,imitates deepseek.com (Tekushi check),2026-12-17,2026-12-30
-deer.ee,domain,hack,,US DOJ seizure or case,2021-01-21,2026-12-30
 deer.is,domain,hack,,US DOJ seizure or case,2021-01-21,2026-12-30
-deer.st,domain,hack,,US DOJ seizure or case,2021-01-21,2026-12-30
 derma-solution.com,domain,health hazard,,US FDA warning,2025-11-03,2026-12-30
 dervixline.com,domain,fraud,,AMF (France) warning,2026-12-01,2026-12-30
 deshbanglabd.tv,domain,hack,trojan,abuse.ch ThreatFox,2026-11-10,2026-12-30
 detoxtheweightaway.com,domain,health hazard,,US FDA health-fraud warning,2015-04-29,2026-12-30
-devex-roblox.com,domain,fraud,impersonation,imitates roblox.com (Tekushi check),2026-12-12,2026-12-30
 dgructf.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 dhyeyparekh.in,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 diafana-valianzura.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-18,2026-12-30
@@ -393,13 +358,11 @@ digital-sending.com,domain,hack,credential harvesting,phishing page (Tekushi che
 digitalportalonline.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 dinersclub-vip.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 dis-us.org,domain,fraud,,US SEC investor alert,2025-12-03,2026-12-30
-discorcl.com,domain,fraud,impersonation,imitates discord.com (Tekushi check),2026-12-09,2026-12-30
 discountmeds.su,domain,health hazard,,US FDA warning,2018-10-09,2026-12-30
 dmrconsultingllc.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 doft.us,domain,fraud,,US SEC investor alert,2024-10-29,2026-12-30
 dokumenten-zustellung.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
 domaine-creditane.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
-dookinq.com,domain,fraud,impersonation,imitates booking.com (Tekushi check),2026-12-10,2026-12-30
 doulia-boutique.store,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 doutorcolombo.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-22,2026-12-30
 doxycyclinecheap.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
@@ -451,7 +414,6 @@ experienciaavonpowerspot.com.ar,domain,hack,credential harvesting,phishing page 
 extrapharma.com,domain,health hazard,,US FDA warning,2020-09-02,2026-12-30
 extrapharmacy.ru,domain,health hazard,,US FDA warning,2022-02-15,2026-12-30
 eyeglassesdepot.com,domain,fraud,,US DOJ seizure or case,2023-01-24,2026-12-30
-ezshopify.com,domain,fraud,impersonation,imitates shopify.com (Tekushi check),2026-12-16,2026-12-30
 eztradefx.com,domain,fraud,,US SEC investor alert,2022-04-06,2026-12-30
 facebook-qiqi.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 facebookshops.best,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
@@ -468,7 +430,6 @@ fastabortion.com,domain,health hazard,,US FDA warning,2019-03-08,2026-12-30
 fastlineassetplc.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 fastweightlossgarcinia.com,domain,health hazard,,US FDA health-fraud warning,2021-07-01,2026-12-30
 faturaonline.app,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-fclaude.ai,domain,fraud,impersonation,imitates claude.ai (Tekushi check),2026-12-16,2026-12-30
 fdsus.org,domain,fraud,,US SEC investor alert,2019-07-18,2026-12-30
 fed-us.org,domain,fraud,,US SEC investor alert,2025-12-03,2026-12-30
 fedexpressshipping.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -494,7 +455,6 @@ finelypro.com,domain,hack,credential harvesting,phishing page (Tekushi check),20
 fininvestpopolare.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-26,2026-12-30
 fintradeadvisors.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 firelootshop.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-firmainstitucionalbccr.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 firmamentclient.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-05,2026-12-30
 firstamericangroup.net,domain,fraud,,US SEC investor alert,2019-12-19,2026-12-30
 firstavenue.com,domain,fraud,impersonation,US SEC investor alert,2019-07-24,2026-12-30
@@ -519,7 +479,6 @@ freefiremax.net.in,domain,hack,credential harvesting,phishing page (Tekushi chec
 freepage.cc,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
 freevaccinecovax.org,domain,fraud,,US DOJ seizure or case,2021-05-03,2026-12-30
 frenchyassociate.fr,domain,fraud,impersonation,AMF (France) warning,2026-12-02,2026-12-30
-friskposten.se,domain,fraud,impersonation,imitates posten.se (Tekushi check),2026-12-17,2026-12-30
 frostaltd.ru,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
 frostcp.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 frutaplanta.com,domain,health hazard,,US FDA health-fraud warning,2010-12-22,2026-12-30
@@ -531,7 +490,6 @@ g3n3sis.pro,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
 ga2fcapital.com,domain,fraud,,AMF (France) warning,2026-12-01,2026-12-30
 galabau-heidmuehlen.de,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-11,2026-12-30
 game2366.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-gamepas.com,domain,fraud,impersonation,imitates gamepass.com (Tekushi check),2026-12-16,2026-12-30
 gardnerfinancialmn.com,domain,fraud,impersonation,US SEC investor alert,2019-07-24,2026-12-30
 garenamenu.com.br,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 garretthopkins.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
@@ -542,7 +500,6 @@ gdfytuyi.io,domain,hack,credential harvesting,phishing page (Tekushi check),2026
 gearisle.com,domain,health hazard,,US FDA health-fraud warning,2023-04-19,2026-12-30
 gemfxpro.com,domain,fraud,,US SEC investor alert,2024-10-29,2026-12-30
 geminima.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
-geminis-os.com,domain,fraud,impersonation,imitates gemini.com (Tekushi check),2026-12-23,2026-12-30
 genericwellness.com,domain,health hazard,,US FDA warning,2019-09-06,2026-12-30
 genesis.market,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
 geniptv.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-01,2026-12-30
@@ -555,7 +512,6 @@ gey99.cc,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12
 gfcworldwide.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 ggm-wealth.com,domain,fraud,,US SEC investor alert,2025-03-17,2026-12-30
 ghasset.com,domain,fraud,,US SEC investor alert,2019-07-24,2026-12-30
-ghostgroup.org,domain,hack,,US DOJ seizure or case,2014-01-24,2026-12-30
 ginsengkianpipil.com,domain,health hazard,,US FDA health-fraud warning,2014-10-30,2026-12-30
 giradreseguncel.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 girisbetasus.world,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -582,22 +538,17 @@ golocalaruba.com,domain,hack,trojan,abuse.ch ThreatFox,2026-12-08,2026-12-30
 gomanfuel.com,domain,health hazard,,US FDA health-fraud warning,2019-05-22,2026-12-30
 gonepainfree.com,domain,health hazard,,US FDA health-fraud warning,2012-12-19,2026-12-30
 good-pills.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
-goodlifeondemand.com,domain,health hazard,,US FDA health-fraud warning,2018-12-10,2026-12-30
 goodwinwilliam.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 google-host-server.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 google1308.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 google28.m4ntapaset.ink,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
-google29.m4ntapaset.ink,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
-google32.m4ntapaset.ink,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 googleepkay.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 googleeptay.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 googleepway.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 googleplaydown.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
-goople.pl,domain,fraud,impersonation,imitates google.com (Tekushi check),2026-12-23,2026-12-30
 gordontait.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 gorillahealing.com,domain,health hazard,,US FDA warning,2023-10-02,2026-12-30
 gr8api.io,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-graceclover.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 granddex.io,domain,fraud,,AMF (France) warning,2026-11-23,2026-12-30
 gratc.org,domain,fraud,,US SEC investor alert,2020-02-19,2026-12-30
 greatmedz.com,domain,health hazard,,US FDA warning,2018-05-29,2026-12-30
@@ -609,13 +560,11 @@ grovestion.company,domain,hack,credential harvesting,phishing page (Tekushi chec
 growthnovavida.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 growthpointlaw.com,domain,fraud,,US SEC investor alert,2025-03-17,2026-12-30
 guiadainformacao.blog,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-gulicloud.com,domain,fraud,impersonation,imitates icloud.com (Tekushi check),2026-12-16,2026-12-30
 gutschein-heute.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
 gxthienthan.vn,domain,hack,trojan,abuse.ch ThreatFox,2026-11-10,2026-12-30
 habilitachat.click,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 habilitachat.live,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 halessecurities.com,domain,fraud,,US SEC investor alert,2019-12-13,2026-12-30
-halsoposten.se,domain,fraud,impersonation,imitates posten.se (Tekushi check),2026-12-17,2026-12-30
 hammondglobal.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 handnatural.com,domain,health hazard,,US FDA health-fraud warning,2024-01-26,2026-12-30
 hanhai.work,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -623,9 +572,7 @@ hardmenstore.com,domain,health hazard,,US FDA health-fraud warning,2013-06-27,20
 hardsteelusa.com,domain,health hazard,,US FDA health-fraud warning,2024-07-05,2026-12-30
 harkinslawfirm.com,domain,fraud,,US SEC investor alert,2019-12-26,2026-12-30
 harvis.page,domain,hack,credential harvesting,phishing page (Tekushi check),2026-09-25,2026-12-30
-hautemondreve.digital,domain,hack,credential harvesting,phishing page (Tekushi check),2026-07-21,2026-12-30
 hbrtjc.cn,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-hcapthca.com,domain,fraud,impersonation,imitates hcaptcha.com (Tekushi check),2026-12-09,2026-12-30
 healthbridgescience.com,domain,fraud,,US DOJ seizure or case,2021-04-07,2026-12-30
 hexameds.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 hexforge.live,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -635,12 +582,6 @@ hhbank.com.kh,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
 hilfemyhermes.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
 hirehacker.net,domain,hack,,US DOJ seizure or case,2014-01-24,2026-12-30
 hitmaker.work,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-hklivewhatsapp.com,domain,fraud,impersonation,imitates whatsapp.net (Tekushi check),2026-12-14,2026-12-30
-hkwhatsapplab.com,domain,fraud,impersonation,imitates whatsapp.net (Tekushi check),2026-12-14,2026-12-30
-hkwhatsappmac.com,domain,fraud,impersonation,imitates whatsapp.net (Tekushi check),2026-12-14,2026-12-30
-hkwhatsappscan.com,domain,fraud,impersonation,imitates whatsapp.net (Tekushi check),2026-12-14,2026-12-30
-hkwhatsappshop.com,domain,fraud,impersonation,imitates whatsapp.net (Tekushi check),2026-12-14,2026-12-30
-hkwhatsappvip.com,domain,fraud,impersonation,imitates whatsapp.net (Tekushi check),2026-12-14,2026-12-30
 hmherbs.com,domain,health hazard,,US FDA health-fraud warning,2019-10-16,2026-12-30
 homeabortionrx.com,domain,health hazard,,US FDA warning,2019-03-08,2026-12-30
 homepath.work,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -658,7 +599,6 @@ ibspot.com,domain,health hazard,,US FDA health-fraud warning,2025-04-23,2026-12-
 icc-us.org,domain,fraud,,US SEC investor alert,2019-07-18,2026-12-30
 id28822.beer,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-07,2026-12-30
 id2893422.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-id4782531.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 ie-us.org,domain,fraud,,US SEC investor alert,2024-10-29,2026-12-30
 iegerardoariasramirez.edu.co,domain,hack,trojan,abuse.ch ThreatFox,2026-11-20,2026-12-30
 iko-login.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-04,2026-12-30
@@ -672,7 +612,6 @@ indexcapitalmarket.com,domain,fraud,,US SEC investor alert,2022-04-07,2026-12-30
 inforos.ru,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
 inhousepharmacy.vu,domain,health hazard,,US FDA warning,2022-05-04,2026-12-30
 innovacionnatural.com,domain,health hazard,,US FDA health-fraud warning,2024-01-26,2026-12-30
-inpobi.com,domain,fraud,impersonation,imitates inmobi.com (Tekushi check),2026-12-26,2026-12-30
 instagram-services.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 instanthardrod.com,domain,health hazard,,US FDA health-fraud warning,2012-04-20,2026-12-30
 integratalent.pl,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -722,7 +661,6 @@ kesslingkraftki.net,domain,hack,credential harvesting,phishing page (Tekushi che
 kinajkalaoze.forum,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-18,2026-12-30
 kiprime.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-26,2026-12-30
 kiras.site,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-kirnetlog.com,domain,fraud,impersonation,imitates netlog.com (Tekushi check),2026-12-05,2026-12-30
 kodaimatsuda.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 koreafillerexperts.com,domain,health hazard,,US FDA warning,2025-11-03,2026-12-30
 koreanfillers.com,domain,health hazard,,US FDA warning,2025-11-03,2026-12-30
@@ -731,7 +669,6 @@ kronentradergptapp.org,domain,hack,credential harvesting,phishing page (Tekushi 
 krungsriv1.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-13,2026-12-30
 kryptonclient-cracked.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
 ksyjzb.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-kuaishoujsb.cn,domain,fraud,impersonation,imitates kuaishou.com (Tekushi check),2026-12-23,2026-12-30
 kubapharm.com,domain,health hazard,,US FDA warning,2022-03-30,2026-12-30
 kulminaxer-ai.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-04,2026-12-30
 kuwkdd.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -832,16 +769,13 @@ meritking-casino.top,domain,hack,credential harvesting,phishing page (Tekushi ch
 meromachodrink.com,domain,health hazard,,US FDA health-fraud warning,2019-09-06,2026-12-30
 mfacebock.com.vn,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 mfacebooks.com.vn,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-michaelumzugsservice.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 microsoftupdateonline.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
-midpointmeetup.com,domain,fraud,impersonation,imitates meetup.com (Tekushi check),2026-12-10,2026-12-30
 min-tm.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 mivantrexa.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 mivuelo.app,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 ml.cloud,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
 modalinference.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
 mofanue.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-10-24,2026-12-30
-mokgoogle.com,domain,fraud,impersonation,imitates google.com (Tekushi check),2026-12-23,2026-12-30
 momentosplus.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 monrenouvellement-assurances.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-23,2026-12-30
 monsterking.eu,domain,health hazard,,US FDA health-fraud warning,2025-05-16,2026-12-30
@@ -855,7 +789,6 @@ mparivahan-nxtgen.org,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23
 mparivahannextgenm.org,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-14,2026-12-30
 mparivahannxtgen-m.org,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
 mparivahannxtgen-mm.net,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-19,2026-12-30
-mphouserome.com,domain,fraud,impersonation,imitates erome.com (Tekushi check),2026-12-23,2026-12-30
 msf.global,domain,fraud,,AMF (France) warning,2026-02-27,2026-12-30
 muakimcuongfreefire.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 multtradeinvestmentlimited.ltd,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -863,7 +796,6 @@ my-investment.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
 my-paramountedgeai.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-04,2026-12-30
 mykaiserhandelaiapp.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-04,2026-12-30
 mymooneyit.it,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-mynorthernshop.com,domain,health hazard,,US FDA warning,2018-10-09,2026-12-30
 mystcore-client.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
 mysteelwoody.com,domain,health hazard,,US FDA health-fraud warning,2016-06-30,2026-12-30
 myterrox.com,domain,fraud,,AMF (France) warning,2026-12-01,2026-12-30
@@ -890,7 +822,6 @@ nextgebmparivahan-m8.net,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12
 nextgenmparivahan.qpon,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-15,2026-12-30
 nextlevelagency.com,domain,hack,trojan,abuse.ch URLhaus,2026-12-04,2026-12-30
 nezertronixpro-ar.live,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-nft-uni.com,domain,fraud,,US DOJ seizure or case,2025-04-08,2026-12-30
 nic.mparivahan.infoapp.live,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
 nilopalopexilivovaro.digital,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-20,2026-12-30
 njsolicitors.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
@@ -903,7 +834,6 @@ norvenvault.es,domain,hack,credential harvesting,phishing page (Tekushi check),2
 norxpharmstore24.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 notenoughupdate.net,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-19,2026-12-30
 nova-client.st,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
-nowe-07-12-26.click,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
 nprnop.com,domain,hack,trojan,abuse.ch ThreatFox,2026-12-19,2026-12-30
 ns1.az,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 nuesk3s.cn,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -914,16 +844,11 @@ oauth-accounts-google.arbisoft.pk,domain,hack,credential harvesting,phishing pag
 oceanos.ru,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
 odinclient.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-05,2026-12-30
 odinclient.st,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
-ofartaa-944312.top,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-24,2026-12-30
 ofe.lol,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-22,2026-12-30
 oferta3932.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 oferta89375.click,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-04,2026-12-30
-officenetgear.com,domain,fraud,impersonation,imitates netgear.com (Tekushi check),2026-12-23,2026-12-30
 official-drugstore.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 ofifice36authsecuon.icu,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-okta.vip,domain,fraud,impersonation,imitates okta.com (Tekushi check),2026-12-16,2026-12-30
-okxapp35yfud4.org.cn,domain,fraud,impersonation,imitates okx.com (Tekushi check),2026-12-17,2026-12-30
-okxappm452.org.cn,domain,fraud,impersonation,imitates okx.com (Tekushi check),2026-12-17,2026-12-30
 onaexplora.com,domain,hack,trojan,abuse.ch ThreatFox,2026-12-08,2026-12-30
 ondo.web.id,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 onedrive-microsoft.1lets3.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-23,2026-12-30
@@ -955,7 +880,6 @@ painaz.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 palegranitepost.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 palegrovelabs.xyz,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 pandmllc.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
-panelytecho.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
 panicirc.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 panthermeds.net,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 paramount-supplements.com,domain,health hazard,,US FDA health-fraud warning,2015-12-18,2026-12-30
@@ -996,12 +920,8 @@ platinumgi.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
 playhitclub.art,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 pleasureproductsusa.com,domain,health hazard,,US FDA health-fraud warning,2022-04-25,2026-12-30
 pledgesexplorationsanalyses.info,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-plinkedin.com,domain,fraud,impersonation,imitates linkedin.com (Tekushi check),2026-12-05,2026-12-30
 plutuspe.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
-popeyetools.to,domain,hack,,US DOJ seizure or case,2024-11-20,2026-12-30
 portal-arcelor.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-portal-mgsoft-sohu.com.cn,domain,fraud,impersonation,imitates sohu.com (Tekushi check),2026-12-09,2026-12-30
-portal-wanmei-sohu.cn,domain,fraud,impersonation,imitates sohu.com (Tekushi check),2026-12-09,2026-12-30
 portaldebrindes.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 portaldesenrola.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 porterandrose.com,domain,fraud,,US SEC investor alert,2023-08-30,2026-12-30
@@ -1010,7 +930,6 @@ pottencialseguradora.online,domain,hack,credential harvesting,phishing page (Tek
 powellfinancials.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
 powerherb.top,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-12,2026-12-30
 powerkhanusa.com,domain,health hazard,,US FDA health-fraud warning,2019-11-14,2026-12-30
-prada188rtp.yachts,domain,fraud,impersonation,imitates prada.com (Tekushi check),2026-12-25,2026-12-30
 premiosonline.click,domain,hack,trojan,abuse.ch ThreatFox,2026-12-11,2026-12-30
 premiumlightsupplier.com,domain,health hazard,,US FDA warning,2022-03-30,2026-12-30
 presenteprime.info,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -1036,16 +955,12 @@ pulsenova.cc,domain,hack,credential harvesting,phishing page (Tekushi check),202
 pulsocastellano365.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 pureedgenutrition.com,domain,health hazard,,US FDA health-fraud warning,2013-10-10,2026-12-30
 qalwa.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
-qandi.net,domain,fraud,impersonation,imitates gandi.net (Tekushi check),2026-12-06,2026-12-30
 qatalystpartnerslp.com,domain,fraud,,US SEC investor alert,2019-07-25,2026-12-30
 qdhqsd.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-qiangzhuangniuniu-sohu.com.cn,domain,fraud,impersonation,imitates sohu.com (Tekushi check),2026-12-09,2026-12-30
 qrgonline.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
 qualitydrugstorenow24.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 quantenki.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-07,2026-12-30
 quartz-opal.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-21,2026-12-30
-qwebex.com,domain,fraud,impersonation,imitates webex.com (Tekushi check),2026-12-06,2026-12-30
-qyqiuyouhui-xiaomi.com.cn,domain,fraud,impersonation,imitates xiaomi.com (Tekushi check),2026-12-05,2026-12-30
 radioszhahrvand.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 radium-client.net,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
 rakpaolaiker.forum,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-18,2026-12-30
@@ -1072,13 +987,11 @@ revenue.com,domain,fraud,,US SEC investor alert,2019-07-26,2026-12-30
 rewards-xrp.app,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 rexdaddybusiness.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
 rfdrugstore.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
-riderome.com,domain,fraud,impersonation,imitates erome.com (Tekushi check),2026-12-16,2026-12-30
 rizzmonkey.xyz,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 robinsoncapitalpartners.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
 roblox.com.gr,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
 roblox.com.ss,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 robrunexp.pro,domain,hack,trojan,abuse.ch URLhaus,2026-12-14,2026-12-30
-roidsforce.com,domain,health hazard,,US FDA warning,2020-08-31,2026-12-30
 roidsmall.net,domain,health hazard,,US FDA warning,2020-04-22,2026-12-30
 rokned.xyz,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 rolex878jj.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -1093,8 +1006,6 @@ rx2go.com,domain,health hazard,,US FDA warning,2021-01-28,2026-12-30
 rxcarrier.com,domain,health hazard,,US FDA warning,2018-05-29,2026-12-30
 rxdownunder.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 rxgolden.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
-rxgoodusa.com,domain,health hazard,,US FDA warning,2026-04-01,2026-12-30
-rxiv.org,domain,fraud,impersonation,imitates arxiv.org (Tekushi check),2026-12-16,2026-12-30
 rxmedscanada.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 safasdws.top,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-19,2026-12-30
 safeabortionpillrx.com,domain,health hazard,,US FDA warning,2019-03-08,2026-12-30
@@ -1111,7 +1022,6 @@ scan-ki.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026
 scdy999.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 scesi.com,domain,fraud,,US SEC investor alert,2021-11-10,2026-12-30
 schwinnng.com,domain,health hazard,,US FDA health-fraud warning,2024-01-30,2026-12-30
-sciencedirrect.com,domain,fraud,impersonation,imitates sciencedirect.com (Tekushi check),2026-12-09,2026-12-30
 scilabsnutrition.com,domain,health hazard,,US FDA health-fraud warning,2024-11-22,2026-12-30
 score-hd.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 sdjianrong.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -1139,8 +1049,6 @@ shareite.com,domain,fraud,,US SEC investor alert,2025-12-02,2026-12-30
 shibao999.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 shopaax.com,domain,health hazard,,US FDA health-fraud warning,2022-04-25,2026-12-30
 shopaeryon.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-shopifw.shop,domain,fraud,impersonation,imitates shopify.com (Tekushi check),2026-12-14,2026-12-30
-shopivy.com,domain,fraud,impersonation,imitates shopify.com (Tekushi check),2026-12-06,2026-12-30
 shoppers-plaza.com,domain,health hazard,,US FDA health-fraud warning,2024-12-10,2026-12-30
 shopsexology.com,domain,health hazard,,US FDA health-fraud warning,2026-02-13,2026-12-30
 shslpskl.top,domain,hack,credential harvesting,phishing page (Tekushi check),2026-11-24,2026-12-30
@@ -1187,12 +1095,9 @@ spotifypremiummodapk.pro.in,domain,hack,credential harvesting,phishing page (Tek
 spotifypremiumz.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 sprucewillow17.com,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-20,2026-12-30
 spuhler-capital.org,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-16,2026-12-30
-ssciencedirect.com,domain,fraud,impersonation,imitates sciencedirect.com (Tekushi check),2026-12-09,2026-12-30
 ssnn.work,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 stake-06-maxalt.co,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-04,2026-12-30
-stakefjordki.net,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-07,2026-12-30
 stc-spb.ru,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
-steamcommunityq.com,domain,fraud,impersonation,imitates steamcommunity.com (Tekushi check),2026-12-16,2026-12-30
 stellantisfince.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 sterkkapiteld.shop,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-07,2026-12-30
 stiffdays.com,domain,health hazard,,US FDA health-fraud warning,2013-03-21,2026-12-30
@@ -1200,7 +1105,6 @@ stockates.com,domain,fraud,,US SEC investor alert,2022-04-07,2026-12-30
 stockharbour.com,domain,fraud,,US SEC investor alert,2023-02-10,2026-12-30
 store-rx.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 strikecommodities.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
-substack.community,domain,fraud,impersonation,imitates substack.com (Tekushi check),2026-12-12,2026-12-30
 sugarmds.com,domain,health hazard,,US FDA health-fraud warning,2023-11-03,2026-12-30
 suporte-online.click,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 supplementstation.in,domain,hack,trojan,abuse.ch ThreatFox,2026-11-11,2026-12-30
@@ -1228,7 +1132,6 @@ teams-google.com,domain,hack,credential harvesting,phishing page (Tekushi check)
 teaqwa.homes,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 teaqwf.homes,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 teaqwg.homes,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-teiegrarn.org,domain,fraud,impersonation,imitates telegram.org (Tekushi check),2026-12-09,2026-12-30
 tejocotemexican.com,domain,health hazard,,US FDA health-fraud warning,2024-01-26,2026-12-30
 telegram-desktop.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 telegramm1.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -1259,7 +1162,6 @@ https://thecareerwallet.com/stats/open/9882947-9883676-1796197333-46-1-10,page,h
 themexicanpharmacyonline.com,domain,health hazard,,US FDA warning,2018-10-09,2026-12-30
 thesafepills.org,domain,health hazard,,US FDA warning,2025-03-27,2026-12-30
 thirstyrun.com,domain,health hazard,,US FDA health-fraud warning,2022-04-25,2026-12-30
-tiktokn.com,domain,fraud,impersonation,imitates tiktok.com (Tekushi check),2026-12-06,2026-12-30
 tlc-law.com,domain,fraud,,US SEC investor alert,2019-07-30,2026-12-30
 tokotaf.online,domain,fraud,,US SEC investor alert,2021-11-09,2026-12-30
 topdrugstore24.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
@@ -1329,7 +1231,6 @@ velezcuero.store,domain,hack,credential harvesting,phishing page (Tekushi check)
 ventade2comidarapida.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 ventasff.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 ventio.vu,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-verificationdat.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 vertex-42.top,domain,hack,trojan,abuse.ch ThreatFox + URLhaus,2026-12-23,2026-12-30
 vertexltd.cc,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 viabcpweb.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -1337,7 +1238,6 @@ vietnamus.store,domain,health hazard,,US FDA health-fraud warning,2026-11-12,202
 villasuae.ae,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 vinted-order453.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-10-18,2026-12-30
 vipproxyserverff.com.in,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-vloudflare.com,domain,fraud,impersonation,imitates cloudflare.com (Tekushi check),2026-12-05,2026-12-30
 voahax.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 voltcandy.com,domain,health hazard,,US FDA health-fraud warning,2023-02-07,2026-12-30
 voltcandyonline.com,domain,health hazard,,US FDA health-fraud warning,2019-12-13,2026-12-30
@@ -1352,7 +1252,6 @@ web5.outlook1.cc,domain,hack,credential harvesting,phishing page (Tekushi check)
 webgenericpharmacyonline24.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 webmail.glovonetwork.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 webmail.icloud-find.us,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-25,2026-12-30
-webs-laba360-sohu.com.cn,domain,fraud,impersonation,imitates sohu.com (Tekushi check),2026-12-09,2026-12-30
 webtrader-ai.com,domain,fraud,,AMF (France) warning,2026-12-01,2026-12-30
 weightcrunchshop.com,domain,health hazard,,US FDA warning,2025-01-13,2026-12-30
 wellerectile.com,domain,health hazard,,US FDA warning,2022-04-06,2026-12-30
@@ -1364,7 +1263,6 @@ wexfordadvisory-ltd.com,domain,fraud,impersonation,AMF (France) warning,2026-10-
 whatsappbusiness.hk,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 whatsappgroup.cc,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 whettonlaw.com,domain,fraud,,US SEC investor alert,2025-03-17,2026-12-30
-wibadoo.com,domain,fraud,impersonation,imitates badoo.com (Tekushi check),2026-12-23,2026-12-30
 winnersvoyagetours.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 winseterra.com,domain,fraud,,AMF (France) warning,2026-08-05,2026-12-30
 wirtunorlso.de,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
@@ -1374,9 +1272,7 @@ worldspace.icu,domain,hack,credential harvesting,phishing page (Tekushi check),2
 worldwidedrugplan.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 https://wr4gulj7j0sw5kp4u.maillist-manage.com/click/116f93e729c03cad4/116f93e729c03bf3f,page,hack,credential harvesting,phishing page (Tekushi check),2026-12-01,2026-12-30
 wsshi.com,domain,fraud,,US SEC investor alert,2019-07-25,2026-12-30
-wstripe.com,domain,fraud,impersonation,imitates stripe.com (Tekushi check),2026-12-09,2026-12-30
 wt1shop.net,domain,hack,,US DOJ seizure or case,2022-09-06,2026-12-30
-wthebodyshop.com,domain,fraud,impersonation,imitates thebodyshop.com (Tekushi check),2026-12-23,2026-12-30
 wvvvinternacional.online,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 www-google-app.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 www-telegram-cnzh.com.cn,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
@@ -1384,33 +1280,20 @@ www.bmsmigration.com,domain,hack,trojan,abuse.ch ThreatFox,2026-12-19,2026-12-30
 www.velkacenamohelnice.cz,domain,hack,trojan,abuse.ch ThreatFox,2026-12-09,2026-12-30
 wywgcy.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-07-26,2026-12-30
 xceleratedweightloss.com,domain,health hazard,,US FDA health-fraud warning,2016-07-22,2026-12-30
-xclaude.ai,domain,fraud,impersonation,imitates claude.ai (Tekushi check),2026-12-16,2026-12-30
-xloudflare.com,domain,fraud,impersonation,imitates cloudflare.com (Tekushi check),2026-12-05,2026-12-30
-xn--clodflare-26b.com,domain,fraud,impersonation,imitates cloudflare.com (Tekushi check),2026-12-05,2026-12-30
-xn--gool-dxa1756b.com,domain,fraud,impersonation,imitates google.com (Tekushi check),2026-12-05,2026-12-30
-xn--nan-dma.com,domain,fraud,impersonation,imitates name.com (Tekushi check),2026-12-26,2026-12-30
-xn--ooge-i1a21h.com,domain,fraud,impersonation,imitates google.com (Tekushi check),2026-12-05,2026-12-30
-xn--oogl-yva9c.com,domain,fraud,impersonation,imitates google.com (Tekushi check),2026-12-05,2026-12-30
-xn--oogle-v1a.com,domain,fraud,impersonation,imitates google.com (Tekushi check),2026-12-05,2026-12-30
-xn--weaher-5kb.com,domain,fraud,impersonation,imitates weather.com (Tekushi check),2026-12-09,2026-12-30
+xn--disord-51a.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-09,2026-12-30
 xr-amazon.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-08,2026-12-30
 xrpallocates.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 xrpdesks.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-xshifen.com,domain,fraud,impersonation,imitates shifen.com (Tekushi check),2026-12-09,2026-12-30
 xsvrs.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 xx.guoguo.one,domain,hack,trojan,abuse.ch ThreatFox,2026-12-23,2026-12-30
 yad2kfd.cn,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 yamahamonteria.co,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 yamahamotocreditosguaviare.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-yandexw.com,domain,fraud,impersonation,imitates yandex.com (Tekushi check),2026-12-16,2026-12-30
 yangyubiji.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
 yaponskie-doramaland.ru,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-yaxin-sohu.com.cn,domain,fraud,impersonation,imitates sohu.com (Tekushi check),2026-12-23,2026-12-30
 yesmyoptuslnettt.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
 yetelegram.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-13,2026-12-30
-ygithub.com,domain,fraud,impersonation,imitates github.com (Tekushi check),2026-12-05,2026-12-30
 yonggangsteel.com,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30
-you8tube.com,domain,fraud,impersonation,imitates youtube.com (Tekushi check),2026-12-05,2026-12-30
 your-meds-store.com,domain,health hazard,,US FDA warning,2018-10-09,2026-12-30
 yourcanadianmeds.com,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 yourtramadol.com,domain,health hazard,,US FDA warning,2022-11-14,2026-12-30
@@ -1426,7 +1309,6 @@ zinselturat.app,domain,hack,credential harvesting,phishing page (Tekushi check),
 zithromax.me,domain,health hazard,,US FDA warning,2017-09-19,2026-12-30
 zixiutangforyourfigure.com,domain,health hazard,,US FDA health-fraud warning,2015-03-18,2026-12-30
 zservers.ru,domain,hack,,US OFAC sanctions,2026-12-07,2026-12-30
-ztiktok.com,domain,fraud,impersonation,imitates tiktok.com (Tekushi check),2026-12-06,2026-12-30
 zxtbeepollen.com,domain,health hazard,,US FDA health-fraud warning,2016-07-11,2026-12-30
 zxtbeepollenpills.com,domain,health hazard,,US FDA health-fraud warning,2016-03-29,2026-12-30
 zyxorvanix.de,domain,hack,credential harvesting,phishing page (Tekushi check),2026-12-26,2026-12-30

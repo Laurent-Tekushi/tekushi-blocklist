@@ -3,27 +3,24 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-30T09:20:13Z
-# Version: 202612300920
-# Entries: 1432
+# Last modified: 2026-12-30T10:30:45Z
+# Version: 202612301030
+# Entries: 1314
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
 http://0.guoguo.one/
 http://0755c.com/
-http://0office.com/
 http://120129812-1f0.courses/
 http://137658.com/
 http://137688.com/
 http://1canadianxpills.com/
 http://1trues.com/
 http://1vpns.net/
-http://2027naver.com/
 http://2139.ltd/
 http://24hreup.biz/
 http://24hreup.com/
 http://264108.xyz/
-http://2adobe.com/
 http://4eclient.com/
 http://4nrx.md/
 http://4rx-pharmacy.org/
@@ -37,7 +34,6 @@ http://8xbetpro.me/
 http://911healthshop.com/
 http://92lotterygame.net/
 http://9358394j3121.shop/
-http://95okx.com/
 http://a2zapk.dev/
 http://a6c.binance-web.com/
 http://abonnesclients-renouvellable.info/
@@ -58,7 +54,6 @@ http://ackermanfoster.com/
 http://adamssecret.com/
 http://add-tx2-kraken.com/
 http://addwbss.top/
-http://adeobe.com/
 http://adobe-sec.top/
 http://adobegivesthanks.com/
 http://advancedsupps.com/
@@ -75,8 +70,6 @@ http://airtel-ng.org/
 http://airtelgasl.com/
 http://airtelplay.space/
 http://akdemos.net/
-http://akibaba.com/
-http://albiaba.com/
 http://alegro.top/
 http://alfia.com/
 http://algoblaze.co/
@@ -96,9 +89,7 @@ http://allstateline.com/
 http://alpha-consulting.net/
 http://alphainvestmentllc.com/
 http://alpivesta.company/
-http://alquervino.digital/
 http://alternative-health-supplements.com/
-http://amazon-order-service.us/
 http://amazon-slots-au.com/
 http://amazon-v2.isha-dev.com/
 http://amazon-vipslots.com/
@@ -121,28 +112,22 @@ http://apexrecoveryconsulting.com.glovonetwork.com/
 http://api.zc3dw.xyz/
 http://apk.penpalapp.me/
 http://apka1.mewin.cc/
-http://apkquora.com/
 http://app.webtrader-ai.com/
 http://appbisabanco.com/
 http://appchatempresarial.com/
 http://appempresarial.com/
 http://appleid-icloudmac.com/
-http://apps-hele8-sohu.com.cn/
 http://appyessoptusnet.com/
 http://aprovado.men/
 http://arcadiagroup.vg/
-http://arcxiv.org/
 http://ardentadvisers.com/
-http://areadocliente-acesso.app/
 http://arktrix.app/
 http://armazembakery.com.br/
 http://army.com/
 http://armyenlist.com/
-http://arsiv.org/
 http://arsu.eu/
 http://artriking.us/
 http://asaas.com.mx/
-http://asdobe.com/
 http://asiapacificgroup.com/
 http://assetcapsules4u.com/
 http://assistance-ui.info/
@@ -156,7 +141,6 @@ http://atendimentoonline.casa/
 http://athenscapitalmanagement.com/
 http://atherenergyofficial.com/
 http://athexio.org/
-http://atiassian.com/
 http://atlanticdrugsonline.com/
 http://atlantiscp.com/
 http://atrightprice.com/
@@ -179,7 +163,6 @@ http://axeovix.digital/
 http://azulonboardsorteador.com.br/
 http://bachmanninc.ca/
 http://bafilerinix-pro.com/
-http://baiduk.com/
 http://bankofamericatreasury.info/
 http://baysideequitygroup.com/
 http://bbdbw.shop/
@@ -197,6 +180,7 @@ http://bestcanadiantabs.com/
 http://betasus-girin.icu/
 http://betasus2657.com/
 http://betasus472.com/
+http://betasus599.com/
 http://betby.io/
 http://beyondstandard.org/
 http://bhaginidevelopers.com/
@@ -212,7 +196,6 @@ http://blackjob.biz/
 http://blamedame.com/
 http://blankterrmall.com/
 http://bloodymaryshow.com/
-http://blpgspot.com/
 http://bluebirdschildcare.uk/
 http://bluefusions.com/
 http://bluepearlformen.com/
@@ -229,12 +212,10 @@ http://bonerk.bond/
 http://bonerw.bond/
 http://boost-iplex-fin.com/
 http://booter.sx/
-http://borziron-ai.com/
 http://botanical-be.com/
 http://bottlepill.com/
 http://bproductline.com/
 http://brad-artificial.com/
-http://brand-168-douyin.com.cn/
 http://breezeclient.org/
 http://brendaviumai.com/
 http://brinvestmentpro.digital/
@@ -280,7 +261,6 @@ http://canamericaglobal.com/
 http://capital-trade.eu/
 http://capitalacq.com/
 http://cartaoprimecred.com.br/
-http://cashmoney.pro/
 http://casino-revolut-sverige.com/
 http://casser.cfd/
 http://casser.fun/
@@ -294,8 +274,6 @@ http://catiaspataralegrandsemijoias.store/
 http://cautelivure-ai.org/
 http://cc-binance.hl.cn/
 http://cc-limited.com/
-http://ccheckpoint.com/
-http://ccpanel.net/
 http://ccsax.xyz/
 http://ccwealthltd.com/
 http://celestapro.com/
@@ -333,7 +311,6 @@ http://clienteatualizaempresa.info/
 http://clienteatualizaempresa.pro/
 http://clientesclara-pe.click/
 http://cloud-client.org/
-http://cloudflaer.com/
 http://clube.baby/
 http://clubpresenteprime.pro/
 http://cmasc.us/
@@ -354,7 +331,6 @@ http://corz-client.net/
 http://cosmenic.net/
 http://cosmo-korea.com/
 http://cosyvoiceai.com/
-http://coupanghot.app/
 http://coveredbridgegroup.us/
 http://cpa-advisory.com/
 http://cpanel.glovonetwork.com/
@@ -366,9 +342,7 @@ http://cryptosimple.app/
 http://crystalclient.org/
 http://crystalpvpclient.com/
 http://cs2-gift.com/
-http://csacquisition.com/
 http://curiumreborn.phantomstealer.st/
-http://cvimeo.com/
 http://d-pharmacy.com/
 http://daniwindsor.com/
 http://darwinacg.com/
@@ -381,20 +355,11 @@ http://dc-3766bb4e1616.vitolbusiness.com/
 http://dc-markets.com/
 http://de-gesundheitsdienlstt.com/
 http://deborabastosplastica.com.br/
-http://deepseekfb.com.cn/
-http://deepseeklc.com.cn/
-http://deepseekoi.com.cn/
-http://deepseektf.com.cn/
-http://deepseekwo.com.cn/
-http://deepseekym.com.cn/
-http://deer.ee/
 http://deer.is/
-http://deer.st/
 http://derma-solution.com/
 http://dervixline.com/
 http://deshbanglabd.tv/
 http://detoxtheweightaway.com/
-http://devex-roblox.com/
 http://dgructf.net/
 http://dhyeyparekh.in/
 http://diafana-valianzura.com/
@@ -403,13 +368,11 @@ http://digital-sending.com/
 http://digitalportalonline.com/
 http://dinersclub-vip.com/
 http://dis-us.org/
-http://discorcl.com/
 http://discountmeds.su/
 http://dmrconsultingllc.com/
 http://doft.us/
 http://dokumenten-zustellung.com/
 http://domaine-creditane.org/
-http://dookinq.com/
 http://doulia-boutique.store/
 http://doutorcolombo.com/
 http://doxycyclinecheap.com/
@@ -461,7 +424,6 @@ http://experienciaavonpowerspot.com.ar/
 http://extrapharma.com/
 http://extrapharmacy.ru/
 http://eyeglassesdepot.com/
-http://ezshopify.com/
 http://eztradefx.com/
 http://facebook-qiqi.com/
 http://facebookshops.best/
@@ -478,7 +440,6 @@ http://fastabortion.com/
 http://fastlineassetplc.com/
 http://fastweightlossgarcinia.com/
 http://faturaonline.app/
-http://fclaude.ai/
 http://fdsus.org/
 http://fed-us.org/
 http://fedexpressshipping.com/
@@ -504,7 +465,6 @@ http://finelypro.com/
 http://fininvestpopolare.org/
 http://fintradeadvisors.com/
 http://firelootshop.com/
-http://firmainstitucionalbccr.net/
 http://firmamentclient.com/
 http://firstamericangroup.net/
 http://firstavenue.com/
@@ -529,7 +489,6 @@ http://freefiremax.net.in/
 http://freepage.cc/
 http://freevaccinecovax.org/
 http://frenchyassociate.fr/
-http://friskposten.se/
 http://frostaltd.ru/
 http://frostcp.com/
 http://frutaplanta.com/
@@ -541,7 +500,6 @@ http://g3n3sis.pro/
 http://ga2fcapital.com/
 http://galabau-heidmuehlen.de/
 http://game2366.com/
-http://gamepas.com/
 http://gardnerfinancialmn.com/
 http://garenamenu.com.br/
 http://garretthopkins.com/
@@ -552,7 +510,6 @@ http://gdfytuyi.io/
 http://gearisle.com/
 http://gemfxpro.com/
 http://geminima.com/
-http://geminis-os.com/
 http://genericwellness.com/
 http://genesis.market/
 http://geniptv.com/
@@ -565,7 +522,6 @@ http://gey99.cc/
 http://gfcworldwide.com/
 http://ggm-wealth.com/
 http://ghasset.com/
-http://ghostgroup.org/
 http://ginsengkianpipil.com/
 http://giradreseguncel.com/
 http://girisbetasus.world/
@@ -592,22 +548,17 @@ http://golocalaruba.com/
 http://gomanfuel.com/
 http://gonepainfree.com/
 http://good-pills.com/
-http://goodlifeondemand.com/
 http://goodwinwilliam.com/
 http://google-host-server.com/
 http://google1308.com/
 http://google28.m4ntapaset.ink/
-http://google29.m4ntapaset.ink/
-http://google32.m4ntapaset.ink/
 http://googleepkay.com/
 http://googleeptay.com/
 http://googleepway.com/
 http://googleplaydown.com/
-http://goople.pl/
 http://gordontait.com/
 http://gorillahealing.com/
 http://gr8api.io/
-http://graceclover.com/
 http://granddex.io/
 http://gratc.org/
 http://greatmedz.com/
@@ -619,13 +570,11 @@ http://grovestion.company/
 http://growthnovavida.shop/
 http://growthpointlaw.com/
 http://guiadainformacao.blog/
-http://gulicloud.com/
 http://gutschein-heute.com/
 http://gxthienthan.vn/
 http://habilitachat.click/
 http://habilitachat.live/
 http://halessecurities.com/
-http://halsoposten.se/
 http://hammondglobal.com/
 http://handnatural.com/
 http://hanhai.work/
@@ -633,9 +582,7 @@ http://hardmenstore.com/
 http://hardsteelusa.com/
 http://harkinslawfirm.com/
 http://harvis.page/
-http://hautemondreve.digital/
 http://hbrtjc.cn/
-http://hcapthca.com/
 http://healthbridgescience.com/
 http://hexameds.com/
 http://hexforge.live/
@@ -645,12 +592,6 @@ http://hhbank.com.kh/
 http://hilfemyhermes.com/
 http://hirehacker.net/
 http://hitmaker.work/
-http://hklivewhatsapp.com/
-http://hkwhatsapplab.com/
-http://hkwhatsappmac.com/
-http://hkwhatsappscan.com/
-http://hkwhatsappshop.com/
-http://hkwhatsappvip.com/
 http://hmherbs.com/
 http://homeabortionrx.com/
 http://homepath.work/
@@ -667,7 +608,6 @@ http://ibspot.com/
 http://icc-us.org/
 http://id28822.beer/
 http://id2893422.shop/
-http://id4782531.shop/
 http://ie-us.org/
 http://iegerardoariasramirez.edu.co/
 http://iko-login.com/
@@ -681,7 +621,6 @@ http://indexcapitalmarket.com/
 http://inforos.ru/
 http://inhousepharmacy.vu/
 http://innovacionnatural.com/
-http://inpobi.com/
 http://instagram-services.com/
 http://instanthardrod.com/
 http://integratalent.pl/
@@ -731,7 +670,6 @@ http://kesslingkraftki.net/
 http://kinajkalaoze.forum/
 http://kiprime.org/
 http://kiras.site/
-http://kirnetlog.com/
 http://kodaimatsuda.com/
 http://koreafillerexperts.com/
 http://koreanfillers.com/
@@ -740,7 +678,6 @@ http://kronentradergptapp.org/
 http://krungsriv1.com/
 http://kryptonclient-cracked.com/
 http://ksyjzb.com/
-http://kuaishoujsb.cn/
 http://kubapharm.com/
 http://kulminaxer-ai.com/
 http://kuwkdd.com/
@@ -841,16 +778,13 @@ http://meritking-casino.top/
 http://meromachodrink.com/
 http://mfacebock.com.vn/
 http://mfacebooks.com.vn/
-http://michaelumzugsservice.com/
 http://microsoftupdateonline.com/
-http://midpointmeetup.com/
 http://min-tm.com/
 http://mivantrexa.com/
 http://mivuelo.app/
 http://ml.cloud/
 http://modalinference.com/
 http://mofanue.com/
-http://mokgoogle.com/
 http://momentosplus.com/
 http://monrenouvellement-assurances.com/
 http://monsterking.eu/
@@ -864,7 +798,6 @@ http://mparivahan-nxtgen.org/
 http://mparivahannextgenm.org/
 http://mparivahannxtgen-m.org/
 http://mparivahannxtgen-mm.net/
-http://mphouserome.com/
 http://msf.global/
 http://muakimcuongfreefire.com/
 http://multtradeinvestmentlimited.ltd/
@@ -872,7 +805,6 @@ http://my-investment.com/
 http://my-paramountedgeai.org/
 http://mykaiserhandelaiapp.net/
 http://mymooneyit.it/
-http://mynorthernshop.com/
 http://mystcore-client.com/
 http://mysteelwoody.com/
 http://myterrox.com/
@@ -899,7 +831,6 @@ http://nextgebmparivahan-m8.net/
 http://nextgenmparivahan.qpon/
 http://nextlevelagency.com/
 http://nezertronixpro-ar.live/
-http://nft-uni.com/
 http://nic.mparivahan.infoapp.live/
 http://nilopalopexilivovaro.digital/
 http://njsolicitors.com/
@@ -912,7 +843,6 @@ http://norvenvault.es/
 http://norxpharmstore24.com/
 http://notenoughupdate.net/
 http://nova-client.st/
-http://nowe-07-12-26.click/
 http://nprnop.com/
 http://ns1.az/
 http://nuesk3s.cn/
@@ -923,16 +853,11 @@ http://oauth-accounts-google.arbisoft.pk/
 http://oceanos.ru/
 http://odinclient.com/
 http://odinclient.st/
-http://ofartaa-944312.top/
 http://ofe.lol/
 http://oferta3932.shop/
 http://oferta89375.click/
-http://officenetgear.com/
 http://official-drugstore.com/
 http://ofifice36authsecuon.icu/
-http://okta.vip/
-http://okxapp35yfud4.org.cn/
-http://okxappm452.org.cn/
 http://onaexplora.com/
 http://ondo.web.id/
 http://onedrive-microsoft.1lets3.com/
@@ -964,7 +889,6 @@ http://painaz.com/
 http://palegranitepost.shop/
 http://palegrovelabs.xyz/
 http://pandmllc.com/
-http://panelytecho.com/
 http://panicirc.net/
 http://panthermeds.net/
 http://paramount-supplements.com/
@@ -1005,12 +929,8 @@ http://platinumgi.com/
 http://playhitclub.art/
 http://pleasureproductsusa.com/
 http://pledgesexplorationsanalyses.info/
-http://plinkedin.com/
 http://plutuspe.com/
-http://popeyetools.to/
 http://portal-arcelor.com/
-http://portal-mgsoft-sohu.com.cn/
-http://portal-wanmei-sohu.cn/
 http://portaldebrindes.com/
 http://portaldesenrola.org/
 http://porterandrose.com/
@@ -1019,7 +939,6 @@ http://pottencialseguradora.online/
 http://powellfinancials.com/
 http://powerherb.top/
 http://powerkhanusa.com/
-http://prada188rtp.yachts/
 http://premiosonline.click/
 http://premiumlightsupplier.com/
 http://presenteprime.info/
@@ -1045,16 +964,12 @@ http://pulsenova.cc/
 http://pulsocastellano365.com/
 http://pureedgenutrition.com/
 http://qalwa.com/
-http://qandi.net/
 http://qatalystpartnerslp.com/
 http://qdhqsd.com/
-http://qiangzhuangniuniu-sohu.com.cn/
 http://qrgonline.com/
 http://qualitydrugstorenow24.com/
 http://quantenki.net/
 http://quartz-opal.com/
-http://qwebex.com/
-http://qyqiuyouhui-xiaomi.com.cn/
 http://radioszhahrvand.com/
 http://radium-client.net/
 http://rakpaolaiker.forum/
@@ -1081,13 +996,11 @@ http://revenue.com/
 http://rewards-xrp.app/
 http://rexdaddybusiness.com/
 http://rfdrugstore.com/
-http://riderome.com/
 http://rizzmonkey.xyz/
 http://robinsoncapitalpartners.com/
 http://roblox.com.gr/
 http://roblox.com.ss/
 http://robrunexp.pro/
-http://roidsforce.com/
 http://roidsmall.net/
 http://rokned.xyz/
 http://rolex878jj.com/
@@ -1102,8 +1015,6 @@ http://rx2go.com/
 http://rxcarrier.com/
 http://rxdownunder.com/
 http://rxgolden.com/
-http://rxgoodusa.com/
-http://rxiv.org/
 http://rxmedscanada.com/
 http://safasdws.top/
 http://safeabortionpillrx.com/
@@ -1120,7 +1031,6 @@ http://scan-ki.com/
 http://scdy999.com/
 http://scesi.com/
 http://schwinnng.com/
-http://sciencedirrect.com/
 http://scilabsnutrition.com/
 http://score-hd.com/
 http://sdjianrong.com/
@@ -1148,8 +1058,6 @@ http://shareite.com/
 http://shibao999.com/
 http://shopaax.com/
 http://shopaeryon.com/
-http://shopifw.shop/
-http://shopivy.com/
 http://shoppers-plaza.com/
 http://shopsexology.com/
 http://shslpskl.top/
@@ -1196,12 +1104,9 @@ http://spotifypremiummodapk.pro.in/
 http://spotifypremiumz.net/
 http://sprucewillow17.com/
 http://spuhler-capital.org/
-http://ssciencedirect.com/
 http://ssnn.work/
 http://stake-06-maxalt.co/
-http://stakefjordki.net/
 http://stc-spb.ru/
-http://steamcommunityq.com/
 http://stellantisfince.com/
 http://sterkkapiteld.shop/
 http://stiffdays.com/
@@ -1209,7 +1114,6 @@ http://stockates.com/
 http://stockharbour.com/
 http://store-rx.com/
 http://strikecommodities.com/
-http://substack.community/
 http://sugarmds.com/
 http://suporte-online.click/
 http://supplementstation.in/
@@ -1237,7 +1141,6 @@ http://teams-google.com/
 http://teaqwa.homes/
 http://teaqwf.homes/
 http://teaqwg.homes/
-http://teiegrarn.org/
 http://tejocotemexican.com/
 http://telegram-desktop.com/
 http://telegramm1.com/
@@ -1249,7 +1152,6 @@ http://thecareerwallet.com/
 http://themexicanpharmacyonline.com/
 http://thesafepills.org/
 http://thirstyrun.com/
-http://tiktokn.com/
 http://tlc-law.com/
 http://tokotaf.online/
 http://topdrugstore24.com/
@@ -1319,7 +1221,6 @@ http://velezcuero.store/
 http://ventade2comidarapida.com/
 http://ventasff.com/
 http://ventio.vu/
-http://verificationdat.com/
 http://vertex-42.top/
 http://vertexltd.cc/
 http://viabcpweb.com/
@@ -1327,7 +1228,6 @@ http://vietnamus.store/
 http://villasuae.ae/
 http://vinted-order453.com/
 http://vipproxyserverff.com.in/
-http://vloudflare.com/
 http://voahax.com/
 http://voltcandy.com/
 http://voltcandyonline.com/
@@ -1342,7 +1242,6 @@ http://web5.outlook1.cc/
 http://webgenericpharmacyonline24.com/
 http://webmail.glovonetwork.com/
 http://webmail.icloud-find.us/
-http://webs-laba360-sohu.com.cn/
 http://webtrader-ai.com/
 http://weightcrunchshop.com/
 http://wellerectile.com/
@@ -1354,7 +1253,6 @@ http://wexfordadvisory-ltd.com/
 http://whatsappbusiness.hk/
 http://whatsappgroup.cc/
 http://whettonlaw.com/
-http://wibadoo.com/
 http://winnersvoyagetours.com/
 http://winseterra.com/
 http://wirtunorlso.de/
@@ -1363,9 +1261,7 @@ http://world-rx.com/
 http://worldspace.icu/
 http://worldwidedrugplan.com/
 http://wsshi.com/
-http://wstripe.com/
 http://wt1shop.net/
-http://wthebodyshop.com/
 http://wvvvinternacional.online/
 http://www-google-app.com/
 http://www-telegram-cnzh.com.cn/
@@ -1373,33 +1269,20 @@ http://www.bmsmigration.com/
 http://www.velkacenamohelnice.cz/
 http://wywgcy.com/
 http://xceleratedweightloss.com/
-http://xclaude.ai/
-http://xloudflare.com/
-http://xn--clodflare-26b.com/
-http://xn--gool-dxa1756b.com/
-http://xn--nan-dma.com/
-http://xn--ooge-i1a21h.com/
-http://xn--oogl-yva9c.com/
-http://xn--oogle-v1a.com/
-http://xn--weaher-5kb.com/
+http://xn--disord-51a.com/
 http://xr-amazon.com/
 http://xrpallocates.com/
 http://xrpdesks.com/
-http://xshifen.com/
 http://xsvrs.com/
 http://xx.guoguo.one/
 http://yad2kfd.cn/
 http://yamahamonteria.co/
 http://yamahamotocreditosguaviare.com/
-http://yandexw.com/
 http://yangyubiji.com/
 http://yaponskie-doramaland.ru/
-http://yaxin-sohu.com.cn/
 http://yesmyoptuslnettt.com/
 http://yetelegram.com/
-http://ygithub.com/
 http://yonggangsteel.com/
-http://you8tube.com/
 http://your-meds-store.com/
 http://yourcanadianmeds.com/
 http://yourtramadol.com/
@@ -1415,7 +1298,6 @@ http://zinselturat.app/
 http://zithromax.me/
 http://zixiutangforyourfigure.com/
 http://zservers.ru/
-http://ztiktok.com/
 http://zxtbeepollen.com/
 http://zxtbeepollenpills.com/
 http://zyxorvanix.de/
