@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 ! License: https://creativecommons.org/licenses/by/4.0/
 ! Expires: 1 day
-! Last modified: 2026-12-30T12:43:23Z
-! Version: 202612301243
-! Entries: 1411
+! Last modified: 2026-12-31T10:30:37Z
+! Version: 202612311030
+! Entries: 1401
 ! False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 ! Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 !
@@ -23,13 +23,11 @@
 ||2139.ltd^
 ||24hreup.biz^
 ||24hreup.com^
-||264108.xyz^
 ||2adobe.com^
 ||4eclient.com^
 ||4nrx.md^
 ||4rx-pharmacy.org^
 ||5157444.com^
-||5yr4my.cyou^
 ||6x-rolex.com^
 ||77canada.com^
 ||77canadapharmacy.com^
@@ -156,7 +154,6 @@
 ||aster-capitex.org^
 ||atendeclienteempresa.click^
 ||atender-ajuda-prev.com^
-||atendimentoagora.org^
 ||atendimentoonline.casa^
 ||athenscapitalmanagement.com^
 ||atherenergyofficial.com^
@@ -404,7 +401,6 @@
 ||deepseekym.com.cn^
 ||deer.is^
 ||derma-solution.com^
-||dervixline.com^
 ||deshbanglabd.tv^
 ||detoxtheweightaway.com^
 ||devex-roblox.com^
@@ -506,7 +502,6 @@
 ||ffsfsf.sbs^
 ||fiams.com^
 ||fidarivoflex.com^
-||filleroutlet.com^
 ||fin-solve.com^
 ||fin-tradix.com^
 ||financeregulationbureau.us^
@@ -624,7 +619,6 @@
 ||greyspharmacy.com^
 ||grovestion.company^
 ||growthnovavida.shop^
-||growthpointlaw.com^
 ||guiadainformacao.blog^
 ||gulicloud.com^
 ||gutschein-heute.com^
@@ -662,6 +656,7 @@
 ||homepath.work^
 ||honeypack.com^
 ||honeyworldusa.com^
+||horizoncapitalstrust.org^
 ||hotdetoxllc.com^
 ||hotpharmacy.net^
 ||https-bclub.tk^
@@ -693,7 +688,6 @@
 ||intelilawllp.com^
 ||internationalpharm.net^
 ||internetpharmacydir.com^
-||invmove.com^
 ||iotra.org^
 ||ipko-biznos.com^
 ||ipstressor.com^
@@ -796,7 +790,6 @@
 ||lpad.dev^
 ||lucel-patriance.org^
 ||luminahydrogenwater.com^
-||luminexclient.net^
 ||lunapike.com^
 ||m-parivahannxtgen.org^
 ||m365-uni-jena.de^
@@ -903,6 +896,7 @@
 ||nextgenmparivahan.qpon^
 ||nextlevelagency.com^
 ||nezertronixpro-ar.live^
+||nft-uni.com^
 ||nic.mparivahan.infoapp.live^
 ||nilopalopexilivovaro.digital^
 ||njsolicitors.com^
@@ -1088,6 +1082,7 @@
 ||rizzmonkey.xyz^
 ||robinsoncapitalpartners.com^
 ||roblox.com.gr^
+||roblox.com.ss^
 ||robrunexp.pro^
 ||roidsmall.net^
 ||rokned.xyz^
@@ -1143,7 +1138,6 @@
 ||setoriyalarum.live^
 ||setrak.com.tr^
 ||sevensquare.ma^
-||sharecloud.my^
 ||shareite.com^
 ||shibao999.com^
 ||shopaax.com^
@@ -1157,7 +1151,6 @@
 ||signdocs.icu^
 ||signin.google-k12-alert.com^
 ||silverbergassociates.com^
-||simplyviagra.com^
 ||sinbad.io^
 ||singularitydotcom.online^
 ||sitegiris10.pro^
@@ -1202,8 +1195,6 @@
 ||steamcommunityq.com^
 ||stearncornmunity.com^
 ||stellantisfince.com^
-||sterkkapiteld.shop^
-||stiffdays.com^
 ||stockates.com^
 ||stockharbour.com^
 ||store-rx.com^
@@ -1308,14 +1299,12 @@
 ||uwidata.com^
 ||v8fvmxa.shop^
 ||valerameladzekkq.shop^
-||validadordepagos.com^
 ||validandoapp.digital^
 ||validaroperadornet.com^
 ||valleedor.info^
 ||vallegrandenature-cefalu.site^
 ||vantageft.com^
 ||velezcuero.store^
-||ventade2comidarapida.com^
 ||ventasff.com^
 ||ventio.vu^
 ||vertex-42.top^
@@ -1370,6 +1359,7 @@
 ||www-telegram-cnzh.com.cn^
 ||www.bmsmigration.com^
 ||www.velkacenamohelnice.cz^
+||wywgcy.com^
 ||xceleratedweightloss.com^
 ||xclaude.ai^
 ||xloudflare.com^

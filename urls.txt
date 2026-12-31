@@ -3,9 +3,9 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-30T12:43:23Z
-# Version: 202612301243
-# Entries: 1440
+# Last modified: 2026-12-31T10:30:37Z
+# Version: 202612311030
+# Entries: 1430
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
@@ -22,13 +22,11 @@ http://2027naver.com/
 http://2139.ltd/
 http://24hreup.biz/
 http://24hreup.com/
-http://264108.xyz/
 http://2adobe.com/
 http://4eclient.com/
 http://4nrx.md/
 http://4rx-pharmacy.org/
 http://5157444.com/
-http://5yr4my.cyou/
 http://6x-rolex.com/
 http://77canada.com/
 http://77canadapharmacy.com/
@@ -155,7 +153,6 @@ http://associatedprimecapital.com/
 http://aster-capitex.org/
 http://atendeclienteempresa.click/
 http://atender-ajuda-prev.com/
-http://atendimentoagora.org/
 http://atendimentoonline.casa/
 http://athenscapitalmanagement.com/
 http://atherenergyofficial.com/
@@ -403,7 +400,6 @@ http://deepseekwo.com.cn/
 http://deepseekym.com.cn/
 http://deer.is/
 http://derma-solution.com/
-http://dervixline.com/
 http://deshbanglabd.tv/
 http://detoxtheweightaway.com/
 http://devex-roblox.com/
@@ -506,7 +502,6 @@ http://ffproxyserver.co.in/
 http://ffsfsf.sbs/
 http://fiams.com/
 http://fidarivoflex.com/
-http://filleroutlet.com/
 http://fin-solve.com/
 http://fin-tradix.com/
 http://financeregulationbureau.us/
@@ -624,7 +619,6 @@ http://greenwoodcapitaladvisors.com/
 http://greyspharmacy.com/
 http://grovestion.company/
 http://growthnovavida.shop/
-http://growthpointlaw.com/
 http://guiadainformacao.blog/
 http://gulicloud.com/
 http://gutschein-heute.com/
@@ -662,6 +656,7 @@ http://homeabortionrx.com/
 http://homepath.work/
 http://honeypack.com/
 http://honeyworldusa.com/
+http://horizoncapitalstrust.org/
 http://hotdetoxllc.com/
 http://hotpharmacy.net/
 http://https-bclub.tk/
@@ -693,7 +688,6 @@ http://integritytech.com.cn/
 http://intelilawllp.com/
 http://internationalpharm.net/
 http://internetpharmacydir.com/
-http://invmove.com/
 http://iotra.org/
 http://ipko-biznos.com/
 http://ipstressor.com/
@@ -796,7 +790,6 @@ http://lovionusa.com/
 http://lpad.dev/
 http://lucel-patriance.org/
 http://luminahydrogenwater.com/
-http://luminexclient.net/
 http://lunapike.com/
 http://m-parivahannxtgen.org/
 http://m365-uni-jena.de/
@@ -903,6 +896,7 @@ http://nextgebmparivahan-m8.net/
 http://nextgenmparivahan.qpon/
 http://nextlevelagency.com/
 http://nezertronixpro-ar.live/
+http://nft-uni.com/
 http://nic.mparivahan.infoapp.live/
 http://nilopalopexilivovaro.digital/
 http://njsolicitors.com/
@@ -1088,6 +1082,7 @@ http://riderome.com/
 http://rizzmonkey.xyz/
 http://robinsoncapitalpartners.com/
 http://roblox.com.gr/
+http://roblox.com.ss/
 http://robrunexp.pro/
 http://roidsmall.net/
 http://rokned.xyz/
@@ -1143,7 +1138,6 @@ http://servizioclienti.live/
 http://setoriyalarum.live/
 http://setrak.com.tr/
 http://sevensquare.ma/
-http://sharecloud.my/
 http://shareite.com/
 http://shibao999.com/
 http://shopaax.com/
@@ -1157,7 +1151,6 @@ http://shumaoai.com/
 http://signdocs.icu/
 http://signin.google-k12-alert.com/
 http://silverbergassociates.com/
-http://simplyviagra.com/
 http://sinbad.io/
 http://singularitydotcom.online/
 http://sitegiris10.pro/
@@ -1202,8 +1195,6 @@ http://stc-spb.ru/
 http://steamcommunityq.com/
 http://stearncornmunity.com/
 http://stellantisfince.com/
-http://sterkkapiteld.shop/
-http://stiffdays.com/
 http://stockates.com/
 http://stockharbour.com/
 http://store-rx.com/
@@ -1308,14 +1299,12 @@ http://uswus.top/
 http://uwidata.com/
 http://v8fvmxa.shop/
 http://valerameladzekkq.shop/
-http://validadordepagos.com/
 http://validandoapp.digital/
 http://validaroperadornet.com/
 http://valleedor.info/
 http://vallegrandenature-cefalu.site/
 http://vantageft.com/
 http://velezcuero.store/
-http://ventade2comidarapida.com/
 http://ventasff.com/
 http://ventio.vu/
 http://vertex-42.top/
@@ -1370,6 +1359,7 @@ http://www-google-app.com/
 http://www-telegram-cnzh.com.cn/
 http://www.bmsmigration.com/
 http://www.velkacenamohelnice.cz/
+http://wywgcy.com/
 http://xceleratedweightloss.com/
 http://xclaude.ai/
 http://xloudflare.com/

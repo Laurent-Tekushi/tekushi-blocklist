@@ -3,9 +3,9 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-30T12:43:23Z
-# Version: 202612301243
-# Entries: 1411
+# Last modified: 2026-12-31T10:30:37Z
+# Version: 202612311030
+# Entries: 1401
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
@@ -22,13 +22,11 @@
 0.0.0.0 2139.ltd
 0.0.0.0 24hreup.biz
 0.0.0.0 24hreup.com
-0.0.0.0 264108.xyz
 0.0.0.0 2adobe.com
 0.0.0.0 4eclient.com
 0.0.0.0 4nrx.md
 0.0.0.0 4rx-pharmacy.org
 0.0.0.0 5157444.com
-0.0.0.0 5yr4my.cyou
 0.0.0.0 6x-rolex.com
 0.0.0.0 77canada.com
 0.0.0.0 77canadapharmacy.com
@@ -155,7 +153,6 @@
 0.0.0.0 aster-capitex.org
 0.0.0.0 atendeclienteempresa.click
 0.0.0.0 atender-ajuda-prev.com
-0.0.0.0 atendimentoagora.org
 0.0.0.0 atendimentoonline.casa
 0.0.0.0 athenscapitalmanagement.com
 0.0.0.0 atherenergyofficial.com
@@ -403,7 +400,6 @@
 0.0.0.0 deepseekym.com.cn
 0.0.0.0 deer.is
 0.0.0.0 derma-solution.com
-0.0.0.0 dervixline.com
 0.0.0.0 deshbanglabd.tv
 0.0.0.0 detoxtheweightaway.com
 0.0.0.0 devex-roblox.com
@@ -505,7 +501,6 @@
 0.0.0.0 ffsfsf.sbs
 0.0.0.0 fiams.com
 0.0.0.0 fidarivoflex.com
-0.0.0.0 filleroutlet.com
 0.0.0.0 fin-solve.com
 0.0.0.0 fin-tradix.com
 0.0.0.0 financeregulationbureau.us
@@ -623,7 +618,6 @@
 0.0.0.0 greyspharmacy.com
 0.0.0.0 grovestion.company
 0.0.0.0 growthnovavida.shop
-0.0.0.0 growthpointlaw.com
 0.0.0.0 guiadainformacao.blog
 0.0.0.0 gulicloud.com
 0.0.0.0 gutschein-heute.com
@@ -661,6 +655,7 @@
 0.0.0.0 homepath.work
 0.0.0.0 honeypack.com
 0.0.0.0 honeyworldusa.com
+0.0.0.0 horizoncapitalstrust.org
 0.0.0.0 hotdetoxllc.com
 0.0.0.0 hotpharmacy.net
 0.0.0.0 https-bclub.tk
@@ -692,7 +687,6 @@
 0.0.0.0 intelilawllp.com
 0.0.0.0 internationalpharm.net
 0.0.0.0 internetpharmacydir.com
-0.0.0.0 invmove.com
 0.0.0.0 iotra.org
 0.0.0.0 ipko-biznos.com
 0.0.0.0 ipstressor.com
@@ -795,7 +789,6 @@
 0.0.0.0 lpad.dev
 0.0.0.0 lucel-patriance.org
 0.0.0.0 luminahydrogenwater.com
-0.0.0.0 luminexclient.net
 0.0.0.0 lunapike.com
 0.0.0.0 m-parivahannxtgen.org
 0.0.0.0 m365-uni-jena.de
@@ -902,6 +895,7 @@
 0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nezertronixpro-ar.live
+0.0.0.0 nft-uni.com
 0.0.0.0 nic.mparivahan.infoapp.live
 0.0.0.0 nilopalopexilivovaro.digital
 0.0.0.0 njsolicitors.com
@@ -1087,6 +1081,7 @@
 0.0.0.0 rizzmonkey.xyz
 0.0.0.0 robinsoncapitalpartners.com
 0.0.0.0 roblox.com.gr
+0.0.0.0 roblox.com.ss
 0.0.0.0 robrunexp.pro
 0.0.0.0 roidsmall.net
 0.0.0.0 rokned.xyz
@@ -1142,7 +1137,6 @@
 0.0.0.0 setoriyalarum.live
 0.0.0.0 setrak.com.tr
 0.0.0.0 sevensquare.ma
-0.0.0.0 sharecloud.my
 0.0.0.0 shareite.com
 0.0.0.0 shibao999.com
 0.0.0.0 shopaax.com
@@ -1156,7 +1150,6 @@
 0.0.0.0 signdocs.icu
 0.0.0.0 signin.google-k12-alert.com
 0.0.0.0 silverbergassociates.com
-0.0.0.0 simplyviagra.com
 0.0.0.0 sinbad.io
 0.0.0.0 singularitydotcom.online
 0.0.0.0 sitegiris10.pro
@@ -1201,8 +1194,6 @@
 0.0.0.0 steamcommunityq.com
 0.0.0.0 stearncornmunity.com
 0.0.0.0 stellantisfince.com
-0.0.0.0 sterkkapiteld.shop
-0.0.0.0 stiffdays.com
 0.0.0.0 stockates.com
 0.0.0.0 stockharbour.com
 0.0.0.0 store-rx.com
@@ -1307,14 +1298,12 @@
 0.0.0.0 uwidata.com
 0.0.0.0 v8fvmxa.shop
 0.0.0.0 valerameladzekkq.shop
-0.0.0.0 validadordepagos.com
 0.0.0.0 validandoapp.digital
 0.0.0.0 validaroperadornet.com
 0.0.0.0 valleedor.info
 0.0.0.0 vallegrandenature-cefalu.site
 0.0.0.0 vantageft.com
 0.0.0.0 velezcuero.store
-0.0.0.0 ventade2comidarapida.com
 0.0.0.0 ventasff.com
 0.0.0.0 ventio.vu
 0.0.0.0 vertex-42.top
@@ -1369,6 +1358,7 @@
 0.0.0.0 www-telegram-cnzh.com.cn
 0.0.0.0 www.bmsmigration.com
 0.0.0.0 www.velkacenamohelnice.cz
+0.0.0.0 wywgcy.com
 0.0.0.0 xceleratedweightloss.com
 0.0.0.0 xclaude.ai
 0.0.0.0 xloudflare.com
