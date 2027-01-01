@@ -3,15 +3,14 @@
 # Homepage: https://github.com/Laurent-Tekushi/tekushi-blocklist
 # License: https://creativecommons.org/licenses/by/4.0/
 # Expires: 1 day
-# Last modified: 2026-12-31T10:30:37Z
-# Version: 202612311030
-# Entries: 1401
+# Last modified: 2027-01-01T10:30:37Z
+# Version: 202701011030
+# Entries: 1405
 # False positive? Ask for a review: https://www.tekushi.com/review or open an issue at https://github.com/Laurent-Tekushi/tekushi-blocklist/issues
 # Credit: Tekushi, https://www.tekushi.com/blocklist (CC BY 4.0)
 #
 0.guoguo.one
 0755c.com
-0office.com
 120129812-1f0.courses
 137658.com
 137688.com
@@ -89,10 +88,14 @@ allegro-netflixdualsub-facebookddhl.ph
 allegro.9825x212v1.top
 allegro.perfamoria1847.world
 allegroapl.shop
+allegrolokainie.order3194.shop
+allegrolokainie.order38131.shop
+allegrolokalne.order38131.shop
 allegrolokalnie.9825x212v1.top
+allegrolokalnie.order3194.shop
+allegrolokalnie.order38131.shop
 allegrolokalnie.pl-oferta-zakupteraz56125.shop
 allegrovip.net
-allketaminehcl.com
 allstateline.com
 alpha-consulting.net
 alphainvestmentllc.com
@@ -130,6 +133,7 @@ appbisabanco.com
 appchatempresarial.com
 appempresarial.com
 appleid-icloudmac.com
+appleid.icloudhelp.com
 apps-hele8-sohu.com.cn
 appyessoptusnet.com
 aprovado.men
@@ -219,7 +223,6 @@ bluebirdschildcare.uk
 bluefusions.com
 bluepearlformen.com
 blueridgefinancialgroup.com
-blxparty.com
 bnlitalia.app
 bnyfflike.xyz
 bolsadevaloresai.com
@@ -253,7 +256,6 @@ buyamoxicillinnorx.com
 buyantibiotics24h.com
 buyazithromycinnorx.com
 buyciprofloxacinnorx.com
-buycodeine.us
 buydrugsorderonline24.com
 buyingantibioticsonline.ru
 buymetronidazolenorx.com
@@ -378,7 +380,6 @@ crystalpvpclient.com
 cs2-gift.com
 curiumreborn.phantomstealer.st
 cvimeo.com
-d-pharmacy.com
 dairyqueenusa.com
 daniwindsor.com
 darwinacg.com
@@ -425,12 +426,12 @@ dpcapitalgroup.com
 dr.binance-web.com
 drakexstake.com
 dreambodyweightloss.com
-dreambrookhaven.digital
 drisneycdn.com
 drugs-rx-pharmacy.com
 drugsboat.com
 drugsforhealth.org
 dudabeautyecom.com
+dvc-capnhatllttpp.top
 eaglepasses.app
 easternmetalsecurities.com
 eastfinancialgroup.net
@@ -455,7 +456,6 @@ enexchanger.com
 equinoxresidencesadgm.com
 escala-fneto.com.br
 eshoponlineusa.com
-estaderma.com
 esteticapaolapineda.com
 eublackdeals.org
 europa-capital.com
@@ -506,6 +506,7 @@ fin-tradix.com
 financeregulationbureau.us
 fincolawct.com
 fincordasset.com
+findiphone-icloud.com
 finelypro.com
 fininvestpopolare.org
 fintradeadvisors.com
@@ -583,7 +584,6 @@ globalpharmacyplus.com
 globalpharmacyrx.com
 globaltradexplus.com
 glowface.store
-glownestbeauty.com
 gnmart.com
 goaexplocation.com
 goglecn.com
@@ -618,6 +618,7 @@ greenwoodcapitaladvisors.com
 greyspharmacy.com
 grovestion.company
 growthnovavida.shop
+growthpointlaw.com
 guiadainformacao.blog
 gulicloud.com
 gutschein-heute.com
@@ -638,7 +639,6 @@ hcapthca.com
 healthbridgescience.com
 hexameds.com
 hexforge.live
-heyuanchuang.com
 hh-homebase.de
 hhbank.com.kh
 hilfemyhermes.com
@@ -755,8 +755,8 @@ lesstrx.com
 liberacaoempresa.digital
 liberacaoempresa.pro
 libidoshops.com
+libreoffice-pro-2026.com
 lido-fi.one
-lilcosil.cc
 lintcapitals.com
 lionmeds.com
 lipoblueadvance.com
@@ -808,7 +808,6 @@ maxis-d.shop
 maxis-u.shop
 maxwellconsultancy.com
 maxwellmag.com
-maypharm.net
 mbank-app.click
 mcmillanconsult.com
 mcneillassociates.com
@@ -818,6 +817,7 @@ med-store.net
 medcareonline.net
 medcentercanada.com
 medformula.com
+medi-pk.com
 medicationsoverthecounter.com
 medicinesmexico.com
 medicinesmexicorx.com
@@ -827,7 +827,6 @@ medovernight.com
 medshopinc.com
 medsnoprescriptiononline.com
 mega-truck-servis.kz
-mehrungat-de.live
 melhorcliente.click
 melhorcliente.pro
 meltriona.org
@@ -842,7 +841,6 @@ microsoftupdateonline.com
 midpointmeetup.com
 min-tm.com
 mivantrexa.com
-mivuelo.app
 ml.cloud
 mlinktr.ee
 modalinference.com
@@ -856,8 +854,10 @@ moon-x.io
 moonshotvote.cfd
 mordernatx.com
 mparivahan-challanlink.org
+mparivahan-nextgen-m.org
 mparivahan-nextgen.org
 mparivahan-nxtgen.org
+mparivahannextgen-m.org
 mparivahannextgenm.org
 mparivahannxtgen-m.org
 mparivahannxtgen-mm.net
@@ -899,6 +899,7 @@ nft-uni.com
 nic.mparivahan.infoapp.live
 nilopalopexilivovaro.digital
 njsolicitors.com
+nmparivahan-nxtgen.org
 noammaddons.org
 nopregnancy.net
 noprescription-online-pharmacy24.com
@@ -947,7 +948,6 @@ opalooman.com
 openlinktoyou.com
 opsecmod.st
 opticsfast.com
-opzero.ru
 oq-platform.com
 orientag.com
 orientethanol.com
@@ -968,6 +968,7 @@ paris-majeste.com
 pasaportes-sregobmex.net
 paseanual-volaris.com.mx
 pashagaming1763.cam
+paypalbusterguanwangrukou.com.cn
 payrecaudoscenter.com
 perfamoria1847.world
 perthfloodrestoration.com.au
@@ -1021,12 +1022,10 @@ presenteprime.info
 presenteprime.live
 presenteprime.pro
 presenteprimelive.pro
-prestamosalinstante.site
 prestigeclient.net
 priemuskred.de
 primalherbs.com
 primegroupofcompanies.com
-primevoltixengine.digital
 primskred.de
 princebank.com.kh
 princeholdinggroup.com
@@ -1051,6 +1050,7 @@ quantenki.net
 quartz-opal.com
 qwebex.com
 qyqiuyouhui-xiaomi.com.cn
+r1.buberkuber.com
 radioszhahrvand.com
 radium-client.net
 rakpaolaiker.forum
@@ -1089,7 +1089,6 @@ rolex878jj.com
 rosettagaming.com
 royalpharmacy.net
 royalprimedelivery.com
-royalstresser.com
 rsbta.com
 rsc-global.com
 rsvproperileslecmuvailprp.com
@@ -1120,6 +1119,8 @@ score-hd.com
 sdjianrong.com
 secondeyehost.com
 secondeyesolution.com
+secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
+secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 securetdonline.com
 securitiesafrica.com
 segsocial-portugal.com
@@ -1137,6 +1138,7 @@ servizioclienti.live
 setoriyalarum.live
 setrak.com.tr
 sevensquare.ma
+sharecloud.my
 shareite.com
 shibao999.com
 shopaax.com
@@ -1150,6 +1152,7 @@ shumaoai.com
 signdocs.icu
 signin.google-k12-alert.com
 silverbergassociates.com
+simplyviagra.com
 sinbad.io
 singularitydotcom.online
 sitegiris10.pro
@@ -1157,10 +1160,10 @@ sklsklpss.top
 skyblock-extras.org
 skyblockextras.org
 skyblockoverhaul.org
+skyblockprofileviewer.com
 skyhanni.me
 skyhanni.st
 skyhanniskyblock.com
-skyoceanmod.com
 skypharmacyreview.com
 skytradeglobalinvestments.com
 slide-aloxi-ark.pro
@@ -1174,8 +1177,6 @@ smithma.com
 softwaresprotect.com
 soikin.com
 solara-financelimited.com
-solara-ia.pro
-solidavalimanza.shop
 solidolucravita.digital
 solovital.com
 sorcerz.com
@@ -1184,16 +1185,15 @@ spcx11g.com
 spo3878792.casa
 sportspromotion.mx
 spotifypremiummodapk.pro.in
-spotifypremiumz.net
 sprucewillow17.com
 spuhler-capital.org
 ssciencedirect.com
 ssnn.work
 stake-06-maxalt.co
 stc-spb.ru
-steamcommunityq.com
 stearncornmunity.com
 stellantisfince.com
+stiffdays.com
 stockates.com
 stockharbour.com
 store-rx.com
@@ -1211,7 +1211,6 @@ sureapi.ng
 sustainformula.com
 swasass.top
 swispass.me
-swissdexprofits.com
 switzeducation.com
 swoopventures.com
 swswss.shop
@@ -1224,7 +1223,6 @@ taxationconsultants.com
 taxstrategiesltd.com
 team-ck.cc
 teams-google.com
-teaqwa.homes
 teaqwf.homes
 teaqwg.homes
 teiegrarn.org
@@ -1232,6 +1230,7 @@ tejocotemexican.com
 telegram-desktop.com
 telegramm1.com
 telegramtool.com
+tendancevision.ma
 tendencia.club
 terra-sersaoficial.com
 tetawin.com
@@ -1254,11 +1253,11 @@ traderswealthhub.com
 traderyt.com
 tradesen.com
 tramadolprice.com
-tramaprofitex.pro
 tramontina.com.pk
 tranpharma.com
 transfersecurities.com
 transportelitoral.com.br
+trek-pearl.com
 trevalionfpctrade.com
 trident-ts.com
 trillery-doramaland.ru
@@ -1282,7 +1281,6 @@ unicefeverychild.com
 unicefinternship.com
 unijet.ru
 unitedpharmacies.md
-unitedworldint.com
 unlterra-gmbh.de
 usaless.com
 usapeptide.com
@@ -1295,9 +1293,9 @@ uslcb.org
 usroyalhoney.com
 usuariomaster.live
 uswus.top
-uwidata.com
 v8fvmxa.shop
 valerameladzekkq.shop
+validadordepagos.com
 validandoapp.digital
 validaroperadornet.com
 valleedor.info
@@ -1353,12 +1351,14 @@ wsshi.com
 wstripe.com
 wt1shop.net
 wthebodyshop.com
-wvvvinternacional.online
 www-google-app.com
 www-telegram-cnzh.com.cn
+www.akcamur.ru
 www.bmsmigration.com
+www.jenniferawesome.hansstrock.com
+www.kotatsublog.net
+www.tendancevision.ma
 www.velkacenamohelnice.cz
-wywgcy.com
 xceleratedweightloss.com
 xclaude.ai
 xloudflare.com
@@ -1367,10 +1367,12 @@ xn--disord-51a.com
 xn--goog-31a2736b.com
 xn--gool-dxa1756b.com
 xn--nan-dma.com
+xn--nstagram-skb.net
 xn--ooge-i1a21h.com
 xn--oogl-yva9c.com
 xn--oogle-v1a.com
 xn--weaher-5kb.com
+xp-amazon.com
 xr-amazon.com
 xrpallocates.com
 xrpdesks.com
@@ -1380,6 +1382,8 @@ xx.guoguo.one
 yad2kfd.cn
 yamahamonteria.co
 yamahamotocreditosguaviare.com
+yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
+yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
 yandex1.ru
 yandexw.com
 yangyubiji.com
@@ -1403,7 +1407,7 @@ zhenxiwenhua.com
 zinselturat.app
 zithromax.me
 zixiutangforyourfigure.com
-zservers.ru
+zjkn.token-vn.shop
 ztiktok.com
 zubuntu.com
 zxtbeepollen.com
